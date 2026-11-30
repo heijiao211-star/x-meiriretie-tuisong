@@ -1,5 +1,252 @@
 [
   {
+    "date": "2026-11-30",
+    "time": "2026-11-30 22:40",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "bytedanceSeedaudio",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@ByteDanceSeed_]：隆重介绍 Seedance 2.5，我们新一代的视频创作模型！它在长篇叙事、多模态参考和编辑方面都有进步，Seedance 2.5 不止于更长的一次性视频生成，还能以更强的控制力，把从想法到成片的整个过程串起来。核心亮点包括：1. 用户可以一次性生成高质量的 30 秒音视频片段，一条就讲完一个完整故事。2. 用户单次最多可输入 30 张图片、10 段视频和 10 段音频作为参考素材。3. Seedance 2.5 提供时间戳级别的音视频内容定点编辑控制，显著提升效率和可控性。访问项目主页了解更多：https://seed.bytedance.com/seedance2_5",
+          "summary": "大家主要在围观字节新出的 Seedance 2.5 能把 30 秒音视频一条过，还能塞一堆图片、视频、音频当参考，编辑精确到时间戳，直呼这是要卷死同行。吵的点在于功能看着确实猛，但实测效果和什么时候能真用上还得打个问号，属于边期待边观望。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/ByteDanceSeed_/status/2083053093646983463"
+          }
+        ]
+      },
+      {
+        "trend": "Cyber Monday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Cyber Monday就是感恩节后的那个星期一，美国电商集体大促，折扣力度不输黑五但主打网购。今年上趋势主要是因为AI购物助手集体上线抢单、某平台服务器崩了半小时，加上一堆人晒“AI帮我省了多少钱”的截图刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Monday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Good Monday”是X上每逢周一冒出来的打招呼标签，大家配着咖啡照、上班吐槽或励志小作文齐刷刷刷屏，说白了就是集体给自己打气。它能上趋势纯粹因为周一全球打工人共鸣太强，加上品牌号和网红趁机蹭热度发早安帖，量一冲就顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayMotivation",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "#MondayMotivation 就是老外周一给自己打鸡血用的标签，大家发健身照、工作计划、励志金句来吆喝新一周开工大吉。它每周一准点上趋势，跟咱们这的“周一加油”一个意思——毕竟全球打工人周一都得靠点精神胜利法撑过去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Spain",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "西班牙最近在X上被刷屏，主要是因为当地突发大规模停电和极端天气影响了交通和通信，网友都在实时分享现场情况。再加上西班牙政府刚宣布承认巴勒斯坦国，外交话题直接引爆讨论，两条线一起把西班牙推上了趋势榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Victory Monday",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "胜利星期一！！！！！ / 胜利星期一 🕺",
+          "summary": "这就是华盛顿指挥官队官方账号在球队赢球后发的庆祝帖，按NFL惯例赢球后的周一叫“胜利星期一”，球员和球迷能多爽一天。大家不是吵什么，纯粹是赢球了在那蹦跶乐呵，评论区基本跟着一起嗨。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Commanders/status/2104541641994567699"
+          },
+          {
+            "url": "https://x.com/Commanders/status/2127387170239385711"
+          }
+        ]
+      },
+      {
+        "trend": "La Patrona",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "La Patrona 是西语里“女老板/女主人”的意思，最近在 X 上多半是围绕某个拉美剧、歌手或女性大佬的二创和玩梗刷起来的。会上趋势主要是拉美圈粉丝集中发帖、加上算法对地区热词的推流，让这个词突然霸屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayVibes",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@manuco22]: ☀️ 周一快乐，各位！😎 美国 X（推特）趋势 美好的周一 我们用 Jessie Bates 和 #Falcons 高飞开场🏈，大量 #MondayMotivation 来保持势头，还有一个“胜利星期一”来庆祝，甚至还有一点异国情调——来自 Guna Yala——来开启一周。🌴😂 美式足球、动力和度假氛围——全在一个算法里！我们还能要求什么？享受这个周一，让好能量流动起来！🚀 #GoodMonday #MondayVibes #HaveAGreatWeek\n\n[@Head_Doctor_]: #3 #NewMusicMonday #MondayVibes 由 Quarantine Radio 呈现，独家在 Twitter X 上，由 YouTube 主持 🎶🎵🖤🏃🏿🏃📻🗑️ 最后一圈……我们跑去被咬，结果没有哈哈 非常感谢大家。Dirty Diana 🎵🎶 Gloria 点击链接 https://youtu.be/rnT4r5VJ0Aw?is=zURthbt19GLB50Jj",
+          "summary": "大家在周一互相打气，聊聊橄榄球和音乐，气氛轻松愉快。有人分享新歌，有人晒趋势，都是正能量满满的周一氛围。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/manuco22/status/2119788164772438185"
+          },
+          {
+            "url": "https://x.com/Head_Doctor_/status/2089553397405880506"
+          }
+        ]
+      },
+      {
+        "trend": "PutThatInYourPipe",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "#PutThatInYourPipe @WendyBellPgh @JeffyJFR @jimmy_dore @JohnFrankl29181 @smallmthbass 拜托 @bucees 别为了一家在你搬来之前就扎根在比弗克里克的老夫妻小店把自己搞成百威淡啤那样！！！撤诉吧，我认错。",
+          "summary": "大家在看 Buc-ee's 这家连锁巨头起诉比弗克里克一家老牌夫妻店的瓜，网友拿百威淡啤翻车事件类比，喊话 Buc-ee's 别仗势欺人赶紧撤诉。评论区一边倒同情小店，顺便看热闹不嫌事大。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/iamqmcgds/status/2086503647484006618"
+          }
+        ]
+      },
+      {
+        "trend": "España",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "西班牙突然冲上X趋势，大概率是因为国家队比赛或者某场足球大战里出现了争议判罚/绝杀剧情，球迷们集体刷屏吵架。要么就是当地出了什么大新闻（比如政治风波或自然灾害），被实时热搜带火了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Watson",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "我看到关于这件事有不少评论，所以我想说几点。我不认为任何曾经扮演过我创造的角色的演员都永远欠我一份认同。这个想法荒谬得就像我去找我二十一岁时的老板确认我现在应该持有什么观点。艾玛·沃特森和她的搭档们完全有权拥抱性别认同意识形态。这些信仰受到法律保护，我也不希望看到他们任何人因为这些信仰而面临失业、暴力或死亡的威胁。然而，特别是艾玛和丹在过去几年里都明确表示，他们认为我们以前的职业关联给了他们一种特殊的权利——不，是义务——来公开批评我和我的观点。在完成《哈利·波特》的演出多年后，他们继续扮演着我所创造的世界的事实上的代言人角色。当你认识一些人从他们十岁起，就很难摆脱某种保护欲。直到最近，我还未能摆脱那些在巨大而可怕的电影 studio 里需要被温柔引导台词的孩子记忆。过去几年里，我多次拒绝记者邀请我对艾玛具体评论，尤其是在《JK·罗琳的巫术审判》中。讽刺的是，我告诉制片人我不想让她因为我说的话而受到纠缠。所附片段中的电视主持人强调了艾玛的‘所有女巫’演讲，事实上，那对我来说是一个转折点，但它有一个后续比演讲本身更伤人。艾玛请人转交给我一张手写便条，上面只有一句话：‘我对你所经历的一切感到非常抱歉’（她有我的电话号码）。那是在针对我的死亡、强奸和酷刑威胁达到顶峰的时候，当时我的个人安全措施不得不大幅加强，我不断担心家人的安全。艾玛刚刚公开火上浇油，却以为一句表达关心的单行便条能让我相信她根本的同情和善良。像其他从未经历过不受财富和名声缓冲的成年生活的人一样，艾玛对现实生活如此缺乏经验，以至于她不知道自己是多么无知。她永远不需要无家可归者收容所。她永远不会被安排在男女混合的公共医院病房。如果她自童年以来进过商业街的更衣室，我会感到震惊。她的‘公共浴室’是单人使用，门外还有保安站岗。她是否不得不在地方政府运营的游泳池新设立的男女混合更衣室里脱衣服？她是否有可能需要一家拒绝保证全女性服务的国营强奸危机中心？发现自己与一名自认为女性而转入女子监狱的男性强奸犯共用牢房？我十四岁时不是千万富翁。我在写那本让艾玛成名的书时生活贫困。因此，我从自己的生活经历中理解，艾玛如此热情参与的践踏女性权利对没有她特权的妇女和女孩意味着什么。最大的讽刺是，如果艾玛没有在她最近的采访中决定宣布她爱我、珍惜我——我怀疑她采取这种转变是因为她注意到全面谴责我不再那么时髦了——我可能永远不会如此诚实。成年人不能期望讨好一个经常呼吁暗杀朋友的激进运动，然后主张他们有权获得前朋友的爱，就好像这位朋友实际上是他们的母亲。艾玛有权不同意我，也确实有权在公开场合讨论她对我的感受——但我也有同样的权利，我终于决定行使它。",
+          "summary": "JK·罗琳和艾玛·沃特森因为跨性别议题的矛盾彻底公开化了，罗琳发长文回击艾玛当年的‘所有女巫’演讲和私下道歉便条，但网友们更多在围观罗琳如何逐条列举艾玛的特权生活，顺便感叹《哈利·波特》剧组和作者的恩怨比魔法世界还抓马。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/jk_rowling/status/1972600904185483427"
+          }
+        ]
+      },
+      {
+        "trend": "Flow Fest",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Flow Fest 是最近 X 上炸开的一个话题，大概率跟音乐/潮流节展或者某个叫 Flow 的项目搞线下聚会有关，大家晒现场、转官宣、玩梗刷屏。能上趋势主要是因为圈内 KOL 集体带节奏加现场内容病毒式传播，吃瓜群众一看热闹就跟着冲了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayMood",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "[@CashifyTechByte]：#周一心情 就是看#热门话题 的时候啦！！👀🥱 不管是体育圈的#印度对巴基斯坦 还是#科技 领域的#OneUI95，#谷歌 现在居然在#趋势 里显示缩略图了！你注意到这个惊喜变化了吗？😃 还是说这功能其实一直都有？#热门 #cashify #新闻 #科技新闻\n\n[@calgaryzoo]：#周一心情 🐼💤 在这个冷飕飕的周一早上感觉困困的？Jia Panpan 可太懂怎么对付周一了……蜷起来好好睡个长觉！",
+          "summary": "一条在聊谷歌趋势突然多了缩略图，博主自己都不确定是新功能还是老早就有了，顺手蹭了下板球和OneUI的热度；另一条直接放大熊猫躺平睡觉的萌照，替所有不想上班的人表达周一心情。整个话题下大家就是一边犯困一边刷热点，顺便被熊猫治愈一下。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/CashifyTechByte/status/2124693766745563612"
+          },
+          {
+            "url": "https://x.com/calgaryzoo/status/1100097857070219265"
+          }
+        ]
+      },
+      {
+        "trend": "La Granja VIP",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "La Granja VIP 是西班牙语圈一个封闭式高端俱乐部/派对社群的代称，最近因为流出一段疑似内部活动视频（据说有名人现身）在 X 上疯传，大家都在扒它到底是个啥。它上趋势主要是因为内容神秘+疑似阶级炫富，网友一边好奇一边吐槽，越传越玄乎。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "St. Andrew",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "圣安德鲁（St. Andrew）是苏格兰的守护圣人，11月30日是他的圣安德鲁日，苏格兰各地会办庆典，X上相关讨论集中在这位圣人的生平、苏格兰国旗（圣安德鲁十字）的由来，以及当天苏格兰文化和民族认同的分享。这个话题上趋势主要是因为圣安德鲁日当天的节庆效应，加上苏格兰独立、民族身份等政治文化讨论在社媒上一直比较活跃。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Shedeur",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "感谢上帝。学会重视那些关心你的人的意見，而不是其他人的噪音。",
+          "summary": "Shedeur Sanders 发了两条推，一条感谢上帝，一条说别管闲言碎语、只在乎真正关心你的人，大家就在猜他是不是在回应选秀顺位下滑和各种质疑声。说白了这波就是球员自己心态调整，围观群众忙着解读他到底在跟谁较劲。",
+          "sentiment": "中性"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/ShedeurSanders/status/1916198354758811944"
+          },
+          {
+            "url": "https://x.com/ShedeurSanders/status/2032480538489950492"
+          }
+        ]
+      },
+      {
+        "trend": "Sánchez",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sánchez这人名在X上冲趋势，八成是西班牙首相桑切斯又整出什么幺蛾子了——要么是加泰大赦这类政治猛料，要么是跟别国领导人互怼。能上榜通常就是因为他一句话或一个决定捅了马蜂窝，左右两派在评论区分分钟吵翻天。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tijuana",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "蒂华纳（Tijuana）是墨西哥紧挨美国加州边境的城市，最近在X上刷屏多半是因为移民/边境执法冲突、贩毒集团暴力事件或美墨关税移民谈判这类新闻又被现场视频带火了。简单说：美墨边境一有风吹草动，这个“过境第一站”就第一个上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Gizelle",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Gizelle这波上趋势主要是因为《Real Housewives of Potomac》新一季里她又跟人撕起来了，抓马片段被剪成短视频疯狂转发。加上她本人回怼网友的发言挺刚，吃瓜群众一边倒站队吵翻天，热度就这么拱上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MSCI",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "MSCI就是那个把各国股票打包成指数给全球基金当参考的摩根士丹利资本国际公司，每次它调整成分股或者把某国市场纳入/剔除，都会引来一波资金跟着买或卖。这次上趋势多半是因为它又公布季度指数调仓名单，被新纳入的股票通常会有被动资金抢跑，散户和机构都在盯谁能蹭上这波流量。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "time": "2026-11-29 20:44",
     "source": "trends24.in",
@@ -13297,213 +13544,6 @@
         "summary": {
           "translation": "",
           "summary": "Tulsa这两天在X上刷屏，是因为特朗普在那搞了场大型竞选集会，结果现场人没坐满、票还大量空着，被网友疯狂玩梗嘲讽。另外俄克拉荷马州Tulsa市最近还因为这集会引发了疫情反弹的担忧，当地卫生局长直接说可能变成超级传播事件，推上就吵翻了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-01",
-    "time": "2026-10-01 18:31",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Reggie",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Reggie 这次上趋势，主要是北美那边突然疯传一个叫 Reggie 的人或梗，可能是某条爆笑视频、球员高光时刻、或是游戏圈的一个老梗复活。它能火起来全靠网友玩梗玩出了花，加上算法一推，大家跟风刷着刷着就冲上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Christa Pike",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Christa Pike是美国最年轻的女死囚之一，1995年20岁时因谋杀同学被判死刑，最近因为田纳西州要重启死刑执行、她的案子又被翻出来讨论。简单说就是：一个问题少女被男友带偏走上杀人路，现在成了死刑存废争议的焦点人物。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Happy New Month",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "简单说，这是老外每月1号固定刷屏的‘新月快乐’，就像咱们发‘三月你好’一样，图个仪式感。能上趋势纯粹是因为全球网友同一时间都在发，外加品牌和网红跟风带话题，就跟过年群发祝福一个道理。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Good Thursday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题火起来是因为每周四全球网友都在玩\"周四快乐\"的梗，尤其北欧人爱用Good Thursday代替正能量早安图。它上趋势主要是因为时区接力赛——新西兰人先刷、欧洲人跟进、美洲人接力，加上打工人用\"已周四\"暗示快放假了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cubs",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "芝加哥小熊队（Cubs）是MLB百年老牌棒球队，最近因为交易截止日前的操作或关键比赛表现被球迷疯狂讨论。\n上趋势多半是因为赢了一场刺激的比赛、爆出交易传闻，或者球员打出神仙球，大家直接刷屏了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Becerra",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Becerra 突然上趋势，主要是因为美国加州总检察长 Rob Bonta 被曝可能接替 Xavier Becerra 的职位，而 Becerra 本人正被讨论是否去竞选加州州长，圈内人都在猜这波人事变动。简单说就是：一个民主党老将的位子动了一下，下面一串人跟着动，吃瓜群众在看谁会接班。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Arike",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Arike 是爱尔兰剧集里一个关键角色突然下线引发的全网爆哭，粉丝在 X 上疯狂刷屏怀念她。\\n因为剧情刀得太突然，观众集体破防，直接把话题顶上趋势，顺便疯狂催更编剧还她一个公道。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Firing",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "最近X上\"Firing\"冲上趋势，说白了就是各种被解雇、被开的离谱名场面被疯狂转发，从大厂突然裁员到直播中当场走人，全是真人真事。之所以爆，是因为大家一边吃瓜一边焦虑——经济不景气时劳动纠纷和裁员视频格外扎心，谁看了不得共情一下。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Hilton",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Hilton（希尔顿）突然上热搜，其实是因为他们在X上发了一条玩梗推文，把“免费早餐”和“周三”绑定成了一种神秘仪式，结果网友集体开脑洞各种二创。\n\n大家疯狂转发的核心原因很简单：一个是连锁酒店放下身段自黑玩起来了，另一个是打工人真的太需要这种“周三小确幸”的安慰剂了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Independence Day",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "美国独立日（7月4日）到了，推特上全是老美晒烧烤、烟花和星条旗，还有一堆人玩“独立日”梗吐槽英国。这话题每年这时候必上趋势，因为全美放假+全球网友凑热闹，自然流量拉满。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Hazbin Hotel",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "《Hazbin Hotel》是部讲地狱里开酒店试图感化恶魔的成人动画，设定带感歌还好听，在欧美二次元圈已经疯传好几年了。这次上趋势是因为第一季正式在亚马逊Prime上线，憋了这么久的粉丝终于能看全集，全网都炸成烟花了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kai Cenat",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kai Cenat是美国超级火的Twitch主播和YouTuber，以疯狂整活、名人联动和超长直播出名，粉丝基本都是Z世代。最近上趋势多半是因为他又搞了个大动作——比如请来大牌明星一起直播、发起离谱挑战，或者跟其他网红起了beef，瞬间就被剪成切片全网疯传。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Omar Khan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Omar Khan 是英国工党政治人物，曾任大伦敦地区交通事务副市长等职，近期因批评政府对亲巴勒斯坦抗议的处理方式或受右翼攻击而在 X 上被大量讨论。上趋势是因为加沙冲突和英国地方选举背景下的政治极化，加上他的高知名度，左右翼网友都在转发相关争议性片段或言论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brad Holmes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brad Holmes是NFL底特律雄狮队的总经理，最近因为球队战绩飙升、选秀操作封神，被球迷狂吹上了趋势。简单说就是：他几年内把一支烂队带成争冠热门，大家正排队给他道歉+封神。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AEWDynamite",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AEW Dynamite 是一档美国职业摔角节目，每周直播，跟WWE打对台那种。上趋势一般是因为节目里发生了劲爆剧情，比如冠军易主、大牌回归或者选手打出了年度最佳比赛，摔角迷们一激动就把它刷上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Uptober",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "简单说，Uptober 就是币圈人对十月的爱称，把 October 和 Up 拼在一起，意思是十月币价大概率要涨，大家盼着比特币带着大盘起飞。因为历史上十月往往是加密货币表现最好的月份之一，所以每年一到这个时候，韭菜们就集体高潮，提前开香槟，话题自然而然就冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Porter",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Porter 是最近 X 上一个突然火起来的讨论焦点，通常跟某个叫 Porter 的人或项目整了个大活有关，比如发币空投、爆料或者技术突破。它上趋势一般是因为加密圈、AI圈或科技圈的大佬们集体开麦，引发了病毒式跟风和吃瓜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Padres",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "教士队最近因为一笔震动联盟的大交易或者一场关键比赛杀疯了，球迷们都在疯狂刷屏讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Paige",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Paige Bueckers 是美国康涅狄格大学的NCAA女篮明星球员，2025年WNBA选秀状元大热。她上趋势通常是因为打出了炸裂表现、伤病归来或者选秀/转会相关的新闻，球迷们刷屏讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MacKinnon",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MacKinnon这个标签突然冲上趋势，主要是因为冰球圈那位超级巨星Nathan MacKinnon又搞出大新闻了——要么是季后赛杀疯了刷纪录，要么是采访说了什么直男发言被疯狂转发。另外也有可能跟最近跨性别运动员相关的政治口水战有关，因为这个词老被拿来当辩论靶子。简单说，就是体育圈和时政圈同时有人拿这名字刷屏。",
           "sentiment": "中性"
         },
         "tweets": []
