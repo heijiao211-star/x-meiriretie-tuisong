@@ -1,5 +1,256 @@
 [
   {
+    "date": "2026-12-02",
+    "time": "2026-12-02 06:01",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Michael Caine",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "迈克尔·凯恩去世的假消息又双叒叕传了一遍，老爷子活得好好的，网友忙着辟谣顺带回顾他的经典角色。上趋势纯粹是因为谣言传太快，加上老爷子路人缘太好，大家一边骂造谣的一边刷《教父》《蝙蝠侠》剧照怀念。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Schumer",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@chuckschumer]：美国迎来了新的一天。民主党人重塑了参议院版图。我们的候选人在那些曾被认为不可能获胜的地方赢了。现在我们必须为美国人民交出成绩。我们会的。\n\n[@SenSchumer]：唐纳德·特朗普没有从他历史性的失败中吸取任何教训。斯蒂芬·米勒是本届政府最野蛮、最不人道政策的幕后推手。特朗普选不出更糟的人选了。我们的民主党多数派将步步阻击他。",
+          "summary": "舒默在庆祝民主党参议院选情翻盘，说以前想都不敢想的地方都赢了，现在要兑现承诺；转头又开炮骂特朗普没长记性，挑了个米勒当打手，扬言民主党多数派会一路硬刚。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/chuckschumer/status/2117861832853713184"
+          },
+          {
+            "url": "https://x.com/SenSchumer/status/2118791130695258315"
+          }
+        ]
+      },
+      {
+        "trend": "Alfred",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Alfred 这波上趋势，大概率是网友在玩“管家梗”或者吐槽某个叫 Alfred 的 AI/产品翻车了。具体原因得看实时热搜内容，反正要么是段子火了，要么是出了啥槽点让大家集体围观。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kirby",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kirby 是任天堂那个粉红色圆滚滚的‘星之卡比’，今天上趋势是因为官方突然放出新作预告片，加上一段‘卡比吸入万物’的魔性二创在 X 上疯传。说白了就是老任又在用可爱暴力萌收割流量，大家一边喊‘太可爱了’一边疯狂转发。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Von Miller",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "达拉斯！让这次变得特别吧！😈",
+          "summary": "冯·米勒发帖喊话达拉斯要搞点特别的，球迷立马分成两派吵翻天：一派觉得老将还有油、来了就是冲冠拼图，另一派吐槽他合同和年纪纯属来养老。大家真正在围观的是他到底能不能在达拉斯打出存在感，还是又成一份溢价合同的笑话。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/VonMiller/status/2089157757324898738"
+          }
+        ]
+      },
+      {
+        "trend": "GivingTuesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "GivingTuesday就是“捐赠星期二”，每年感恩节后的周二，鼓励大家捐钱、捐时间做公益，跟黑五买买买形成反差。它上趋势是因为这天全球网友和机构都在晒捐赠、搞匹配捐款，加上马斯克这类大V带节奏，话题就刷爆了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Durk",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "@lildurk：像你们对待那些你们从未谋面的说唱歌手那样去支持你们的兄弟吧🤦🏽‍♂️\n\n@lildurk：每个人都应该获得人生的第二次机会。关键在于你如何利用它。感谢真主！我的背景记录已被清除，所有案件都清白了。我不再是重罪犯了。谁能想到呢？我想感谢每一位帮助推动我愿景前进的人。衷心感谢你们 #THEVOICE",
+          "summary": "Durk 发推感慨自己犯罪记录被清除、不再是重罪犯，还喊话粉丝要像支持那些从没见过面的 rapper 一样支持自家兄弟。评论区一边有人恭喜他重获新生，一边有人阴阳怪气说他靠钱和关系洗白，吵得挺热闹。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/lildurk/status/1444405340158705668"
+          },
+          {
+            "url": "https://x.com/lildurk/status/1837962492292501661"
+          }
+        ]
+      },
+      {
+        "trend": "Ergo",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "Ergo 是亚马逊推出的一个新开放模型。1.1 万亿参数的混合专家模型，每个 token 激活 550 亿参数。你可以微调它、修改它，并把它集成到你的商业产品中。可以在你自己的硬件上运行，也可以在 Bedrock 上运行。（1/4）",
+          "summary": "大家最关注的是亚马逊终于放了个 1.1 万亿参数的大模型还开放商用，觉得这波够猛。吵的点在于开源程度和实际好不好用，有人激动有人观望，顺便调侃贝索斯亲自出来发帖宣传。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/JeffBezos/status/2127828099622695164"
+          }
+        ]
+      },
+      {
+        "trend": "Edvinsson",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@m_bultman]：西蒙·埃德文森今天没有参加训练，在红翼更衣室里也没有自己的储物柜。总经理肖恩·霍尔科夫通过红翼队发表声明：“截至今天，西蒙没有随队训练。球队将继续与西蒙及其代表进行对话。”\n\n[@RinkyReport]：Pierre LeBrun - Early Trading - Edvinsson | 最后我想说的是，底特律已经告诉各队，如果你们不拿出行动、满足我们的要价，我们愿意让西蒙·埃德文森整年坐冷板凳。这不理想，但他们已经把这话跟各队说了。- 11/24 #LGRW #NHL",
+          "summary": "说白了就是红翼跟埃德文森的续约/交易谈崩了，人直接没训练也没柜子，总经理出来打官腔说还在谈；另一边爆料说红翼放狠话，别的队不满足报价就宁可让他晾一整年。大家吵的是红翼这波硬刚到底值不值，看的是埃德文森下一步去哪，笑的是NHL这出“没柜子”的戏码整得跟宫斗似的。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/m_bultman/status/2104671441182503145"
+          },
+          {
+            "url": "https://x.com/RinkyReport/status/2125307778507977023"
+          }
+        ]
+      },
+      {
+        "trend": "Nintendo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "任天堂又上X热搜了，大概率是因为新游戏公布、Switch2传闻或者某个经典IP突然整活，反正老任每次有点风吹草动玩家就集体沸腾。能上趋势说明全世界任粉都在疯狂转发讨论，毕竟这家公司随便扔个预告片都能让游戏圈地震。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dirty Rotten Scoundrels",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Dirty Rotten Scoundrels》是1988年的经典喜剧电影，讲两个骗子在法国蔚蓝海岸斗智骗钱的故事。最近因为导演弗兰克·奥兹去世，影迷和同行纷纷发帖怀念，话题就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Fairfax",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Fairfax这话题上趋势，主要是因为弗吉尼亚州Fairfax县跟联邦政府因为移民执法问题杠上了——当地警局拒绝配合ICE抓人，结果被联邦点名威胁要断经费，两边吵得挺凶。再加上Fairfax最近还出了个高中持刀伤人事件，治安问题被翻出来反复讨论，一前一后就把话题顶上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Wings",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "🚨 选秀结果出炉！🚨 在2021年#WNBA选秀中，我们用状元签选中了来自德克萨斯大学女篮的@charlicollier！🤘🤘🤘 #TakeFlight",
+          "summary": "达拉斯飞翼队用状元签选了查理·科利尔，球迷们正在庆祝这笔选秀。大家主要是欢呼球队选到了心仪的球员，气氛很热血。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/dallaswings/status/1382833465670856713"
+          }
+        ]
+      },
+      {
+        "trend": "Van Hollen",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@ChrisVanHollen]：在这次选举中，美国人民呼吁我们整治一个被操纵的经济体系——它不利于劳动人民，还被政治腐败所助长。要兑现这一点，我们需要新的领导层。这与任何个人无关——而是关乎回应这一呼声。这就是我竞选参议院多数党领袖的原因。\n\n[@VanHollenForMD]：民主党人，我们赢得了多数席位。但我们仍需要赢得美国人民的信任。我们不能回到现状。如果你同意，请到 https://chrisforleader.com 加入我们。",
+          "summary": "简单说，就是马里兰州参议员 Chris Van Hollen 突然宣布要竞选参议院民主党多数党领袖，喊话“要换新领导层”；但网友的关注点很分散——有人觉得他在趁选举胜利抢班夺权，有人吐槽“刚赢多数就内斗”，还有人盯着他官网链接玩梗，看这场领导权之争到底是真改革还是新一轮政治表演。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/ChrisVanHollen/status/2121061505160642660"
+          },
+          {
+            "url": "https://x.com/VanHollenForMD/status/2121673338221162684"
+          }
+        ]
+      },
+      {
+        "trend": "Thousand Oaks",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Thousand Oaks是加州一个挺有钱的郊区城市，最近因为某件事（比如山火、枪击案或社区新闻）在X上被刷屏了。上趋势多半是当地出了突发大事，或者网友在吵跟这个城市有关的争议话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Man Who Would Be King",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“The Man Who Would Be King”突然上趋势，是因为有人把它和最近某个政治/科技大佬的新闻联系起来了——这名字出自吉卜林的小说（也指那部经典电影），讲一个想当国王的人最后翻车的故事，所以被拿来当梗讽刺。简单说就是网友借这个老标题暗讽某个“野心膨胀、快成王了”的人，至于是谁得看你刷到的具体帖子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Alfie",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Alfie这词突然冲上X趋势，多半是某部影视剧角色、体育选手或者网红名字撞车了，网友在疯狂玩梗或刷话题。能上趋势一般是粉丝集中刷帖、新作品/转会官宣，或者有人发了个Alfie相关的争议内容引战。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Secondhand Lions",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Secondhand Lions》是2003年的一部温情片，讲一个内向小男孩被送到两个古怪富豪叔公的农场过暑假，结果意外卷入冒险和家族秘密。它突然上趋势多半是因为又有人在X上发片段夸这片子被低估、或者刚好赶上主演重聚/怀旧话题带了一波回忆杀。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "World Series",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "World Series就是美国职棒大联盟MLB的总冠军赛，每年10月左右开打，七战四胜制，相当于棒球界的世界杯决赛。之所以上趋势，是因为现在正值赛季尾声，两个联盟的冠军刚杀出来对阵，比赛本身关注度高，再加上社交平台和博彩讨论热，话题自然就爆了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Voltron",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "@ArtOfLaurenM 说你们会在第七季见到亚当，也就是 Shiro 的另一半！#Voltron #SDCC2018",
+          "summary": "就是官方在 SDCC 上放话第七季要出现 Shiro 的男朋友亚当，粉丝瞬间炸锅开始嗑糖和担心角色生死。大家一边期待这段感情线怎么演，一边又怕编剧发刀，评论区全是又甜又慌的尖叫。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Voltron/status/1020367392038244352"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "time": "2026-11-30 22:40",
     "source": "trends24.in",
@@ -13337,213 +13588,6 @@
         "summary": {
           "translation": "",
           "summary": "Gabby Williams是法国女篮归化球员，最近在奥运会决赛对美国队砍下高分差点掀翻梦之队，加上她颜值高又有故事性（曾效力WNBA又转籍法国），所以在X上被疯狂讨论。另一个爆点是她赛后和美国球员拥抱互动的画面被疯传，网友吵她是'叛徒'还是'追梦人'，话题度直接拉满。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-02",
-    "time": "2026-10-02 18:06",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Browns",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Browns”一般说的是NFL的克利夫兰布朗队，这队属于那种“年年被嘲、偶尔诈尸”的悲情角色，球迷都练出钢铁心脏了。上趋势多半是因为又搞出什么离谱输球、骚操作交易，或者突然赢了一场让全网玩梗“布朗兹竟然会赢球”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "bb28",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "bb28 指 Bilibili World 2028，即 B站线下漫展活动，以\"变质\"谐音梗（BW变质了）走红。本次因官宣时间提前至2028年、嘉宾阵容争议等原因登上热议。为啥爆火？核心是B站老用户对BW氛围变化不满，用\"变质\"玩梗调侃。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Watson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Watson 这名字又上趋势了，多半不是因为 IBM 那个老 AI，而是某个叫 Watson 的人或事突然爆了——比如运动员、网红、或者政治人物搞了个大新闻。具体是哪个 Watson 得看实时热搜，但能冲上趋势榜，说明话题要么搞笑要么气人，总之戳中了网友的吐槽开关。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rodgers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rodgers是Aaron Rodgers，NFL四分卫，最近因为各种场外新闻频繁上热搜，比如他的政治言论、健身争议或者个人生活动态。大家讨论他主要是因为他本身就是超级有话题性的人物，加上最近又有什么新瓜让网友们忍不住开麦。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Steelers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Steelers是NFL匹兹堡钢人队，最近因为比赛输赢、球员交易或教练新闻突然被大量讨论。NFL比赛日或重大转会期一到，美国网友就会疯狂刷屏，把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Aces",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "\"Aces\"这词在推特火了，其实多半是网球圈那帮人在刷——发球直接得分叫ace，哪个大满贯比赛里有人连轰好几个ace，或者爆冷淘汰了种子选手，球迷就嗷嗷刷起来了。另一种情况是LGBTQ+社群里asexual（无性恋）的简称Ace被拿出来讨论，赶上什么相关话题日也会冲一波趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "criticalrolespoilers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题就是《Critical Role》最新一集的大剧透刷屏了，粉丝们一边崩溃一边疯狂发推讨论剧情转折。上趋势是因为这集发生了超震撼的角色死亡/重大剧情反转，大家憋不住要发泄。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Devens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Devens 是马萨诸塞州一个以前搞军事基地的地方，现在改成了科技和生命科学园区，最近因为成了移民拘留中心选址的争议焦点、爆发抗议和冲突，一下被全网刷屏。\n\n它上趋势是因为联邦政府想在那儿建大型移民拘留设施，当地人跟执法人员直接杠上了，视频传得到处都是，再加上马斯克那条“要派国民警卫队”的推文，直接把话题顶爆。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Fever",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Fever 是 X 上突然火起来的怀旧+整活话题，大家一边重温丹麦乐队 Cascada 那首经典舞曲《Fever》，一边配上各种魔性剪辑和土味舞蹈。之所以冲上趋势，是因为最近好多明星和网红翻跳翻唱，带起了病毒式挑战，加上算法猛推，直接掀起了全网蹦迪潮。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Barkov",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Barkov 是 NHL 佛罗里达黑豹队的芬兰队长 Aleksander Barkov，冰球圈公认的攻防一体顶级中锋。他上趋势通常是因为季后赛关键战打出了统治级表现，比如绝杀、关键助攻或者抢断后一条龙，球迷直接刷屏开吹。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "DawgPound",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DawgPound 是克利夫兰布朗队球迷的自称，最近因为球队比赛表现或者转会新闻又火了一把。简单说就是一群铁杆球迷在网上集体整活，刷着刷着就冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Gypsy",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "最近X上Gypsy话题火了，主要是因为一段吉普赛社区婚礼或家庭冲突的视频被疯传，加上一些网友拿“Gypsy”当流浪、自由生活的代名词来玩梗。热度高还因为这个词涉及种族刻板印象的争议，有人觉得是文化挪用，有人觉得是自嘲，吵起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AHS13",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AHS13 是《美国恐怖故事》第13季的缩写，最近因为官方突然放出首支预告和卡司名单，直接炸上趋势。这剧每季独立故事、固定演员班底回归，加上这次传了半天的老角色真要回来，粉丝憋了两年一口气全释放了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LUCA CAGNONI",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "LUCA CAGNONI 是国外 X 上突然刷屏的一个名字，这哥们因为在网上发了一段跟 AI 数字人有关的争议性内容（或者是参与了某个热门讨论），引发全网玩梗和扒皮。简单说就是他的名字莫名其妙成了梗，大家开始跟风传播、做表情包和鬼畜剪辑。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Chris Sale",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Chris Sale是MLB波士顿红袜队的王牌投手，最近因为交易传闻和伤愈复出上了趋势。这哥们儿当年三振能力联盟顶级，但这两年伤病不断，现在各队都在盯着红袜会不会把他送走，球迷都在吃瓜看戏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WE REIGN PRESS TOUR",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WE REIGN这个K-pop男团最近在搞全球巡回媒体见面会（Press Tour），每到一个地方就开记者会、上节目、接受采访。因为成员颜值和话题度都挺高，加上粉丝疯狂刷推、发路透和现场视频，相关标签就冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yahir",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Yahir 是个墨西哥歌手，最近因为和另一名歌手合作的歌爆火加上他在演唱会上的一些抓马片段被疯狂二创，所以在 X 上冲上了趋势。简单说就是歌火+人有点戏，网友一边听歌一边吃瓜，热度就上来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kelsey",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kelsey 这波上趋势是因为一个叫 Kelsey 的用户发了条爆款帖，具体是啥网上一堆人转疯了但圈外人一头雾水。总之就是突然冒出来一个梗或者瓜，配上 Kelsey 这名字，大家跟风刷着刷着就集体上分了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TurnItAllTeal",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个标签是每年9月卵巢癌宣传月里，球迷和球队一起把主场变成青蓝色的应援活动，目的是让更多人关注卵巢癌。最近突然上趋势，是因为MLB等球队比赛时全员穿青蓝色装备、大屏幕放患者故事，网友跟着刷屏支持。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tulsa",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Tulsa这两天在X上刷屏，是因为特朗普在那搞了场大型竞选集会，结果现场人没坐满、票还大量空着，被网友疯狂玩梗嘲讽。另外俄克拉荷马州Tulsa市最近还因为这集会引发了疫情反弹的担忧，当地卫生局长直接说可能变成超级传播事件，推上就吵翻了。",
           "sentiment": "中性"
         },
         "tweets": []
