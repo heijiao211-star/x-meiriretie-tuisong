@@ -1,5 +1,264 @@
 [
   {
+    "date": "2026-12-03",
+    "time": "2026-12-03 11:15",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "AEWDynamite",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "AEW Dynamite就是那档每周三晚播的摔角节目，AEW家的旗舰周赛，跟WWE对着干的那个。这周上趋势多半是因为出了大剧情——冠军易主、大咖回归或者某场比赛炸裂，摔角迷一激动就把它刷上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Survivor51",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Survivor51说的是美国老牌真人秀《幸存者》第51季，最近开播或者有啥抓马剧情（比如淘汰反转、选手撕逼）让粉丝炸锅了。上趋势就是因为这节目粉丝基数大，一有爆点大家就疯狂发梗图和吐槽，直接把它顶上了热门。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Jokic",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@TheSteinLine]：约基奇今晚在塞尔维亚重申他想一辈子当掘金人，但也确认了@JakeLFischer和我最近关于推迟续约的报道。约基奇说，和去年夏天一样，他打算把签约推迟到下个赛季之后。",
+          "summary": "约基奇嘴上说要在掘金终老，转头又把续约往后拖，球迷一边感动一边慌：这到底是真爱还是留后手。反正合同没签，大家只能继续猜他明年夏天走不走，顺便调侃一句‘约老师这波稳如老狗’。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/TheSteinLine/status/2074227046981448112"
+          }
+        ]
+      },
+      {
+        "trend": "Mark Pope",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "Cliff是肯塔基的传奇，也是我们所有人的好朋友。他的遗产永远铭刻在肯塔基篮球的史册和鲁普球馆的穹顶之上。我们会深深怀念他。为他的家人祈祷。",
+          "summary": "Mark Pope教练发文悼念肯塔基传奇Cliff，球迷在底下集体缅怀这位老熟人、跟着回忆起那些年的肯塔基篮球记忆。整体氛围是发自内心的怀念和送别，没什么争吵，就是大家凑一块儿念旧。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/CoachMarkPope/status/2111106640875270382"
+          }
+        ]
+      },
+      {
+        "trend": "Nuggets",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "正式成为一名掘金人 ⚒️",
+          "summary": "这条就是掘金官方号在欢迎新加入的人，配个矿工锤表情搞仪式感，没啥可吵的。大家基本就是在底下跟着玩梗、报到、刷队标，氛围挺乐呵。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/nuggets/status/2029603494873751665"
+          }
+        ]
+      },
+      {
+        "trend": "Sharonda",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "我在推特上感觉自己好老啊……但我还是留在这儿，因为这里的爱是真实存在的！",
+          "summary": "就是一位老用户感慨推特上全是年轻人、显得自己年纪大，但又被大家的热情留住舍不得走。整体气氛挺暖的，没什么在吵的，就是抱团取暖那种小感慨。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Sharond_Cox/status/2111627258653761911"
+          }
+        ]
+      },
+      {
+        "trend": "Spotify",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Spotify 上趋势多半是因为它又涨价了或者上线了新功能被网友疯狂吐槽/安利。大家要么在骂订阅变贵，要么在晒自己的年度歌单分享心得。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tacko Fall",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@krisrhim1]: Tacko Fall 谈杰伦·布朗：“杰伦是我兄弟。这些年来我们建立了很好的关系，即使我不在的时候也是如此。他是家人。他是我二女儿的教父。所以这些年来，我们的关系一直很好。对我来说，我很高兴我们能再次一起打球。”\n\n[@mcten]: 76人队表示，Tacko Fall 接受了核磁共振检查，结果显示左髋部拉伤。他将在约两周后接受重新评估。",
+          "summary": "一边是Tacko Fall深情表白杰伦·布朗是家人、是二女儿教父，俩人关系铁到不行；另一边是他刚被查出左髋拉伤要歇两周，球迷们一边嗑兄弟情一边叹气这伤病来得真不是时候。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/krisrhim1/status/2111892644154548309"
+          },
+          {
+            "url": "https://x.com/mcten/status/2105700529196208432"
+          }
+        ]
+      },
+      {
+        "trend": "Ospreay",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@WillOspreay]：我们国家最伟大的输出。也是最伟大的人。很荣幸能和你多次同台竞技。你对我以及许多人来说真的是英雄。永远我们的BASTARD 💚 RIP Pac。[@WillOspreay]：感谢大家观看#AEWWrestleDream并参与Clockwork Carnage。像@AEW和@TonyKhan这样的公司愿意相信尝试前所未有的东西，这一点很了不起。感谢所有的评论，我为自己敢于尝试新事物而自豪。爱你们所有人。",
+          "summary": "Ospreay发推悼念已故摔角手Pac，称他是国家骄傲和英雄，引发粉丝集体缅怀。同时他感谢AEW给他机会尝试创新赛制，大家主要在感慨Pac的离去和称赞Ospreay的真诚。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/WillOspreay/status/2104390004479074305"
+          },
+          {
+            "url": "https://x.com/WillOspreay/status/2111922619310108812"
+          }
+        ]
+      },
+      {
+        "trend": "AR-15",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "AR-15又上X趋势了，因为美国最近又出了枪击案，大家吵得不可开交。这枪在美国每次出事都会被拉出来鞭，一边喊禁一边喊宪法第二修正案，流量密码罢了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AbbottElementary",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "欢迎来到#AbbottElementary 🍎 📚 🏫。即将在ABC播出。",
+          "summary": "其实就是官方在给新剧《Abbott Elementary》打预告，讲的是公立小学老师们鸡飞狗跳的日常。大家激动的是终于又有部像《办公室》那样能笑出猪叫的职场喜剧要来了。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/AbbottElemABC/status/1394664922299125769"
+          }
+        ]
+      },
+      {
+        "trend": "Ciampa",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Ciampa是WWE摔角手Tommaso Ciampa，最近因为回归剧情或者和某位选手的恩怨互动突然被摔角圈刷上趋势。简单说就是摔角粉丝在疯狂讨论他的新剧情走向，摔角圈的老哥们都嗨了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Virginia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "弗吉尼亚最近在X上被刷屏，多半是因为州长选举或重大枪击/法案争议这类本地大新闻爆了。说白了就是美国政治风向标又出事了，网友要么吃瓜要么站队，热度直接冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sixers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sixers就是费城76人队的球迷圈热词，最近上趋势多半是因为交易截止日/买断市场的动静或者恩比德、乔治的伤情更新，费城球迷一激动就把话题刷上去了。简单说就是：球队有点风吹草动，76人粉丝立马集体上线开吵，话题自然就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chi McBride",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "我们悲痛地获悉Chi McBride去世的消息。他是一位成就卓著的演员，因在《波士顿公立学校》《灵指神探》《天堂执法者》和《我，机器人》中的难忘角色而为人熟知。我们缅怀他的职业生涯，并向他的亲人致以哀悼。#SagAftraMember since 1992",
+          "summary": "大家都在悼念这位老戏骨，SAG-AFTRA官方发了讣告，圈内人和剧迷纷纷回忆他在《波士顿公立学校》《灵指神探》里的经典角色。整体氛围是惋惜和致敬，没什么争议，就是纯粹的不舍。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/sagaftra/status/2128271541771137179"
+          }
+        ]
+      },
+      {
+        "trend": "Justin Edwards",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Justin Edwards这哥们突然冲上X趋势，大概率是因为他在76人打出了亮眼表现或者有个炸裂的扣篮/数据被球迷疯转。也有可能是有交易流言或者场外新闻引爆了讨论，反正NBA球迷圈一热闹就把他顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "ExtendTheTreasureHour",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@FoxyyChar]：周六一到，成千上万的人会涌进来参加宝库时刻，服务器会崩，成百上千万人会错过拿海盗代币的机会，还没法看活动 #ExtendTheTreasureHour\n[@SamLeakss]：宝库时刻延长了2小时，现在到美东时间下午6点结束",
+          "summary": "大家一边雀跃宝库时刻总算延长了两小时，一边狂喷服务器一到周六就崩——人太多，代币抢不到、活动也看不成。说白了就是官方松口加时让玩家又爱又恨，笑点全在“人多到把服务器挤炸”这个祖传剧情上。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/FoxyyChar/status/2128296341390418308"
+          },
+          {
+            "url": "https://x.com/SamLeakss/status/2121692812877898220"
+          }
+        ]
+      },
+      {
+        "trend": "Cristian",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Cristian突然冲上X趋势，大概率是因为足坛的Cristian Romero或Cristian Pulisic（等等，是Christian）这类球星刚踢了场炸裂比赛或者爆出转会大瓜，球迷一波刷屏把它顶上去了。反正这名字看着眼熟——要么是球场名场面，要么是场外抓马，总之属于“点进去就懂”的典型体育热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Adem Bona",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "[@krisrhim1]：尼克·纳斯说阿德姆·博纳是脖子受伤，但“看起来问题不大”。[@mcten]：阿德姆·博纳，另一位76人替补中锋，一直在处理左脚扭伤，这让他错过了训练营开局，球队表示将在未来几天内重新评估。尼克·纳斯说他希望博纳能参加一些季前赛。",
+          "summary": "大家主要在关注博纳的伤情，脖子受伤但据说没大碍，另外他脚伤也还没好利索，训练营开头就缺席。球迷们一边担心这替补中锋的玻璃属性，一边又觉得纳斯说“看起来没事”有点轻描淡写，只能等着看后续评估结果。",
+          "sentiment": "中性"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/krisrhim1/status/2118179971260916138"
+          },
+          {
+            "url": "https://x.com/mcten/status/2105704955751419958"
+          }
+        ]
+      },
+      {
+        "trend": "Jay White",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Jay White是新日本摔角（NJPW）出身的加拿大籍摔角手，之前长期在日本发展、拿过IWGP重量级冠军，被摔迷公认是台词功夫和角色塑造顶级的那类选手。他2023年跳槽去了AEW后剧情一直不温不火，最近大概是因为合约动向、被安排转反或换阵营之类的瓜，外加摔迷圈本来对他讨论度就高，就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "time": "2026-12-02 06:01",
     "source": "trends24.in",
@@ -13381,213 +13640,6 @@
         "summary": {
           "translation": "",
           "summary": "Cavan Sullivan是个14岁的美国足球小神童，刚跟费城联合签了职业合同，还创了MLS最年轻出场纪录。他已经被曼城盯上了，2027年满18岁就要去英超，所以大家都在刷他。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-03",
-    "time": "2026-10-03 17:29",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Idaho",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "打起来了打起来了！爱达荷州（Idaho）这两天在 X 上爆火，是因为当地搞了个大动作——州议会通过了一项超严格的反堕胎法案，直接禁止怀孕6周后堕胎，还鼓励民众起诉帮忙堕胎的人，连强奸乱伦都不例外。美国网友直接炸锅，支持派和反对派互喷到飞起，各路明星政客齐下场，这话题想不上趋势都难。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Montana State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Montana State突然上趋势，主要是因为他们的橄榄球队爆冷赢了强敌，加上球迷和学生在X上疯狂刷屏狂欢，还把校名缩写搞成了各种梗图。简单说就是一场比赛带火了一所学校的网络存在感，跟过年似的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Penn State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "宾州州立大学（Penn State）突然冲上X趋势，大概率是因为该校 football 队又搞了个大新闻——要么是爆冷赢球/输球，要么是球员转会或教练下课这种抓马剧情。美国大学体育尤其是橄榄球自带流量黑洞，校友和球迷一激动就能把它顶上热搜，跟咱们这边高校上热搜的路数差不多。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Zach Bryan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Zach Bryan是美国乡村民谣歌手，最近在X上炸了，原因是他发了首新歌或搞了场演出，加上他平时爱在推特上跟粉丝唠嗑、发些掏心窝子的话，粉丝一激动就给顶上趋势了。另一个常见情况是他又怼了谁或者说了句大实话，被截图疯传，路人跟着吃瓜，热度就爆了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Paige",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Paige Bueckers是康涅狄格大学女篮的超级球星，最近因为宣布参加2025年WNBA选秀而冲上趋势，球迷们都在讨论她会不会成为状元。这妹子大学五年拿了无数荣誉，但一直受伤病困扰，大家既期待她进职业联赛大杀四方，又担心她身体扛不扛得住。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Chan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "那个叫Chan的华裔小哥在X上发了一段视频，说他被前公司歧视、项目被砍，结果马斯克跑来评论力挺他。现在全网都在扒他到底是谁、这事是不是真的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Northwestern",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Northwestern（西北大学）这两天突然冲上X趋势，是因为学校在应对亲巴勒斯坦营地抗议时，跟抗议学生达成了一项允许和平示威的协议，结果被保守派网友狂喷“向反犹分子投降”，连马斯克都跑来插一嘴。再加上之前哥伦比亚等名校的抗议被镇压，西北大学这波操作直接成了左右两派互撕的新靶子，大家吵的主要是美国大学到底该不该向政治压力低头。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "tjpw",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "TJPW就是东京女子摔角，一群萌妹子打摔角的日本团体，因为最近有成员突然毕业（退团）或者爆出大新闻，加上比赛片段被疯狂转发，直接冲上趋势。简单说就是：可爱妹子+硬核摔角+粉丝撕逼剧情，谁看了不迷糊？",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "INDvsPAK",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "印度和巴基斯坦这俩老冤家又杠上了，大概率是板球比赛（这俩队打板球跟打仗似的，全世界的印巴人都在刷屏）。热度爆炸是因为印巴关系本来就敏感，哪怕只是普通比赛，两边网友也能在评论区干起来，更别说大赛了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "James Franklin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "James Franklin在X上火了，是因为他作为宾州州立大学橄榄球队主教练，在一场关键比赛后接受采访时，情绪激动地怼了记者关于他执教压力的提问，那段视频被疯转。大家讨论他是因为：有人挺他真性情，有人觉得他快绷不住了，再加上大学橄榄球在美国本来就热度爆炸。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Matt Campbell",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Matt Campbell 是今天 X 上的热门话题，具体讨论内容待补充。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Vigen",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Vigen这话题我也刷到了，但说实话目前信息挺乱的。根据我看到的讨论，它好像是一个和加密/Web3相关的项目或者代币突然火了，一堆人在X上喊单、晒收益截图，还有人说要上大所、要起飞之类的——典型的加密圈炒作叙事，说是可能要首发币安或者背后有大佬站台。\n\n至于为啥上趋势，主要是加密圈那套拉盘引流玩法嘛，KOL集体喊单+空投预期+暴富故事，气氛一烘托就冲上热搜了。不过这玩意儿真假难辨，我没找到特别可靠",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kibbie Dome",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个Kibbie Dome是爱达荷大学那个长得像巨型仓鼠管的室内体育馆，最近因为在橄榄球比赛里球迷扔 tortilla（玉米饼）扔出了圈。说白了就是一个看着很不正经但居然真能办NCAAF比赛的奇葩场馆，因为太出片+行为艺术，被网友翻出来疯传上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Arike",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Arike 这词最近在 X 上火了，说白了就是“开斋节快乐”在尼日利亚约鲁巴语和尼日尔三角洲地区的说法，每到斋月结束那几天，尼日利亚老铁们就会刷屏互相祝福，顺带晒家里的美食和新衣服。它会上趋势基本就是因为穆斯林开斋节这波全球性节日流量，加上尼日利亚网友活跃度极高，跟咱过年刷“新年快乐”一个道理。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Valkyries",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Valkyries（瓦尔基里）突然上趋势，是因为北欧神话里这帮女武神最近在游戏和影视里疯狂刷存在感，比如《战神》新作和一堆二创视频把它们塑造成了又飒又能打的战斗少女。另一个爆点是网友开始拿Valkyries来玩梗，说她们是“神话界007”，一边选英灵一边还搞职场内卷，搞笑图直接屠版。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Virginia Tech",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Virginia Tech又上趋势了，因为这家学校最近出了个挺轰动的新闻——具体是弗吉尼亚理工的枪击案旧事被某个大V翻出来带节奏，还是学校官方发了什么炸裂声明，我手头信息不全，你可以补充下细节我帮你精准吐槽。\n\n这类话题能上趋势，说到底就是“校园枪击”这四个字在美国网上一旦被提起就是自带流量和撕裂感的老伤疤，支持控枪的和反对的直接评论区开战，比追剧还热闹。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Vandals",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "一群\"Vandals\"（网络破坏者/涂鸦者）在 X 上搞事情，可能是集体改名、刷屏式发帖、或者攻占了某个话题标签，像一群熊孩子冲进评论区开始乱涂乱画。简单说就是一波人用同一种身份标识大规模刷存在感，把平台算法整懵了，直接被顶上趋势榜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "hobi",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Hobi是防弹少年团成员郑号锡的昵称，粉丝经常用这个称呼聊他的 solo 作品、新歌、巡演或者近况。这次上趋势通常是因为他有新动态，比如发歌、宣巡演或者一条让粉丝炸锅的更新。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Iowa State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "爱荷华州立大学（Iowa State）最近因为校篮球队在NCAA疯狂三月里爆冷赢了豪门球队，全美热搜直接炸了，球迷都在刷屏喊“Cyclones”。简单说就是：小学校干翻大热门，无名英雄一夜成梗，谁不爱看这种剧本呢？",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Gabby Williams",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Gabby Williams是法国女篮归化球员，最近在奥运会决赛对美国队砍下高分差点掀翻梦之队，加上她颜值高又有故事性（曾效力WNBA又转籍法国），所以在X上被疯狂讨论。另一个爆点是她赛后和美国球员拥抱互动的画面被疯传，网友吵她是'叛徒'还是'追梦人'，话题度直接拉满。",
           "sentiment": "中性"
         },
         "tweets": []
