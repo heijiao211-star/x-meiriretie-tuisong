@@ -1,5 +1,219 @@
 [
   {
+    "date": "2026-12-04",
+    "time": "2026-12-04 12:52",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Rams",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Rams就是公羊队，这两天冲上X趋势主要是NFL洛杉矶公羊的交易/选秀动作加球迷吵架刷屏。简单说就是球队搞事+粉丝互撕，热度自然就起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mahomes",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@PatrickMahomes]：想把所有荣耀和感谢都献给上帝！让我能再次上场做我热爱的事！ChiefsKingdom 这只是开始，下周见！🙏🏽⏰\n\n[@PatrickMahomes]：为他祈祷 🙏🏽",
+          "summary": "马霍姆斯发推感谢上帝让他重返赛场，球迷一边欢呼王者归来一边等着看下周表现。第二条祈祷推文让人摸不着头脑，大家猜他是在为谁祈福，评论区直接变成竞猜现场。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/PatrickMahomes/status/2099711949235945577"
+          },
+          {
+            "url": "https://x.com/PatrickMahomes/status/2124690238828396748"
+          }
+        ]
+      },
+      {
+        "trend": "Chiefs",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Chiefs就是堪萨斯城酋长队，NFL那支最近几年特别猛的橄榄球队，马霍姆斯带队拿了多个超级碗。最近上趋势基本是因为比赛日、交易签约或者季后赛冲冠这些事，球迷刷屏聊得太猛了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chris Jones",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Chris Jones这话题火起来估计是跟某场体育比赛或者娱乐新闻有关，具体得看当天X上大家在聊啥。这种名字上趋势通常是因为突然爆了个大瓜或者有争议操作被网友疯狂转发。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Stafford",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Stafford大概是最近X上突然火起来的一个梗或事件代称，具体指啥得看实时 timeline，但目前基本是网友在拿它玩梗+跟风刷屏。上趋势的原因也比较野生，往往是某个大V或小圈子先带起来，然后算法一推、路人一凑热闹就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Josh Downs",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Josh Downs是美国NFL印第安纳波利斯小马队的接球手，最近因为比赛里高光接球或者伤病消息被球迷刷上趋势。简单说就是球迷在聊他今天打得好不好、能不能上场这类 Fantasy 足球相关的热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "McVay",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "McVay上趋势多半是因为NFL公羊队主帅Sean McVay又整活了——要么是比赛战术骚操作赢球/翻车，要么是交易签约大新闻。这老哥本身就是流量担当，年轻少帅、会玩梗、表情包多，球迷和媒体都爱追着他聊。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Justin Tucker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Justin Tucker 是NFL巴尔的摩乌鸦队的明星踢球手，最近因为被多名按摩师指控性行为不端而上了X趋势，联盟正在调查这事。简单说就是体育圈又一个被曝性骚扰丑闻的大瓜，球迷和媒体都在等调查结果。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Al Michaels",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Al Michaels是美国传奇体育解说员，最近因为他在NFL直播里频繁口误、状态迷离被网友疯狂剪成梗图吐槽，直接整上趋势了。大家一半在怀念他巅峰期的神级解说，一半在喊他该退休了，吵着吵着就火了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kyren Williams",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kyren Williams是NFL洛杉矶公羊队的跑卫，最近因为伤愈复出后连续爆砍大码数、carry全队进攻而冲上X趋势。球迷和 fantasy 玩家都在疯转他的高光集锦和数据分析，说白了就是“这哥们太猛了赶紧关注”的节奏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kelce",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kelce 这词儿突然上趋势，多半是因为泰勒·斯威夫特的男友 Travis Kelce（NFL 球星）又搞出啥大新闻——要么比赛里高光操作，要么俩人在公开场合秀了波恩爱被网友狂转。简单说就是体育圈和娱乐圈的顶流交叉点又炸了，吃瓜群众和球迷一起把他推上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "KCvsLAR",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "KCvsLAR就是快船和湖人的洛城德比，昨晚又打了一场，比分咬得死紧，最后几分钟直接拉满。上趋势主要是两边球星对轰太炸，加上裁判几个哨子有争议，球迷在X上吵翻天了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Andy Reid",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "安迪·里德是堪萨斯城酋长队的主教练，最近因为带队打进超级碗或者拿了冠军又被网友刷上趋势。简单说就是NFL季后赛期间他总在场边出现，赢球后大家又开始聊他的战术和执教传奇。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Myles Garrett",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Myles Garrett 是NFL克利夫兰布朗队的防守端锋，这两天冲上X趋势是因为他在比赛里又搞出恐怖级冲传表现（或因交易/伤病/赛前言论等NBA式话题被球迷刷屏）。简单说：打球猛到让人怀疑他开挂，评论区全在喊MVP和‘这人不是人类’。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Corum",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Corum 是最近 X 上突然火起来的一个词，大概率跟某款游戏、代币或者某个社区事件有关，大家在疯狂讨论和玩梗。上趋势主要是因为信息差加上 FOMO 情绪，有人晒截图带节奏，围观群众跟着转发就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Hannah Hidalgo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Hannah Hidalgo是圣母大学女篮的00后控卫，最近在NCAA疯三杀疯了、数据炸裂，球风又帅又横，直接被球迷吹成“女版欧文”。她上趋势主要是因为疯狂三月连续爆砍高分带队以下克上，加上一堆NBA球星和媒体都在转发她的集锦，热度直接冲出女篮圈。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Max Klare",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Max Klare 是杜克大学的近端锋，2025 赛季结束后宣布转学进入 NCAA 转会门户，因为他是大学橄榄球里排名靠前的近端锋，这一动静直接把球迷圈炸了。会上趋势主要是橄榄球迷在讨论他下一站去哪、哪支球队捡到大便宜，外加转会门户规则和 NIL 的讨论一起被带起来。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Toby Fox",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Toby Fox是《传说之下》和《三角符文》的独立游戏制作人兼作曲，这次上趋势多半是因为《三角符文》新章节上线或者他在推特上发了什么新进度，粉丝集体过年。简单说，就是\"那个一个人写出神级BGM的游戏佬又整活了\"。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Puka",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Puka 是瓦努阿图（不是萨摩亚）一座小岛上的约4万只蹼足蟹，每年雨季它们会集体从森林冲向海岸产卵，场面像红色潮水一样壮观。这次上趋势是因为Puka村建了世界首个斐济弧形建筑庇护中心来保护它们，被游客拍到后在X疯传，大家都在感叹这种螃蟹比人还拼命育儿。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kenneth Walker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "最近X上Kenneth Walker这名字突然刷屏，按热度八成是又出了什么争议或反转新闻，比如被人扒了黑历史或者卷入舆论风波，程序上就把他推上趋势了。总之吧，现在网上要么在骂、要么在吃瓜，当事人估计已经成了话题靶子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "time": "2026-12-03 11:15",
     "source": "trends24.in",
@@ -13426,220 +13640,6 @@
         "summary": {
           "translation": "",
           "summary": "巴西总统卢拉最近又成话题中心了，因为他在国际场合频频发声，比如批评以色列在加沙的行动、推动金砖国家合作，还老跟西方唱反调，网友觉得他像个硬核老头。\n\n他上趋势主要是因为最近金砖峰会前后，他带头喊去美元化，还跟中国、俄罗斯走近，加上国内支持率波动，媒体和网友都在吵他到底是英雄还是麻烦制造者。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-04",
-    "time": "2026-10-04 18:16",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "BahrainGP",
-        "sentiment": "玩梗",
-        "summary": {
-          "translation": "[@F1]：用三个词总结周日的比赛……#巴林大奖赛 🇧🇭 #F1\n\n[@ScuderiaFerrari]：我们的 #巴林大奖赛 图集 📸",
-          "summary": "F1官方带头搞气氛，让大家用三个词总结巴林站——结果评论区全在玩梗吐槽，经典 F1 尔虞我诈现场。法拉利就发了组比赛照片，流量队嘛，发啥都有人捧有人追着阴阳怪气。",
-          "sentiment": "玩梗"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/F1/status/1376428917246947330"
-          },
-          {
-            "url": "https://x.com/ScuderiaFerrari/status/1632495319056367616"
-          }
-        ]
-      },
-      {
-        "trend": "Lucki",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Lucki是美国芝加哥的地下说唱歌手，靠着一堆慵懒又丧的\"药味\"trap歌在年轻听众里封神，最近因为发了新专辑（或者跟别的rapper掐架/合作）突然又火了一把，话题在X上被粉丝刷爆。他能上趋势主要是铁粉战斗力太强，再加上他歌里那种\"抑郁+嗑药+无所谓\"的氛围特别戳当下年轻人的精神状态，一发新东西就炸出一堆玩梗和二创。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "YUJINxLacosteSS27",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "说白了就是韩国女团ITZY的YUJIN和Lacoste搞了波SS27联名，粉丝和时尚博主疯狂转发现场图。能上趋势主要是YUJIN的流量加上Lacoste这季设计确实有点东西，网球风跟工装混搭，围观群众都喊“钱包捂不住”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ferrari",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "法拉利在F1摩纳哥站包揽冠亚军，勒克莱尔主场夺冠激动哭了，汉密尔顿转会法拉利后的首个赛季就拿冠军，直接引爆全网讨论。法拉利粉丝憋了太久，这波终于扬眉吐气，加上汉密尔顿的流量和勒克莱尔的本土情怀，话题自然就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Lewis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "刘易斯（Lewis）通常指的是F1赛车手刘易斯·汉密尔顿，上趋势多半是因为他又破了纪录或者发表了什么重磅言论。这哥们儿在赛车界就是个活传奇，拿冠军拿到手软，还不光是开车厉害，对社会议题也敢说敢做，所以三天两头就上热门。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Padres",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Padres就是美国职棒大联盟（MLB）的圣迭戈教士队，这波上趋势多半是因为比赛搞出大新闻——要么赢球炸裂要么交易或者花边爆了。美国那边棒球热度高，比赛一有劲爆场面或争议判罚，球迷立马刷屏把它顶上去。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ty France",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ty France是美国职棒大联盟（MLB）的一名内野手，最近因为被西雅图水手队交易或指定让渡（DFA）而引发球迷热议。他上趋势主要是因为球迷对球队放弃这位曾经的全明星球员感到震惊和惋惜，讨论度瞬间拉满。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Carti",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Carti 就是那个老爱在推特上搞神秘、发专辑预告发到粉丝精神崩溃的说唱歌手 Playboi Carti。他每次只要一冒泡，不管是发个乱码、换个头像还是突然说“soon”，粉丝就能把话题刷上趋势，因为大家等他的新专辑已经等到快把手机屏幕刷烂了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "McLaren",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "迈凯伦是英国超跑品牌，最近因为F1车队成绩起飞加上发了新车Artura，讨论度直接炸了。大家一边夸它家混动技术牛，一边拿它和法拉利、保时捷比性价比，妥妥的流量密码。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brewers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brewers这波上趋势，主要是密尔沃基酿酒人队（MLB棒球队）最近战绩太猛或者有大交易/大新闻，球迷在X上疯狂刷屏讨论。\n另一个可能是Brewers这词本身被玩梗了，比如精酿啤酒圈或者某个meme又开始整活，具体得看实时推文才确定。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Statcast",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Statcast是MLB用的棒球追踪系统，用雷达和摄像头把球员跑动速度、击球初速这些数据全扒出来，让球迷和分析师能看肉眼看不到的细节。\n它上趋势通常是因为某个球员打出离谱数据——比如击球初速破纪录、跑垒速度逆天，然后数据图被疯转，大家就开始围观了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Good Sunday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "「Good Sunday」就是老外周日爱刷的老传统——大家互相发个「周日快乐」配张图，图一乐儿。今儿能上趋势是因为一堆人拿它当模板整活儿，要么发搞笑自拍蹭热度，要么刷屏给周末加班狗一点心灵安慰。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Milwaukee",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是关于美国威斯康星州密尔沃基市的话题，最近因为2024年共和党全国代表大会在当地举办而火上趋势。\n简单说，就是美国大选年两党开大会，密尔沃基作为主办城市被全网刷屏了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Baylor",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "贝勒大学在NCAA疯狂三月又搞了个大新闻，全民竞猜的完美预测表被他们一脚踢飞。结果这波爆冷直接冲上趋势，全网都在哀嚎自己的预测，顺便感叹这学校是不是自带爆冷体质。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Verstappen",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Max Verstappen 是红牛车队的F1车手，这几年基本把冠军当自家菜地收，四连冠拿得不带喘气的。他上趋势要么是又赢了比赛（太常规了），要么是跟对手或赛会干起来了，总之有他的地方就不缺戏看。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Texas State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Texas State上了趋势，指的是德州州立大学（Texas State University）相关内容突然火了，可能是体育比赛爆冷、校园大事件或者某个学生整活视频疯传。大家凑热闹主要是因为美国大学体育（比如橄榄球、篮球）本来就自带流量，一有争议或名场面就容易冲上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Chourio",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Chourio 指的是棒球新星 Jackson Chourio，这哥们儿最近在MLB打得超猛，各种开轰、盗垒、美技守备的视频在X上疯传，球迷全在刷他。他会上趋势主要是因为太年轻（才20岁）就打出历史级数据，还被拿来跟名人堂球星比，大家惊呼“未来第一人”来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Antonelli",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Antonelli 是最近 X 上爆火的一个名字，大概率跟意大利赛车手 Andrea Kimi Antonelli 有关——这哥们刚被官宣顶替汉密尔顿去梅奔开 F1，还传可能要跳过 F2 直接进大车队，吵得沸沸扬扬。\\n\\n之所以上趋势，主要是 F1 车迷圈炸了：有人觉得梅奔疯了敢押宝 18 岁新人，有人翻他低级别比赛数据说真香，加上汉密尔顿转会法拉利的余震还没完，一来二去就把话题顶起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Chowder",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Chowder这词在美国网络梗里常指那种又浓又稠的汤，或者动画《Chowder》里那个贪吃的小猫。最近上趋势多半是因为有人发了跟浓汤有关的搞笑视频或地狱笑话，然后被疯狂转发玩梗。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cavan Sullivan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cavan Sullivan是个14岁的美国足球小神童，刚跟费城联合签了职业合同，还创了MLS最年轻出场纪录。他已经被曼城盯上了，2027年满18岁就要去英超，所以大家都在刷他。",
           "sentiment": "中性"
         },
         "tweets": []
