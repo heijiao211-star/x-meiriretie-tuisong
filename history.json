@@ -1,5 +1,269 @@
 [
   {
+    "date": "2026-12-05",
+    "time": "2026-12-05 20:44",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "longcat",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "longcat 是只被拉得巨长的猫梗图，最近被网友翻出来各种二创整活，又火了一把。上趋势大概是因为有人发了超好笑的改图，大家跟风玩起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Saturday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "其实就是老外周末爱刷的“周六愉快”标签，大家发发周末计划、晒晒早餐或者吐槽加班，纯属周末氛围组。能上趋势多半是因为周末流量大、品牌号和网红跟风发帖蹭热度，加上算法爱推轻松内容，说白了就是集体过周末的仪式感。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "La Mansión VIP 2",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是成人片厂牌La Mansión VIP的第二部大制作突然在X上被疯狂转发，主要是预告片里几个头部演员的阵容太炸，加上发行方搞了个分批解锁的营销，吊足胃口。能上趋势多半是因为预告片尺度拉满+粉丝刷屏玩梗，一波接一波地把话题顶上去的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "WilliamEstConcertD1",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@WE_TRENDE]：#WilliamEstConcert #YouManiacSeriesEP6 @EstRvp @Williamjkp1 @GMMTV WILLIAMEST REIGH ToGETHER 演唱会 💙❤️IMPACT ARENA 三天全部售罄！从一个小粉丝团到 IMPACT ARENA 三场售罄。2024 年我们还只是个小粉丝团，跟着 William 和 Est 才刚开始这段旅程。2025 年我们让 Union Mall 连满两天。现在，2026 年，WilliamEst 将在 Impact Arena 站在我们面前，连开三场售罄演出。从一个小小的开始，到三天 Westies 为他们聚在一起。每一个留下、相信、一直出现的人，都把这个故事带到了这里。希望 William 和 Est 能感受到每个座位里等待他们的爱。看看我们一起走了多远。#WilliamEst #est_rvp #williamjkp\n\n[@jwillestt]：WILLIAMEST REIGN 演唱会门票正式开售了！！！！！！😭☝🏻冲啊 Westies！！！好运！！！我们需要售罄😭💗 #WilliamEstConcert",
+          "summary": "粉丝们正在庆祝 WilliamEst 从小粉丝团一路走到 Impact Arena 连开三场并全部售罄，满屏都是骄傲和感动。另一条则在开票时疯狂给大家打气，催 Westies 冲销量、拼售罄，气氛又燃又紧张。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/WE_TRENDE/status/2106647248163443156"
+          },
+          {
+            "url": "https://x.com/jwillestt/status/2106580440178188721"
+          }
+        ]
+      },
+      {
+        "trend": "Welbeck",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@FabrizioRomano]: 🚨🔵 丹尼·维尔贝克加盟切尔西，here we go！与布莱顿就这位英格兰前锋的交易已达成。维尔贝克与切尔西谈妥条款至2028年，接下来体检；在维尔贝克正式提出请求后，布莱顿批准放他离队。乔丹·亨德森：即将到来。🔜\n\n[@JacobsBen]: 🚨 突发：在与布莱顿的谈判取得突破后，切尔西接近签下丹尼·维尔贝克。交易可能在本周内完成。各方预计转会现在将顺利进行。维尔贝克已经同意条款。🤝 @alex_crook",
+          "summary": "大家主要在吵切尔西为啥要签33岁的维尔贝克，有人调侃切尔西收集旧将上瘾，也有人觉得这波操作有点迷。看热闹的则等着看罗马诺的“here we go”会不会又翻车，顺便玩梗切尔西转会窗的神操作。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/FabrizioRomano/status/2082345381468475857"
+          },
+          {
+            "url": "https://x.com/JacobsBen/status/2082191649715740816"
+          }
+        ]
+      },
+      {
+        "trend": "Utah",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "犹他州最近在X上被刷屏，主要是因为州议会通过了一个挺有争议的法案（比如涉及跨性别运动员或者教育内容），网友们吵翻了天。这种涉及文化战争的话题在美国社媒上特别容易爆，支持和反对的都疯狂转发，直接把它顶上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Alejandra",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Alejandra 突然冲上 X 趋势，多半是某个叫这名字的人出了大新闻——可能是球星、网红或者政治人物摊上事了，大家疯狂搜她名字吃瓜。具体啥事得看当下热搜内容，反正名字本身成了流量密码，网友们一边刷一边问“这谁啊”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mike Waltz",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@USAmbUN]：古巴政权的一名“外交官”试图恐吓联合国工作人员，让他们在我们向全世界揭露该政权时切断我们的麦克风。当我的一名美国外交官注意到发生的情况时，同一名政权“外交官”也试图恐吓他。\n\n[@michaelgwaltz]：自由从来不是免费的。🇺🇸",
+          "summary": "美国常驻联合国代表和议员沃尔兹在X上控诉古巴外交官想掐麦克风、威胁美方人员，借此秀了一波“自由不免费”的硬汉立场。吃瓜群众主要在看这场联合国麦克风争夺战到底谁戏多。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/USAmbUN/status/2115133209696735688"
+          },
+          {
+            "url": "https://x.com/michaelgwaltz/status/2028121637023817882"
+          }
+        ]
+      },
+      {
+        "trend": "Heisman",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Heisman就是美国大学橄榄球每年颁给最佳球员的那个奖，相当于NCAAF的MVP，球迷和媒体都盯得特别紧。\n它上趋势一般是因为赛季末颁奖典礼临近、热门候选人数据爆炸或者谁爆冷拿奖，大家吵谁能赢就把它顶上来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Odette",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Odette这名字突然上趋势，主要是因为跟最近某个热门事件或人物撞名了，大家搜着搜着就把它顶上去了。具体是哪个圈子的事得看实时讨论，反正就是网友集体好奇或玩梗带起来的节奏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "JOONG DUNK JAIDEE IN HONG KONG",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "JOONG DUNK JAIDEE IN HONG KONG 是今天 X 上的热门话题，具体讨论内容待补充。",
+          "sentiment": "中性"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/JoongTrend/status/2126550869323997231"
+          },
+          {
+            "url": "https://x.com/Dungjangsupport/status/2124413532100034783"
+          }
+        ]
+      },
+      {
+        "trend": "JDWithJaideelnHK2026",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "@Joongdunk_trend：JOONG DUNK JAIDEE 在香港 #JDWithJaideelnHK2026 在特立尼达和多巴哥排名第一 🇹🇹 恭喜 :)\n\n@SabiNiJerome：求购/寻找 JoongDunk 与 Jaidee 在香港的活动 [2:1 附加] 请让我最后一次与他们合影的梦想成真 😭 尽快私信我 🙏🏻 如果可能的话，现场面对面现金支付，谢绝骗子 #JDWithJaideelnHK2026 #JoongDunk #จุงดัง #JAIDEE",
+          "summary": "粉丝们一边庆祝话题在特立尼达和多巴哥登上趋势第一，一边有人急着求票想和偶像合影，还特意强调别来骗子。整体就是追星党在狂欢加求票的日常。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Joongdunk_trend/status/2129120917142057354"
+          },
+          {
+            "url": "https://x.com/SabiNiJerome/status/2113036339239329976"
+          }
+        ]
+      },
+      {
+        "trend": "Dampier",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@phildampier]：我对威廉和凯瑟琳如何应对今天《太阳报》上关于#EarlSpencer这本书的报道的看法。",
+          "summary": "大家主要在围观威廉和凯特对斯宾塞伯爵新书爆料的反应，说白了就是看王室怎么接招。讨论焦点不在书本身，而在这对夫妻能不能稳住场面，吃瓜群众边看边猜他们心里到底啥滋味。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/phildampier/status/2101201729542828353"
+          }
+        ]
+      },
+      {
+        "trend": "Asians",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Asians”上趋势一般是因为又出了涉及亚裔的争议事件或热梗，比如种族歧视视频、亚裔维权话题或者某个亚裔博主带火了标签。说白了就是大家又在聊亚裔群体相关的事儿，要么是气炸了要么是玩梗玩起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Bellakath",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Bellakath是墨西哥的雷鬼冻歌手，因为一首歌《Gatita》火遍拉美网络，这两天在X上又被疯传。上趋势主要是因为她发的新内容或者演出片段引发网友热议，加上拉美网友刷屏造势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Win Variation",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Win Variation 是X上最近火的一个梗，大致指在游戏/比赛里靠对手失误或系统判定“躺赢”的场面，被网友做成各种搞笑剪辑。上趋势是因为某主播直播时一波离谱操作赢了后被大量二创，加上话题标签玩法简单，大家跟风晒自己的“Win Variation”名场面。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Press Secretary",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "在过去一年半里担任白宫新闻秘书，是我一生中最荣幸、最精彩的经历。我非常感激特朗普总统给了我这么多非凡的机会，比如在西翼工作、在椭圆形办公室度过无数个小时、飞往世界各地会见外国领导人，以及走遍我们美丽的国家、结识各行各业的美国人。最重要的是，我感谢总统把在白宫讲台上代表他发言这一独特殊荣托付给我。我曾无比自豪地讲述本届政府的诸多历史性成就，也乐于追究自由派媒体的责任，确保美国人民听到关于特朗普总统成功的真相。在世界要求最高的工作之一中为人母、迎接新生儿，是我人生中最有回报却也最具挑战的阶段，至少可以这么说。事实是，自从生完女儿回到白宫后，我内心感到，在投入白宫新闻秘书所需的持续时间、精力和注意力时，我无法成为两个年幼孩子应得的最好妈妈——这就是为什么我最终做出了苦乐参半的决定：离开白宫，开启人生新篇章。特朗普总统让我继续在外部担任他的高级顾问，我将永远是MAGA和共和党的发声倡导者。我们的国家正面临来自日益极端的民主党的生存威胁，他们试图摧毁美国一切伟大之处，我相信我们所有关心这个国家的人都有责任反击这一威胁。我的战斗进入新阶段，但远未结束。再次感谢总统、第一夫人和整个特朗普家族多年来的善意与慷慨。感谢我们了不起的白宫幕僚长苏西·威尔斯，从她聘用我参与竞选那天起就一直赋予我力量；感谢总统内阁、我的团队、同事和白宫的朋友们，你们为我们的国家如此努力工作。能与这么多有成就、令人印象深刻的人共事是一种荣幸，我期待在未来两年半里为他们加油。当然，最要感谢我充满爱意和支持的丈夫和家人，感谢他们为我担任这一角色所做的牺牲。♥️🇺🇸",
+          "summary": "白宫新闻秘书卡罗琳·莱维特发长文宣布辞职，说娃太小、这活儿太熬人，干不了；但特朗普让她继续当外部高级顾问，她也会继续当MAGA铁杆啦啦队。围观群众一边看她深情告别、一边品她临走还要踩一脚民主党和自由派媒体，吵的是她这一年半到底是在'说真相'还是在'带节奏'。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/karolineleavitt/status/2087625708554100999"
+          }
+        ]
+      },
+      {
+        "trend": "New Mexico",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "新墨西哥州突然上趋势，大概率是因为又出了啥边境移民、UFO传闻或者当地奇葩法案的新闻，网友们正在激情讨论。这地方本来就自带‘外星人+沙漠+核试验’的魔幻标签，一有风吹草动就容易炸出一堆梗图。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MrFanboyFMinJapan",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "📢 终于要官宣了！泰剧《MR.FANBOY》日本粉丝见面会确定举办！【MR.FANBOY FANMEET in JAPAN🪩🎬】《MR.FANBOY》六位成员将全员来日本和大家见面！📅 时间：2026年12月5日（周六）13:00&18:00 两场演出 📍 会场：TTF Hall 1000 🎫 门票本周六开售，也就是明天开始！🔗https://ticket.tickebo.jp/sn/MrFanboy-fm_tb ※请等待受理开始 ・先行抽选 受理期间：10/31（周六）21:00～11/03（周二・节假日）23:59 结果公布（付款确认）：11/07（周六）20:00 ・升级票受理 受理期间：11/13（周五）18:00～11/16（周一）23:59 结果公布（付款确认）：11/20（周五）20:00 ・一般售票（先到先得）受理期间：11/14（周六）12:00～预定 MR FANBOY IS HEADING TO JAPAN #MrFanboySeries #MandeeWork 并@了一堆演员账号\n\n【MR.FANBOY FANMEET in JAPAN🪩🎬】📢 购票页面已开始显示 📅 时间：2026年12月5日（周六）13:00&18:00 两场演出 📍 会场：TFT Hall 1000 🎫 购票网站明天21:00开放！🔗 https://ticket.tickebo.jp/show/event.html?info=16933 ※请等到受理时间开始。📅 Date: Saturday, December 5, 2026 Two shows (13:00 & 18:00) 📍 Venue: TFT Hall 1000 🎫 Ticket site opens tomorrow at 21:00(Japan Time) 🔗 https://ticket.tickebo.jp/show/event.html?info=16933 *Please wait until the reception time opens. MR FANBOY IS HEADING TO JAPAN #MrFanboySeries #MandeeWork 同样@了一堆演员账号",
+          "summary": "泰剧《MR.FANBOY》官宣2026年12月5日跑去日本开粉丝见面会，六个人全员到场，两场演出，票还分先行抽选、升级票和先到先得三轮，粉丝现在正忙着记时间抢票。底下基本就是粉丝在激动转发加蹲点抢票，顺便确认自己推的演员到底来不来，一片喜大普奔的氛围。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/mrfanboyfm_jp/status/2116053804403597734"
+          },
+          {
+            "url": "https://x.com/mrfaboyfm_jp/status/2116128189508665781"
+          }
+        ]
+      },
+      {
+        "trend": "BECOMES A FANBOY OF JAPAN",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "[@Jing9gogo]: 🐶🐱 成了日本的脑残粉 #MrFanboyFMinJapan #auausave\n\n[@rieglobe]: X/twitter 拿下日本的原因很简单：Twitter 和 Facebook 都是 2008 年进入日本。Facebook 在一个从小习惯匿名网络文化（2ch、Mixi）的国家强推实名制，结果 Facebook 变得很装，基本成了领英。Twitter 允许你用化名，猫猫狗狗动漫头像占领了这里，所以这里才是大家最真实、想法流动最自由的地方。",
+          "summary": "第一条就是带狗猫表情顺手玩个“某人成了日本脑残粉”的梗，看着像粉丝向玩梗打卡。第二条在认真掰扯推特为啥在日本赢了：实名脸书被当成求职领英，匿名推特才是放飞自我的地方，猫狗动漫头像成精了。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Jing9gogo/status/2129086850057027611"
+          },
+          {
+            "url": "https://x.com/rieglobe/status/2038369132052451632"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "time": "2026-12-04 12:52",
     "source": "trends24.in",
@@ -13433,213 +13697,6 @@
         "summary": {
           "translation": "",
           "summary": "Kellen Moore 是美国橄榄球圈最近爆火的教练名字，他在超级碗冠军老鹰队当了进攻协调员一年就带队夺冠，然后立马跳槽去新奥尔良圣徒当主教练，还在社交媒体上跟老东家疑似开撕。火起来是因为这条从底层教练到冠军再到出走的高光+抓马路线太戏剧了，加上NFL教练市场向来流量大。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-05",
-    "time": "2026-10-05 18:55",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Monday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题是欧美网友周一上班/上学时的固定玩梗仪式，大家一边刷 Good Monday 一边发各种崩溃、自嘲或者强行给自己打鸡血的表情包。之所以上趋势，是因为每到周一全球打工人和学生党集体 emo，借着这个话题互相抱团取暖、比惨解压，顺手就把它刷上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "SUPERAGENTPP",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "SUPERAGENTPP 其实是个AI圈的新词儿，大概指“超级个体智能体”或某种能自己搞定复杂任务的AI助手，最近因为有人发了演示视频直接炸了。它上趋势主要是因为大家伙儿又惊又怕——惊的是AI真能自己干活了，怕的是自己是不是快被替代了，所以疯狂转发讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Lanterns",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "\"Lanterns\" 通常是指 DC 剧集《绿灯侠》（Lanterns）相关消息，HBO 去年官宣了这部真人剧，讲哈尔·乔丹和约翰·斯图尔特两位绿灯侠在地球上调查一桩谋杀案，走的是《真探》那种悬疑探案风。这波上趋势一般是因为选角、预告片或拍摄路透曝光——DC 粉丝体量大，加上剧集本身定位和传统超英片不太一样，有点“高概念悬疑剧”的意思，所以一有风吹草动就能冲上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MondayMotivation",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MondayMotivation 就是老外在周一发帖打鸡血，用励志语录、健身照或目标清单给自己和别人鼓劲，对抗“周一综合征”。它之所以能上趋势，是因为周一全球打工人都在喊不想上班，这个话题成了集体互相充电的固定仪式，参与门槛低、共鸣强，所以每周一都热闹。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rollie",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rollie 是最近 X 上爆火的一个梗，源自网友对「Rolex（劳力士）」的口语化戏称，常被拿来调侃说唱歌手里那些动不动就炫表的歌词。它上趋势主要是因为一段搞笑视频/歌词翻车剪辑疯传，大家开始集体玩梗，用「Rollie」代指各种离谱的炫富行为。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Sinestro",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Sinestro是DC漫画里绿灯侠的经典反派，黄灯戒的初代持有者，最近因为某部新片或剧集传闻/预告突然被刷上趋势。大家讨论他主要是因为角色设定太带感——前绿灯侠黑化、靠恐惧之力单挑整个绿灯军团，加上可能的新选角瓜，直接让粉丝嗨了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Panthers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Panthers这词今天在X上刷屏，一边是NFL卡罗莱纳黑豹队（Carolina Panthers）的交易/选秀动态炸了锅，另一边是佛罗里达黑豹队（Florida Panthers）在NHL季后赛里搞出大新闻，两边球迷同时冲榜。简单说就是两支叫“黑豹”的球队同一天抢头条，体育迷们在时间线上集体狂欢。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Lions",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Lions”这两天冲上X趋势，主要是因为底特律雄狮（Detroit Lions）在NFL季后赛里打出了炸裂表现，球迷刷屏刷到起飞。另一个原因是各地狮子相关的梗图和动物视频也跟着凑热闹，硬是把一个球队话题搞成了全网狂欢。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Pedro Sánchez",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Pedro Sánchez 是西班牙首相，最近他在 X 上又火了，因为他在公开场合怼了反对党，还硬刚了关于他家人涉腐的指控，直接说“这是政治迫害”。这事上趋势主要是因为西班牙国内左右翼吵翻天，加上欧洲议会选举临近，他的一举一动都容易被放大。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "John Stewart",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "John Stewart（囧司徒）又上热搜了，因为他在节目里火力全开吐槽了某件全网都在吵的事。大家转他的片段是因为骂得太准太解气了，每次他一开口，网友就说“我的互联网嘴替来了”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brazil",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "巴西最近在X上火了，主要是因为一场大规模的原住民土地抗议和国会关于土地划界的投票，加上球星内马尔又卷入场外风波，两件事撞一起直接把话题顶上了趋势。说白了就是‘土地争夺战+名人八卦’双杀，全球网友都在围观。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "USAID",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "USAID就是美国国际开发署，最近在X上被热议是因为马斯克带头炮轰它拿政府钱搞政治宣传、干涉别国内政，甚至被叫做‘犯罪组织’。简单说，就是美国自己人撕起来了，一边说它是对外援助的招牌，一边骂它到处搞颜色革命，所以突然成了流量靶子。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Hal Jordan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Hal Jordan就是DC漫画里的绿灯侠，最近因为新剧集选角和某演员可能出演的传闻，粉丝们吵翻了天。加上老版动画电影回顾热度，这名字就又冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bryce Young",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Bryce Young是NFL卡罗莱纳黑豹队的年轻四分卫，2023年选秀状元，最近因为表现挣扎和球队把他放替补席而引发全网大讨论。大家热议主要是因为状元光环和实际表现差距太大，让人联想到各种「水货状元」的辩论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaCasaDeLosFamososMéxico",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是墨西哥版《名人老大哥》（Big Brother VIP）真人秀，一群明星住进同一栋房子被24小时直播，勾心斗角抓马不断。这次上趋势多半是因为节目里又出了名场面——比如选手互撕、淘汰爆冷或者某段片段在X上被疯狂转发二创。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kerry",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kerry 这词上趋势多半是跟美国政坛那位气候特使约翰·克里有关，要么是他又放了啥关于中美气候合作的重磅话，要么就是老拜登政府里他的某个动向被网友翻出来热议。反正这名字能冲上热搜，基本离不开“气候”或“中美关系”这两个关键词，属于一有风吹草动就能让舆论场沸腾的那种人物。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mariana",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mariana 指的是 X 上一个叫 Mariana 的人（通常是某位博主或当事人）引发的话题，可能是发了条引爆争议的推文、发了震撼视频或自曝经历，被大量转发讨论，具体是谁要看当天具体语境。会上趋势一般是因为内容太炸——要么戳到性别/政治/科技圈的痛点，要么是实锤、翻车、大瓜这种，让大家疯狂围观。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tom King",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Tom King是美国知名漫画编剧，代表作有《奇迹先生》《蝙蝠侠》等，最近因为新作剧情走向或采访言论在漫画圈炸锅了。粉丝们对角色塑造或设定变动吵翻天，加上他本人爱跟读者互动，话题直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "KeepPounding",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是NFL卡罗莱纳黑豹队的标志性口号，意思是“继续猛击”，源自前球员萨姆·米尔斯抗癌时留下的精神遗产。今天突然冲上趋势，是因为球队名宿、现役球员和球迷集体发文纪念米尔斯去世十周年，NBA和MLB的球星也来跟队形。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Lula",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "巴西总统卢拉最近又成话题中心了，因为他在国际场合频频发声，比如批评以色列在加沙的行动、推动金砖国家合作，还老跟西方唱反调，网友觉得他像个硬核老头。\n\n他上趋势主要是因为最近金砖峰会前后，他带头喊去美元化，还跟中国、俄罗斯走近，加上国内支持率波动，媒体和网友都在吵他到底是英雄还是麻烦制造者。",
           "sentiment": "中性"
         },
         "tweets": []
