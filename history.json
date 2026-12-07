@@ -1,5 +1,230 @@
 [
   {
+    "date": "2026-12-07",
+    "time": "2026-12-07 22:23",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Pearl Harbor",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "珍珠港是美军在夏威夷的核心基地，1941年12月7日被日军偷袭直接把美国拉进二战，这两天又上趋势主要是因为12月7日纪念日到了，而且最近中日关系紧张、日本扩军的话题热，网友翻出这段历史互相提醒“别忘本”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Monday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个“Good Monday”话题大致就是网友在周一发帖打卡互相打气，分享新一周的小目标和吐槽开工心情。它上趋势主要是周一固定时间点的集体共鸣，加上品牌和博主常用标签蹭热度，慢慢变成了一个轻松玩梗的周一仪式感。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayMotivation",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "#MondayMotivation 就是老外周一爱刷的“打鸡血”标签，大家发点励志语录、健身打卡、新一周目标之类的给自己和网友鼓劲。它能上趋势是因为周一全球打工人集体需要心理按摩，加上品牌和博主都爱蹭这个流量密码发正能量内容，一来二去就顶上热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sassuolo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "萨索洛是意甲那支绿黑军团，最近因为爆冷赢了强队或者保级/换帅的戏剧性操作被网友刷上趋势。简单说就是小球队搞了个大新闻，大家纷纷围观吐槽。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tesla and SpaceX",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "马斯克旗下两大王牌特斯拉和SpaceX又双叒上热搜了，多半是新车发布、火箭发射或者他又在X上整了什么活儿。这类话题永远自带流量，毕竟科技圈顶流+首富本人下场，吃瓜群众和科技粉都追着看。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Victory Monday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Victory Monday”就是球迷们周一上班摸鱼庆祝自己主队赢球的日子，属于美式体育圈的传统保留节目。一般 NFL 打完周日比赛，赢球那队的粉丝就在周一刷这个 tag 狂喜，输球的就装死，所以每次周末比赛结束它都可能冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Venezia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "威尼斯最近在X上火了，主要是因为当地开始对一日游游客收5欧元进城费，还搞了预约限流，网友吵翻了——有人说保护古城没毛病，有人骂这是把公共城市当景区卖票。加上最近又有大型邮轮差点撞码头、水位异常等新闻叠 buff，话题就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Delia Casanova",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Delia Casanova 是墨西哥资深女演员，最近因去世消息在 X 上被大量悼念，相关作品回顾和同行致敬把她顶上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chapultepec",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Chapultepec是墨西哥城一个超有名的公园和城堡，最近上X趋势大概率是因为公园里出了啥大新闻或者有人在那儿搞了大活动。简单说就是墨西哥的“中央公园+故宫”突然被网友刷屏了，可能是旅游打卡、社会事件或者明星去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "GoldenGlobes",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@goldenglobes]：女士们先生们……金球奖音乐/喜剧类电影最佳男主角得主是提莫西·查拉梅，凭《Marty Supreme》！🌟 #GoldenGlobes\n\n[@goldenglobes]：我们感谢你，莉莉·格莱斯顿！恭喜你拿下金球奖。🏆",
+          "summary": "金球奖官方账号一嗓子喊出提莫西·查拉梅拿下音乐喜剧类影帝，粉丝直接嗨翻,顺便把莉莉·格莱斯顿的获奖也刷了一波存在感。大家一边恭喜一边围观红毯造型和获奖感言，社交媒体上全是'甜茶'粉的尖叫声和表情包。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/goldenglobes/status/2010538598752501820"
+          },
+          {
+            "url": "https://x.com/goldenglobes/status/1744249010037404121"
+          }
+        ]
+      },
+      {
+        "trend": "WilliamEstConcertD3",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@WE_TRENDE]: 如果你看到这条推文，请在评论区留下你最喜欢的水果 WILLIAMEST 传奇 #WilliamEstConcertD3\n\n[@4HYVCKS]: 回头见 williamest 💘☹️💗 #WilliamEstConcert",
+          "summary": "大家沉浸在 WilliamEst 演唱会第三天的氛围里，一个在评论区玩起了“报水果”的互动小游戏，另一个则是带表情的告别。整体就是粉丝追星时的日常发疯和舍不得，没什么争议。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/WE_TRENDE/status/2129743421132927203"
+          },
+          {
+            "url": "https://x.com/4HYVCKS/status/2106649823810318497"
+          }
+        ]
+      },
+      {
+        "trend": "Monterrey",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "蒙特雷是墨西哥北部工业重镇，最近因为举办大型演唱会和体育赛事（比如可能涉及足球比赛或音乐节）在X上被大量讨论。能上趋势多半是当地或拉美网友在刷现场视频、交通状况和吃喝攻略，热闹得像朋友圈在直播。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Megan Fox",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Megan Fox 上趋势多半是因为她又发了新自拍或者在活动上穿了什么大胆造型，网友一边喊‘姐你怎么又美又疯’一边疯狂转发。简而言之就是她的颜值/穿搭/感情动态又双叒戳中吃瓜群众的兴奋点了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Hoy No Circula",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题是墨西哥城的“今日不限行”车辆限号政策，按车牌尾号和空气污染情况决定哪天不能开车上路。之所以上趋势，大概率是因为最近空气差或者政策临时调整，大家在网上查自己今天能不能开车、吐槽限行太折腾。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "PutThatInYourPipe",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个 tag 其实是句英文老话「Put that in your pipe and smoke it」的缩写，意思是「你爱信不信，事实就摆这儿」，常拿来怼人后甩个总结。最近上趋势多半是因为某场争论或名场面后网友集体刷它当结尾杀，翻译过来大概就是「这话你品，你细品」。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mauricio Ochmann",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "墨西哥演员Mauricio Ochmann突然上了X趋势，多半是因为他本人或前任发了啥新动态（这哥们在拉美娱乐圈感情八卦特别多，隔三差五就上热搜）。简单说就是拉美网友在围观他的感情/家庭近况，吃瓜吃嗨了推上去的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "$SPCX",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "$SPCX 是X上围绕太空公司SpaceX上市/估值/股票代码的猜测性讨论标签，并不是真实可交易的股票代码。它上趋势主要是因为马斯克相关话题自带流量，加上散户期待SpaceX未来IPO蹭热度。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "USS Arizona",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "USS Arizona是珍珠港事件中被炸沉的美军战列舰，现在水下残骸成了纪念馆。它上趋势多半是因为又到了12月7日珍珠港纪念日，大家发帖缅怀那2400多个遇难者，顺带提醒别忘了这段历史。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayVibes",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "MondayVibes 就是大家周一发帖吐槽/自嘲开工心情的标签，跟“周一综合征”一个意思。它能上趋势是因为打工人集体共鸣，再配上梗图和咖啡照，每年年初和假期后特别容易爆。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Beyond the Spider-Verse",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "《蜘蛛侠：超越蜘蛛宇宙》新剧照曝光，2027年6月18日上映。🕸️",
+          "summary": "等了几年终于有动静了，2027年这个档期让大家又兴奋又犯嘀咕，怕再跳票。评论区一边狂刷迈尔斯和格温，一边调侃索尼的进度条是不是按世纪走的。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/SpiderVerse/status/2043890756629492205"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "time": "2026-12-06 20:42",
     "source": "trends24.in",
@@ -13510,220 +13735,6 @@
         "summary": {
           "translation": "",
           "summary": "Angel Reese是美国女篮新星，最近因为在WNBA赛场上跟对手Caitlin Clark的激烈对抗火了，两人从大学时代就是宿敌。这波上趋势主要是球迷站队互撕，加上她场内外敢说敢做的性格，流量直接拉满。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-07",
-    "time": "2026-10-07 18:38",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Wednesday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Good Wednesday 就是英语圈每周三固定刷的“周三快乐”梗，跟咱们发“今天周三啦加油”一个意思，只不过老外把它玩成了一个带表情包和祝福语的固定仪式。它能上趋势多半是因为海外网友扎堆跟风发同款文案和搞笑配图，加上有些明星或大V一带节奏，就冲上热门了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaGranjaMX",
-        "sentiment": "吃瓜",
-        "summary": {
-          "translation": "我周日的 #lagranjavpmx lagranjavipmx #lagranjamx #nflsunday #redzone #coffe",
-          "summary": "一群人在推特上为“LaGranjaMX”这个标签吵得热火朝天，核心其实是看NFL周日红区直播时喝咖啡、聊天吐槽，有人还喊着要换标签变成#GranjaVIP。说白了就是周末看球党找个话题聚在一起，边喝咖啡边凑热闹，顺带玩标签游戏。",
-          "sentiment": "吃瓜"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/riveraxap/status/2104272444030693659"
-          },
-          {
-            "url": "https://x.com/DiegoMexTV/status/2106935609319137317"
-          }
-        ]
-      },
-      {
-        "trend": "Hump Day",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "简单说，#HumpDay 就是英语里的“周三庆祝梗”，俗称“翻越驼峰日”或者“熬过一半周”。因为周三是一周工作日的中点，爬过这个“驼峰”，周末就不远了，所以老外在推特上狂发搞笑图、表情包和自嘲段子来打气。\\n之所以上趋势，多半是又到了周三，大家集体在社交媒体上喊累、互相加油，或者借着这个标签发疯吐槽，属于全球打工人的固定解压仪式。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Michael King",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Michael King 这次上趋势，大概率是因为他在 X 上发了关于 AI 编程工具的重磅观点或者产品更新，引发开发者圈大量转发和争论；也可能是某条推文被马斯克或大V翻牌，瞬间爆了。简单说就是科技圈又因为他又吵起来了，一边是支持者觉得他说的对，一边是反对者觉得他在吹牛，热度就这么滚起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tropical Storm Isaias",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "热带风暴伊萨伊斯（Isaias）这几天在X上炸了，因为它一路从加勒比海飙到美国东海岸，狂风暴雨加停电，网友纷纷晒自家窗户被吹成水帘洞。\\n\\n上趋势不光是因为灾情猛，还因为美国那边骂政府预警慢、保险公司装死，热搜里一半是求救一半是吐槽，流量自然就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "dwts",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DWTS就是美国那档《与星共舞》真人秀，每季找一堆名人跟专业舞者配对跳舞，淘汰制。\n它上趋势一般是因为某集播完炸出争议淘汰、评委吵架，或者哪个选手跳得太离谱被网友做成meme刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bauers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Bauers 是推特上最近火起来的一个梗，源于网友对某些叫 Bauer 的人（比如体育圈或网红圈）的调侃和玩梗，大家开始把各种离谱行为都甩锅给‘Bauers’。它上趋势是因为某个出圈视频或事件引爆了话题，然后全网跟风复读，一下就成了流量密码。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Messi",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Messi就是阿根廷球王梅西，这两天又在X上把热搜炸了：他刚在迈阿密国际又整出神仙操作（进球/助攻/绝杀那种），球迷集体高朝刷屏\"GOAT🐐\"。再加上他随便发条动态、或者跟巴萨/阿根廷的老话题一被带节奏，全世界梅粉梅黑就又开战了，热度自然压不住。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Morejon",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Morejon其实是古巴裔美国左投手Adrian Morejon，效力于MLB圣地亚哥教士队。他上趋势多半是因为某场比赛突然爆种——比如三振连连、无安打或者关键时刻救火，球迷集体刷屏讨论他。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "JASPER CONCERT PRESSTOUR",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是 aespa 成员 Ningning 和 Winter 在温哥华看 Jasper 演唱会时被拍到同框的视频/照片突然火了，粉丝疯狂磕这对姐line的私下友情，加上演唱会本身热度高，话题就被顶上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TheDropFX",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "TheDropFX 是一家做视觉特效素材的网站，突然被网友翻出来是因为有人发现它家提供大量免费的高质量特效件，从爆炸到烟雾、从粒子到转场都有。热度上来主要是因为 X 上剪辑圈、短视频博主集体安利，再加上创作者苦于找不到好用又免费的素材，自来水推荐自然就推上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mama G",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mama G 是推特上最近火的一个梗，指的是一个叫“Mama G”的账号或人物，经常发一些夸张、搞笑又带点荒诞的“妈妈式”训话或生活吐槽，因为太有节目效果被网友疯狂转发。它上趋势主要是因为名人或大V转发了，加上梗本身易模仿，大家开始玩二创，就冲上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Vaughn",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Vaughn 现在基本指的是 Vince Vaughn 在 X 上突然被大量玩梗，因为他最近出席活动暴瘦、胡子造型大改，外加一段旧采访和新片动态被反复截出来，网友发现这位曾经的喜剧大叔整个人画风突变。话题上趋势主要是搞笑对比图、'他到底经历了什么'式表情包和怀旧玩梗一起把它推上去的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "$AUTON",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AUTON 是个主打“AI 全自动发帖+互动”的社交媒体工具或协议，说白了就是让机器人账号替你冲浪、发推、点赞、评论区营业。它上趋势多半是因为大家都在讨论用 AI 养号到底会被封还是真能涨粉，加上项目方可能搞了空投或拉盘，一下就炸出来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yelich",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Yelich就是MLB密尔沃基酿酒人队的球星克里斯蒂安·耶利奇，这两天他在X上突然被刷屏，大概率又是因为打出了一场炸裂的比赛或者有什么交易传闻。反正棒球迷圈子里一有他的大新闻，话题就能瞬间冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "October7",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "October7 是网友对 2023 年 10 月 7 日哈马斯突袭以色列事件的缩写称呼，每次巴以冲突升级时都会冲上热搜。因为这事儿是近年来中东最大规模冲突的导火索，全球网友都在站队吵架，所以动不动就被刷上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Padres",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Padres指的是美国职棒大联盟的圣地亚哥教士队，他们因为大手笔签下明星球员、战绩起飞，加上球迷疯狂玩梗，在X上讨论度爆了。简单说就是：这支以前的小透明球队突然变土豪+变强，美国网友一边震惊一边调侃，直接把它送上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Contreras",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Contreras 这波上趋势，多半是棒球圈的 Willson Contreras 又搞出大新闻了——要么是跟老东家小熊的恩怨局打出关键表现，要么就是转会/续约这类操作炸了锅。总之球迷一激动，相关片段和讨论量瞬间飙起来，就把它顶上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Coco Gauff",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "19岁美国网球小将Coco Gauff又在大满贯赛场搞出大新闻了，这次是美网逆转夺冠，直接成为本土新宠。会上趋势不光因为球打得好，还因为她赛前赛后那些敢说敢做的发言和Z世代的个性太吸粉了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Game 4",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Game 4就是某轮系列赛的第四场，通常季后赛打到这已经明牌了，属于战术用尽、全靠球星硬解和心理素质的对撞局。\n\n上趋势多半是因为这局直接点亮“3-1赛点”或者“2-2天王山”的分水岭，手握剧本优势或悬崖勒马全看这一晚，网友边看边吵自然就把它送上热搜了。",
           "sentiment": "中性"
         },
         "tweets": []
