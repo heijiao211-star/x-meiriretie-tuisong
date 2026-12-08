@@ -1,5 +1,249 @@
 [
   {
+    "date": "2026-12-08",
+    "time": "2026-12-08 22:59",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Good Tuesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "「Good Tuesday」就是老外版「周二快乐」，看着像废话但其实是每周二固定刷屏的快乐打卡梗，大家配图配表情包互相问个好。它上趋势多半是因为周二是一周里最难熬也最平淡的一天，这种零成本的治愈问候特容易引发共鸣，加上算法一捧就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Jun Maeda",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "我们想分享一则关于我们的创作者麻枝准的重要公告。详情请参阅附件。",
+          "summary": "VisualArts官方突然发了个关于麻枝准的“重要公告”，但正文一个字没写，只让看附件，吊足了胃口。大家现在一边猜是不是要出事（健康、退休、新作？），一边吐槽这种发帖方式太谜语人。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/VisualArtsUSA/status/2112076543250124825"
+          }
+        ]
+      },
+      {
+        "trend": "Taco Tuesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Taco Tuesday就是老外每周二吃墨西哥卷饼的固定仪式感，最近在X上火了是因为勒布朗·詹姆斯和塔可钟官方玩梗互动，加上一堆人晒自己做的奇葩卷饼。简单说就是个吃货版的快乐星期二，美国人搞出来的饮食文化meme，现在被玩成了全民晒图日。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Angel Beats",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Angel Beats是Key社麻枝准搞的催泪神作，讲死后世界一群少男少女对抗命运顺便找人生意义的故事。突然上趋势估计是哪家平台重播或者出了联动，老粉集体诈尸开始刷“毕业快乐”把话题顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Alexandria Ocasio-Cortez",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "AOC又上X趋势了，大概率是她又发了什么怼共和党或特朗普的狠话，或者在国会跟人吵起来了，反正这位纽约最年轻女议员从来不缺存在感。上趋势原因无非两样：要么她说了句特别辣的话被网友疯狂转发，要么保守派又在组团骂她，两边一吵就热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Senate in 2028",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "[@NateSilver538]：本来这内容该留到下周再发，但管他呢。我在去华盛顿的火车上随手画了画参议院的几种可能局势，想着不如分享一下关于2028年参议院版图在三种情境下会是什么样子的*非常*初步的看法：\n\n[@RonDeSantis]：民主党会拿到55个参议院席位和250多个众议院席位。看看参议院版图，再考虑这么悬殊的众议院差距，共和党在2028年夺回国会非常不可能。可能到2032年才有机会争夺参议院控制权。",
+          "summary": "{\"translation\":\"[@NateSilver538]：本来这内容该留到下周再发，但管他呢。我在去华盛顿的火车上随手画了画参议院的几种可能局势，想着不如分享一下关于2028年参议院版图在三种情境下会是什么样子的*非常*初步的看法：\\n\\n[@RonDeSantis]：民主党会拿到55个参议院席位和250多个众议院席位。看看参议院版图，再考虑这么悬殊的众议院差距，共和党在2028年夺回国会",
+          "sentiment": "中性"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/NateSilver538/status/2118819152538530133"
+          },
+          {
+            "url": "https://x.com/RonDeSantis/status/2117870135956435110"
+          }
+        ]
+      },
+      {
+        "trend": "DisneyStandsWithAbuser",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "“我们怎么才能让库伊拉看起来不像个未来的虐狗狂？”迪士尼：“不知道，给她只宠物狗吧。”“但这说不通啊——”迪士尼：“给她两只狗。”",
+          "summary": "大家拿迪士尼给库伊拉安排两只狗这事开涮——明明是未来的狗贩子反而先养起狗来了；笑点在于编剧的脑回路仿佛就是“多给两只狗，人就显得善良了”，敷衍得离谱。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Saberspark/status/1398674707831037956"
+          }
+        ]
+      },
+      {
+        "trend": "LADSFesteringCultFandom",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是有人在X上吐槽某个圈子（LADSFesteringCultFandom）的狂热粉丝文化像邪教一样有毒，结果引发大量共鸣和转发。能上趋势主要是戳中了大家对饭圈/死忠粉极端行为的集体反感，吐槽声量一下爆了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "北京应严打上海叠纸毒性饭圈",
+        "sentiment": "负面",
+        "summary": {
+          "translation": "两条帖子均为纯话题标签堆叠，无实质正文内容，直译为：#迪士尼支持施虐者 #恋与深空养蛊式饭圈 #北京应严打上海叠纸毒性饭圈",
+          "summary": "这波话题就是网友在集火上海叠纸旗下游戏（尤其是《恋与深空》）的极端粉丝圈层，给扣上「养蛊」「毒性饭圈」的帽子。“迪士尼支持施虐者”这个标签一看就是借题发挥，把饭圈争议往企业对立上带节奏，大家边骂边看戏，热闹非凡。",
+          "sentiment": "负面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Abysskoi0/status/2130296420192395580"
+          },
+          {
+            "url": "https://x.com/sherrycat23/status/2130308823491486047"
+          }
+        ]
+      },
+      {
+        "trend": "hobi",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“hobi”是防弹少年团成员郑号锡的昵称，粉丝一聊起他就用这个词。它上趋势基本是因为号锡有新动态——发歌、发照片、直播或者粉丝搞应援活动，大家一激动就把标签刷上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "CLANNAD",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "CLANNAD是Key社2004年的催泪神作Galgame，动画版被封为“人生三部曲”之一，核心就是古河渚和朋也那条让人哭到脱水的主线。这次冲上趋势大概率是某位大V发了个“CLANNAD是我心中永远第一”的帖，或者正好赶上动画开播周年，一群老粉集体破防回忆杀，评论区全是“又想骗我眼泪”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "tuesdayvibe",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "[@_QueenCharly]：#周二氛围 👑💕\n[@charmarie69]：@LivingL04890173 #奶子周二 #周二氛围",
+          "summary": "大家就是在刷#周二氛围这个标签，有人只发个梗和表情，有人直接借标签推成人内容，画风不太统一。说白了就是拿标签当流量入口，正经玩氛围的和擦边的混在一起，热闹但有点跑偏。",
+          "sentiment": "中性"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/_QueenCharly/status/2122759257107910978"
+          },
+          {
+            "url": "https://x.com/charmarie69/status/1678846709017788421"
+          }
+        ]
+      },
+      {
+        "trend": "Jerry",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Jerry 这波上趋势大概率是因为《瑞克和莫蒂》联合创作者 Justin Roiland 那档子事又被翻出来——他在剧里的配音角色就叫 Jerry，网友一边刷梗一边讨论他被换掉后剧集还能不能看。简单说就是：老粉丝拿 Jerry 当出气筒式玩梗，顺带把动画圈旧瓜重新炒热，话题自然冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "HappyBirthdayNicki",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "祝才华横溢的Nicki Minaj 43岁生日快乐。这位偶像凭借《Pink Friday》等专辑以及史上最高票房女性说唱巡演等成就，已稳固了自己说唱传奇的地位。她获得过多项荣誉，包括先锋奖，并被Billboard评为史上最伟大女说唱歌手。",
+          "summary": "PopBase发贴给麻辣鸡庆生，列举她专辑销量、巡演票房和Billboard封的\"史上最伟大女说唱歌手\"头衔，粉丝在评论区花式吹彩虹屁。不过这种榜单称号一出来，路人难免要嘀咕两句，吵的是她配不配这个历史第一。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/PopBase/status/1997893904499151020"
+          }
+        ]
+      },
+      {
+        "trend": "Senator AOC",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个话题是在聊美国众议员AOC（Alexandria Ocasio-Cortez）被网友喊成“Senator AOC”的事——她其实还是众议员，没当上参议员，但因为她流量大、话题性强，加上最近可能有政策发言或政治动作被热传，大家就半调侃半期待地这么叫。上趋势主要是因为她的名字自带争议和关注度，支持者拿这个称呼表达“她该升参议员了”，反对者则拿来嘲讽，两边一吵热度就上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Immaculate Conception",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Immaculate Conception（无玷始胎）本来是基督教里说圣母玛利亚出生时就没沾原罪的天主教教义，跟‘童贞生子’是两码事。这词上趋势多半是又被网友拿来玩梗或引发宗教/科普争论，毕竟连很多教徒自己都搞混。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Ulrich Siegmund",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Ulrich Siegmund 是个德国选择党（AfD）的地方政客，最近因为一段疑似种族主义言论的视频在 X 上疯传，被骂上趋势。简单说就是他又说了犯众怒的话，网友们一边截屏一边@他，推上热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "John Lennon",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "约翰·列侬又上趋势了，估计是披头士相关纪念日、新纪录片或者AI修复引发讨论。大家聊他多半绕不开音乐传奇、和小野洋子的爱情，还有那声枪响的遗憾。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Saxony-Anhalt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Saxony-Anhalt是德国中部一个州，最近在X上被刷屏主要是因为德国选择党（AfD）在该州民调领先或地方选举相关话题，引发全网对极右翼势力扩张的讨论。简单说就是德国政治版图又抖了一下，网友都在围观这个前东德小州会不会变成AfD的试验田。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Broc Feeney",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "走起，这是野马的地盘🐎 Broc Feeney 是你的 Repco Australia 第16站冠军，在 Tyrepower 塔斯马尼亚超级440赛上！#RepcoSC #Supercars",
+          "summary": "其实就是超级房车赛塔斯马尼亚站，Broc Feeney 开着野马拿了第16站冠军，官方账号发帖庆祝。车迷主要在看野马这赛季是不是真的压了雪佛兰一头，顺便品品 Feeney 这小伙的上升势头。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/supercars/status/2058429527919870042"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "time": "2026-12-07 22:23",
     "source": "trends24.in",
@@ -13528,213 +13772,6 @@
         "summary": {
           "translation": "",
           "summary": "诺贝尔和平奖这两天又刷屏了，因为2025年的奖项刚公布，颁给了一位在战乱地区坚持救助平民的人权活动家。每年10月这个时候大家都会蹲守，看看今年是谁拿了、该不该拿，顺便吵一吵和平奖到底还能不能代表和平。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-08",
-    "time": "2026-10-08 18:59",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Thursday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个标签就是老外版的『周四快乐』，大家周四发推互相打气，毕竟离周末只差一天了。它会上趋势纯粹是因为周四一到，欧美网友集体刷屏找共鸣，属于每周固定节目。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yankees",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Yankees就是纽约洋基队，MLB最土豪的棒球队之一，在中国粉丝不多但在美国是顶流。上趋势八成是因为刚打完比赛，要么赢了同城大都会，要么又在季后赛拉胯被全网嘲。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "FUNtoken",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "FUNtoken是个主打在线娱乐和博彩场景的加密货币，最近因为和几款热门游戏/平台搞联名活动、空投加上社区疯狂刷推又火了一把。说白了就是炒概念+福利拉盘，大家边吃瓜边等下一波利好吧。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dodgers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dodgers就是洛杉矶道奇队，最近又因为砸大钱签下大谷翔平、山本由伸这些巨星，被全网热议。加上他们今年战绩炸裂、比赛经常打得跟全明星赛似的，想不上热搜都难。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brewers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brewers是密尔沃基酿酒人队，美国职棒大联盟的一支球队，因为比赛成绩、球员交易或球迷热议等话题突然上了X趋势。通常是有重要比赛、球员变动或者球迷玩梗出圈，大家才集体刷起来。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Padres",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Padres就是美国职棒大联盟（MLB）的圣地亚哥教士队，最近因为大手笔签下球星、薪资爆炸还打出好成绩，成了球迷和媒体天天讨论的焦点。这队以前常年摆烂，现在突然成了‘土豪强队’，交易截止日又搞了大动作，大家一边惊叹一边酸，所以直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Machado",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Machado这波上趋势大概率是说效力于西汉姆联的巴西中场卢卡斯·帕奎塔的经纪人——或者说跟皇马传出绯闻的那位葡萄牙左后卫努诺·门德斯？其实更可能指的是最近在社媒上被反复提起的\"Machado\"——巴西前锋马查多，或者哪个政坛人物。反正X上突然被刷屏，基本上不是转会窗爆料，就是某个大V发了个梗图带起来的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Boone",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Boone 这个梗源自一条爆笑推文，讲一个叫 Boone 的人在各种离谱情境下做出匪夷所思的操作，网友疯狂跟风接龙。因为实在太有画面感又容易套用，各路网友拿自己的职业、生活场景疯狂改编，直接把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "NLCS",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "NLCS就是美国职棒大联盟国家联盟冠军系列赛，简单说就是国联两支最强球队打一个七场四胜的系列赛，赢了就能进世界大赛。它上趋势一般是因为比赛打到抢七、出现逆转好戏或者某队终于破咒晋级，球迷一激动就把话题刷上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rays",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rays 这波上趋势主要是因为坦帕湾光芒队（MLB棒球队）最近比赛打得凶，球迷刷屏刷出来的。另一个原因是加密货币圈同名项目也跟着凑热闹，两拨人撞一块儿直接把它顶上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mamdani",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "纽约选出了个00后印度裔穆斯林社会主义者当市长，主打免费公交、免费托育、冻结租金，把民主党建制派和右翼都整不会了。\n他能刷屏是因为川普亲自下场骂他、左翼网红疯狂造神，24岁素人爆冷掀翻两党建制，红蓝两边都把他当最新文化战争符号。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "GARRETT MITCHELL",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Garrett Mitchell 是酿酒人队的外野手，最近因为一场比赛中完成了一个超离谱的接杀或者关键全垒打，视频在 X 上被疯狂转发。大家都在刷他的神仙操作，加上美国体育圈本来就爱造梗，直接冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Carrie",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Carrie 是《欲望都市》里的女主角 Carrie Bradshaw，最近又上趋势了。原因八成是戏外那点事：要么是演员 Sarah Jessica Parker 的新剧或采访被翻出来，要么是剧里某个情节被网友拿来当 memes 吵起来了，反正这角色身上永远不缺「爱情观」「消费主义」「Girl Boss」的吵架素材。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "ThisIsMyCrew",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "ThisIsMyCrew是一波X上的晒友情/晒团队热潮，大家发合照或短视频配上这个标签，介绍自己身边那帮最铁的人。说白了就是集体出动的“这是我的人”时刻，刚好在社群里互相艾特带节奏，轻松就刷上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cancun",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cancun（坎昆）是墨西哥的滨海度假城市，最近又冲上X趋势，多半是因为欧美那边不是放春假就是赶上旅游旺季，一堆人晒海滩照和party视频刷屏，再加上它本来就是美国人的“后花园”，一有动静就容易被顶上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Grisham",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Grisham 指的是美国作家约翰·格里沙姆（John Grisham），最近因为在一档播客里公开吐槽某位政治人物或法律事件（具体看当天新闻）突然翻红，网友纷纷搬出他的法律惊悚小说来玩梗。\n另一个可能是 X 上某个叫 Grisham 的记者或用户发了一条爆款推文，内容涉及法庭、政治或媒体黑幕，引发大量转发和恶搞，所以直接冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Aaron Ashby",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Aaron Ashby是密尔沃基酿酒人队的左投手，今天因为先发投出超强表现（或者是交易流言/伤愈复出）被球迷刷上了X趋势。简单说就是：棒球圈今天都在聊这个年轻投手又行了，或者他终于要被送走了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Susan Dell",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Susan Dell（苏珊·戴尔）是戴尔科技创始人迈克尔·戴尔的妻子，本身是慈善家、时装设计师和LGBTQ+权益支持者，她和丈夫共同运营戴尔基金会。她偶尔会因公开露面、慈善捐赠或政治捐款（比如支持候选人）上X趋势，最近上趋势可能是因为某次公开活动或政治相关表态引发讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WinOurWay",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WinOurWay 是 X 上一波网友抱团刷的话题，大家用它分享自己不走寻常路、照样赢麻了的经历，主打一个反内卷、反标准答案。\n 之所以上趋势，是因为太多人受够了“成功只有一种模板”的爹味说教，看到有人晒出“我按自己方式活也挺好”的真实故事，瞬间共鸣炸了，疯狂转发接龙。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Angel Reese",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Angel Reese是美国女篮新星，最近因为在WNBA赛场上跟对手Caitlin Clark的激烈对抗火了，两人从大学时代就是宿敌。这波上趋势主要是球迷站队互撕，加上她场内外敢说敢做的性格，流量直接拉满。",
           "sentiment": "中性"
         },
         "tweets": []
