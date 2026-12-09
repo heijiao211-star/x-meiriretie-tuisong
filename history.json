@@ -1,5 +1,216 @@
 [
   {
+    "date": "2026-12-10",
+    "time": "2026-12-10 01:27",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Sonic 4",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Sonic 4》电影要来了，预告和官宣消息一出，粉丝全在刷屏讨论。因为前三部票房不错、金·凯瑞演技圈粉，外加这次角色和剧情新爆料，大家自然把它顶上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Wednesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Good Wednesday 是 X 上每周三固定刷屏的“周三愉快”打卡梗，大家发早安图、表情包和祝福互相打气。能上趋势主要是因为话题标签简单好跟、参与门槛低，加上周三刚好是一周中段，打工人集体靠它续命调侃。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "FOMC",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "【今日直播】美联储主席鲍威尔 #FOMC 新闻发布会，美东时间下午2:30：https://www.federalreserve.gov/ https://www.youtube.com/federalreserve",
+          "summary": "说白了就是全网蹲鲍威尔这场发布会，想听他对利率到底松不松口。大家一边盯措辞猜加息降息，一边等着看他被记者追问时打不打太极。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/federalreserve/status/1968298730806980778"
+          }
+        ]
+      },
+      {
+        "trend": "Tax the Rich",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个话题就是网友们又在喊“对富人多收税”，主要是最近一些富豪避税或财富不平等的新闻被爆出来，让大家觉得太不公平了。加上 X 上很多左翼大 V 和普通打工人都在转“亿万富翁财富涨了多少、税却交得比秘书还少”的图表，一下子就炸上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Hump Day",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Hump Day就是周三，英语里把一周比作爬山，周三正好是爬到半山腰最累的那天，翻过去就离周末不远了。这个话题每次到周三就会自然冒上趋势，因为大家都在发梗图吐槽'熬过今天就好'，属于打工人每周固定团建。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Silver",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Silver 这波上趋势，大概率是币圈或贵金属圈又整活了——要么是某个叫 Silver 的 meme 币被猛拉，要么是白银价格异动带起一波讨论。总之就是有人赚钱有人踏空，群众围观吃瓜顺手推上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sir Lancelot",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sir Lancelot 是亚瑟王传说里最帅最能打的圆桌骑士，最近因为某部新片选角或游戏联动被网友翻出来疯狂讨论。上趋势大概是因为大家又在吵他到底算不算‘绿了老板’的渣男，经典伦理梗永不过时。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Shadow",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Shadow 这波上趋势，大概率是因为某个跟隐私/匿名相关的工具或事件突然被疯传，比如匿名浏览器、加密通讯，或者某位大佬发了条关于“数字影子身份”的帖子引爆讨论。说白了就是大家又开始集体焦虑“我在网上到底留了多少痕迹”，然后一窝蜂去聊怎么藏好自己那点数字尾巴。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "La Mansión VIP 2",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，La Mansión VIP 2 是最近在 X 上被大量转发的一个成人向内容话题，名字看着像“VIP豪宅”第二季，实际多指相关视频/账号在推的付费或泄露内容。它会上趋势主要是因为短视频片段和资源链接被反复搬运，加上吃瓜群众跟风搜，热度就被顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "NDAA",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个 NDAA 就是美国每年都要过的《国防授权法案》，管军费预算和国防政策的那种大框架法案。这次上趋势是因为里面又塞了涉台、对华限制之类的条款，每次到审议节点中文圈就会热议一轮。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Fed",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "美联储又上热搜了，因为大家盯着它到底啥时候降息、鲍威尔又要出来讲话，市场全在猜。说白了就是利率一动，房贷、股票、汇率全跟着晃，网友不聊它才怪。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Happy Hump",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Happy Hump 就是周三到了、一周过半的快乐梗，大家发骆驼表情包、喊\"熬过今天离周末就不远了\"来互相打气。能上趋势主要是打工人太需要这种小确幸了，加上各种魔性骆驼meme和固定tag刷屏，每周三准时报到。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "รักแห่งสยามTheMusicalGALA",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是泰国经典电影《暹罗之恋》改编的音乐剧GALA演出，最近在X上被粉丝刷屏，因为官方放出了GALA场次的卡司和片段，勾起一大波回忆杀。简单说就是：当年虐哭你的青春片成音乐剧了，粉丝集体上头把它顶上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Morelos",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Morelos是墨西哥的一个州，这波上趋势多半是因为当地出了大新闻——要么是治安暴力事件（这州近年常因贩毒集团冲突上新闻），要么是政治人物表态或选举相关动态被疯转。简单说就是墨西哥莫雷洛斯州又搞出个大动静，网友在转发现场视频或官方回应。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "WednesdayMotivation",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "WednesdayMotivation 就是老外版的“周三打鸡血”，大家在这天发励志语录、健身打卡、工作鸡汤来撑过一周最难熬的中间点。\n能上趋势主要是因为它是个固定周更话题，加上品牌号、健身博主和打工人都在蹭，每周三都能稳定刷一波存在感。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "TPUSA",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "TPUSA就是Turning Point USA，一个在美国校园里搞保守派活动的青年组织，最近因为查理·柯克相关事件又被顶上热搜。这回上趋势是因为柯克在活动后遇袭的消息炸了锅，左右两派在X上疯狂对线，话题度直接拉满。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Metal Overlord",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，Metal Overlord是《刺猬索尼克》系列里的一个机械 Boss 角色，最近因为游戏新作或联动消息被老粉翻出来刷屏。上趋势主要是因为情怀党疯狂玩梗+晒图，加上索尼克圈子本身讨论度高，一有人带头就炸了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "El Palacio de Hierro",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "El Palacio de Hierro 是墨西哥一家挺高档的百货公司，最近在 X 上被刷上趋势，多半是因为它家某个广告、营销活动或者跟某个热点事件绑上了，网友们要么在夸要么在吐槽。\n简单说就是墨西哥版的“老牌高端商场”突然因为一条社媒内容火了，大家围观、玩梗、站队，顺手把它送上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "justinsocidev",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个标签看起来像是个用户名拼错了或者小圈子内部梗，大概率是某个推特用户 ID 被带上了趋势，不是啥大众事件。会上趋势多半是因为少量账号集中刷屏或者算法误推，跟真正的热门话题不是一回事。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Apple iPad",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "iPad又上X趋势了，这次是因为苹果刚发布的iPadOS新功能和M4 iPad Pro的争议——有人夸生产力爆表，有人吐槽买后爱奇艺。说白了就是每次苹果更新iPad都绕不开‘到底能不能替代电脑’这个老梗，大家吵着吵着就上热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "time": "2026-12-08 22:59",
     "source": "trends24.in",
@@ -13565,213 +13776,6 @@
         "summary": {
           "translation": "",
           "summary": "Demond 这个标签最近在 X 上火起来，主要是因为一位名叫 Demond 的用户发了一段极其离谱又搞笑的视频（比如用脚弹钢琴或者对嘴翻车），结果被全网当成梗来二创和吐槽。大家刷它上趋势，纯粹是因为太好笑了，加上算法拼命推，两天内就传疯了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-09",
-    "time": "2026-10-09 18:58",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Cowboys",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个趋势一般是在聊NFL的达拉斯牛仔队（Dallas Cowboys），美国最有关注度的职业橄榄球队之一。牛仔队粉丝基数巨大、争议也多，赢一场或输一场都能被全网讨论上热搜，X上的热门话题大多是比赛结果、球员表现和各种玩梗吐槽。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "New Yorker",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "\"New Yorker\" 最近在 X 上趋势，主要是因为《纽约客》杂志发了一篇重磅报道/评论，内容涉及当下美国政治或文化的敏感争议点，被大量用户截图转发并激烈讨论。简单说就是这本老牌文化杂志又扔了颗“舆论炸弹”，支持的和反对的都在疯狂引用，直接把话题顶上了趋势榜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "PPHALLOWEENPARTY",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "PPHALLOWEENPARTY 是最近 X 上很火的一个万圣节派对话题标签，大概率是某大型活动、品牌或博主发起的线上狂欢。因为万圣节期间大家本来就爱跟风晒造型、玩梗，加上话题容易被算法推荐，所以一下子就冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "RED Friday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "RED Friday 是粉丝们为了庆祝泰勒·斯威夫特重录专辑《Red》而自发刷起来的话题，大家统一穿红色或发红色元素来应援。它会上趋势主要是因为全球霉粉基数太大、行动力又强，一到这种纪念日就疯狂发帖，自然就把话题顶上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nisha",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Nisha 是 Dota 2 职业选手 Michał Chybiorz 的 ID，常年效力于 Secret 战队打中单，以操作细腻、英雄池深著称。最近他上了趋势，多半是因为在关键比赛里打出了离谱的个人秀，或者突然宣布转会/退役之类的消息，让刀圈玩家集体炸锅。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jerry",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jerry 这次冲上 X 趋势，大概率是指某只叫 Jerry 的猫或狗（也可能是《猫和老鼠》里的老伙计 Jerry 又被网友翻出来玩梗），因为一段搞笑视频或 meme 集中爆发式传播，大家一边“哈哈哈哈”一边疯狂转发。这种老 IP 或萌宠一旦被某个爆款帖带节奏，就很容易形成集体回忆杀，顺便调侃成“我童年最爱的老鼠/猫又回来了”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bucs",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Bucs 是 Tampa Bay Buccaneers（坦帕湾海盗队）的缩写，一支 NFL 美式橄榄球队。这话题上趋势基本就是比赛日到了——要么赢了球球迷炸锅刷屏，要么输了球全网开会骂教练骂四分卫，反正 NFL 比赛日 Bucs 上趋势跟吃饭一样正常。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AvatarSevenHavens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AvatarSevenHavens是用户对《阿凡达》里潘多拉星球“七重天堂”这个虚构场景的集中玩梗，把纳美人信仰中的灵魂归宿和现实梗图剪辑在一起。它上趋势主要是因为《阿凡达3》新预告和片名副标题官宣，粉丝集体翻出老设定疯狂二创，加上X的算法把相关迷因推成刷屏级话题。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Pavi",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Pavi 这波上趋势主要跟一个叫 Pavi 的账号/人物突然火了有关，大概率是发了条爆梗内容或者被大V带节奏，具体得看当天热搜是聊他整活还是翻车。\n简单说就是网友集体玩梗或吃瓜把他顶上了趋势，属于那种“你一天没刷首页就完全看不懂大家在嗨啥”的类型。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "KOLs",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "KOLs 就是‘关键意见领袖’，说白了就是各平台上有粉丝、能带节奏、能带货的那帮网红博主。这话题上趋势一般是因为某大V翻车或者品牌砸钱找KOL推广，大家就围着讨论谁真靠谱、谁在割韭菜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Todd Bowles",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Todd Bowles是坦帕湾海盗队的主教练，最近突然冲上X趋势是因为他带队在NFL季后赛里打出了一场让人惊掉下巴的比赛（赢球或者超神战术），球迷们刷屏刷疯了。老哥平时低调得像隐形人，这次靠实力硬生生把自己送上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ferguson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ferguson又上热搜了，因为当地又出了涉及警察的命案，大批人上街抗议，跟十年前Michael Brown那次一模一样的剧本。简单说就是美国种族和警察暴力这俩火药桶又炸了，全网都在刷#Ferguson。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "0xGems",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "0xGems 说白了就是大家在 X 上互相安利的\"链上宝藏\"项目，一堆加密货币玩家想赶在暴涨前挖到下一个百倍币。它上趋势主要是因为蹭上了新项目密集上线、空投和 meme 热潮，人人都想淘金，热闹得很。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "150 MW",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“150 MW”突然上推特趋势，是因为OpenAI宣布要在德州建一个150兆瓦的数据中心给AI算力用。大家一看这数字直接炸锅——这相当于一个中型城市的总耗电量，聊AI竞赛顺手就聊起了电从哪来。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Trinitarios",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Trinitarios是美国纽约一个臭名昭著的多米尼加裔街头帮派，以砍刀暴力和招募未成年人闻名。最近因为又爆出涉及青少年的暴力事件或大案，引发网友关注上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Peru",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "秘鲁突然冲上趋势，十有八九是因为政治又双叒叕出大新闻了——总统支持率跌到个位数、国会弹劾戏码反复上演，或者利马又爆发大规模抗议。这国家最近几年换了六个总统，每次上热搜基本都离不开‘弹劾’‘紧急状态’‘美元汇率狂飙’这几件套，网友已经见怪不怪了哈哈哈。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ceedee",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ceedee 就是 NFL 达拉斯牛仔队的明星外接手 CeeDee Lamb，最近因为他续约谈判陷入僵局、可能罢训缺席比赛而炸上热搜。大家之所以疯狂讨论，是因为他可是联盟顶级接球手，牛仔队不给大合同球迷急得不行，再加上 fantasy 玩家也怕没他数据降。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jalon Daniels",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jalon Daniels是堪萨斯大学橄榄球队的四分卫，最近因为带队爆冷赢球+个人数据炸裂，在X上被球迷刷屏讨论。简单说就是一个大学橄榄球黑马QB突然打出身价，大家都在猜他会不会冲进NFL选秀热门。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "troye",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Troye Sivan（戳爷）因为发了新歌/新MV或者有啥抓马发言，在X上被粉丝疯狂讨论刷上了趋势。简单说就是他每次一有动静，全球网友都跟过年似的，流量密码实锤。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nobel Peace Prize",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "诺贝尔和平奖这两天又刷屏了，因为2025年的奖项刚公布，颁给了一位在战乱地区坚持救助平民的人权活动家。每年10月这个时候大家都会蹲守，看看今年是谁拿了、该不该拿，顺便吵一吵和平奖到底还能不能代表和平。",
           "sentiment": "中性"
         },
         "tweets": []
