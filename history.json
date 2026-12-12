@@ -1,5 +1,223 @@
 [
   {
+    "date": "2026-12-13",
+    "time": "2026-12-13 03:03",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Go Navy",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@NavyFB]：标准摆在那儿，不是白给的，是挣来的。#GoNavy | #BeatArmy\n\n[@NavyFB]：传统永不毕业。#GoNavy | #RollGoats",
+          "summary": "这波就是海军橄榄球队在赛前造势，核心口号是'标准靠挣不靠给'，顺便预告要干翻陆军。整体氛围就是校队死忠的赛前嘴炮和仪式感拉满的喊话。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/NavyFB/status/2120909490492993848"
+          },
+          {
+            "url": "https://x.com/NavyFB/status/2099890994976108789"
+          }
+        ]
+      },
+      {
+        "trend": "Emegha",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "埃马纽埃尔·埃梅加在切尔西最近四场比赛中打进四球后发了这条动态 😅🕺",
+          "summary": "切尔西球迷在疯传埃梅加最近四场进四球后发的那条动态，表情和配图味儿太冲，大家都在猜他是在自嘲还是在嘚瑟。评论区一半人在玩梗刷他这舞姿，一半人在认真吵他到底该不该进首发。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/footballontnt/status/2129486051534111216"
+          }
+        ]
+      },
+      {
+        "trend": "Wrestlepalooza",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Wrestlepalooza是X上突然火起来的一个摔角梗，把WrestleMania和palooza拼在一起，网友拿来调侃各种离谱摔角场面或者疯狂赛事阵容。它能上趋势主要是因为摔角粉丝在玩梗接龙，加上有人发了抓马剪辑视频，一晚上就被转疯了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Isak",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Isak这话题突然冲上X趋势，主要是因为纽卡斯尔前锋亚历山大·伊萨克在比赛里又进球/又爆种了，球迷和媒体直接刷屏。加上转会窗前后总有豪门跟他传绯闻，一点风吹草动就能把话题顶上去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Al Leong",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Al Leong是80-90年代好莱坞的黄金配角，几乎每部动作片里都有他——演那些面无表情的亚洲打手、忍者或者小喽啰，虽然台词少得可怜，但镜头一晃你就觉得似曾相识。这次上趋势是因为又有网友翻出他的经典角色做合集，大家才发现原来童年记忆里那些动作片里的‘熟脸’都是同一个人，加上他2018年去世的消息再次被感慨，怀旧情绪一上来就冲上热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Gakpo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Gakpo是荷兰前锋科迪·加克波，最近在利物浦和荷兰队比赛里连续进球助攻，球迷在X上疯狂刷他的名字和表情包。赶上欧冠和大赛节点他状态爆棚，表现抢眼到大家都在讨论，所以就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Bivol",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Bivol 是俄罗斯轻重量级拳王德米特里·比沃尔，最近因为跟贝特比耶夫的世纪统一战（或者二番战）在 X 上被拳迷刷屏。他技术流打法圈粉无数，加上和贝特比耶夫那场争议判罚/复仇话题太炸，一有比赛或结果就直接冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Wirtz",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Wirtz（弗洛里安·维尔茨）是勒沃库森的德国天才中场，最近因为转会传闻+国家队高光表现被疯狂讨论。上趋势主要是因为球迷在吵他下一站去拜仁、皇马还是曼城，加上德甲和欧冠的炸裂数据让全网都在吹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MCICHE",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "MCICHE最近在X上被刷屏，大概率是因为某个梗图、争议言论或者新作品突然引爆了讨论，网友们玩梗或开撕把它顶上了趋势。总之就是那种“刷着刷着满屏都是这个词”的爆款现象，背后多半有吃瓜或狂欢的成分。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Welbeck",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Welbeck这波上趋势，主要是因为球迷在热议他的最新表现或转会传闻，比如关键时刻进球或者合同动向，一下子把话题带火了。简单说就是大家又在聊这位老将的动向和状态，热度直接冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Jake Lang",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个Jake Lang是去年国会山骚乱里被抓的那个“牛角男”式人物，最近因为被判刑又在X上被炒起来了。简单说就是右翼圈拿他当“政治犯”炒作，左翼骂他是暴徒，两边对线把他顶上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Leeds",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Leeds 这波上趋势，主要是因为利兹联队比赛或转会相关的球迷讨论突然炸了，加上本地新闻或梗图在 X 上被大量转发。简单说就是英超/英冠球迷和 Leeds 本地人一起把话题顶上去了，属于足球+地域话题的常规爆发。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Saturday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Good Saturday”其实就是海外网友周末发推打招呼的固定短语，类似咱朋友圈的“周六愉快”，配上咖啡、阳光、遛狗照片就能发。它上趋势是因为周六一到大家集体刷屏互相祝福，加上话题标签容易被算法推，轻轻松松就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Caturday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Caturday就是网友把周六变成“晒猫节”，大家集体发猫咪沙雕图、表情包和日常糗事，图个乐呵。之所以上趋势，是因为这标签每周六雷打不动被猫奴们刷起来，加上宠物内容天然容易病毒传播，慢慢就成了固定梗。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Punk",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Punk 这波上趋势主要是因为最近复古朋克风又火了，加上一些明星穿了铆钉皮衣、鸡冠头造型出街被疯转，带起了一波怀旧潮。简单说就是年轻人开始把70年代的叛逆穿搭当新潮流玩，老朋克看了直呼内行。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Serbia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "塞尔维亚最近在X上被刷屏，大概率是因为又出了涉及科索沃、欧盟关系或者国内抗议的新闻，欧洲火药桶的日常上分。这国家长期以来夹在俄欧之间反复横跳，一有风吹草动各国网友就搬板凳吃瓜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Papoose",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Papoose是美国纽约的老牌说唱歌手，在嘻哈圈混了二十多年，这回上趋势主要是跟老婆Remi Ma分手/撕破脸的八卦闹的，网友们都在站队吃瓜。简单说就是圈内老夫妻档BE了，大家一边听他的老歌一边刷段子讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AK-47",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "AK-47就是那把传说中的苏联老步枪，皮实耐造、便宜量大，全球哪儿都能见到它。最近上趋势多半是因为哪部游戏/电影又拿它当主角，或者哪个热点地区又出镜了，网友顺手就把它刷上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Maximo Adams",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Maximo Adams 是个突然在 X 上刷屏的名字，大概率是某个新人球员或者选秀相关的年轻运动员被网友扒出来了。能在趋势上冒头，要么是他打出了炸裂表现，要么就是网友在玩梗造神，这种名字一细看就发现大家都在问“这谁啊”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "LIVLEE",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "LIVLEE是一个突然在X上冒出来的神秘名字，大概率是某个新冒头的网红、品牌或虚拟角色，靠一段病毒式内容或争议性操作引爆了讨论。能上趋势主要是因为标签刷屏加好奇网友集体玩梗，大家都在问“这人/东西到底是谁”，流量滚雪球就冲上热门了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "time": "2026-12-12 04:15",
     "source": "trends24.in",
@@ -13603,217 +13821,6 @@
         "summary": {
           "translation": "",
           "summary": "Chubb（安达保险）是美国一家大型保险公司，这两天冲上X趋势主要是因为它被卷进了一桩大交易——据报道，激进投资者施压或重大并购/股份变动相关消息引发市场关注，具体看时效新闻。简单说就是保险巨头有大动作，华尔街和财经圈都在盯着看。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-12",
-    "time": "2026-10-12 19:24",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Monday",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "早上好，周一快乐☀️🌸 愿你这一周有个美好的开始，充满平静、正能量，还有那些让你会心一笑的小瞬间。愿新的一周带给你新的希望、好状态，还有满满的感恩理由。❤️ 祝你周一愉快！✨",
-          "summary": "这是一条标准的正能量早安帖，没什么争议也没什么梗，就是博主在给粉丝喂鸡汤打气。围观群众基本就是点赞打卡、互相问好，主打一个情绪价值。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/TheTrudyTimes/status/2101955616625348735"
-          }
-        ]
-      },
-      {
-        "trend": "Columbus",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是美国右翼活动家 Charlie Kirk 在犹他州大学演讲时被枪杀的事件，X 上炸了锅。因为Kirk 是特朗普的铁杆盟友、Turning Point USA 创始人，这事直接点燃了政治暴力和言论自由的大讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "2026MAMAVOTE",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "2026MAMAVOTE是各韩团粉丝为自家爱豆在MAMA颁奖礼上刷票冲榜的联合行动，各家超话里都在疯狂拉票、换票、组织投票教学。会上趋势是因为2026年MAMA临近，粉丝为了把偶像送上奖台开始集体发力，投票、打卡、控评一条龙，相关帖子和话题自然被顶上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "njkopw",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "抱歉，关于\"njkopw\"这个话题我查不到真实可靠的信息，它看起来像是一串没有实际含义的随机字母，我没办法瞎编一个趋势来说给你听。\n\n如果你是想测试我，或者这只是拼手误打出来的，那你直接把话题的准确内容、或者相关的截图/上下文发给我，我再帮你分析它为什么火了～",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MondayMotivation",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MondayMotivation就是老外版的“周一打鸡血”，网友们周一发点励志语录、健身照或者咖啡图，互相打气熬过一周开头。\n它每周一固定上趋势，因为打工人和学生党都需要点心理按摩才能面对新一周，加上品牌和博主跟着蹭热度。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ravens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "{\n  \"summary1\": \"Ravens（巴尔的摩乌鸦队）是美国NFL的一支职业美式橄榄球队，最近因为一场关键比赛或球员交易/签约登上了X趋势。\",\n  \"summary2\": \"具体来说，可能是乌鸦队在季后赛中赢球、拉马尔·杰克逊打出MVP级表现，或者球队搞了个大新闻，让球迷和体育媒体疯狂刷屏。\"\n}",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "hanbin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "hanbin大概率是指韩国男团ZB1的成员成韩彬（Sung Hanbin），他本身就有固定粉丝群体，随便一个舞台、活动生图或者和队友的互动都容易被刷上趋势。这次上榜多半又是有新物料或话题点（比如回归、节目、争议、饭拍出圈），粉丝集中发帖带 tag 就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Falcons",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Falcons是美国职业橄榄球大联盟NFL的一支球队，全称亚特兰大猎鹰队，最近因为比赛中的争议判罚或关键失利被球迷疯狂刷屏吐槽。此外也有可能是其他叫Falcons的体育队伍或话题突然爆出大新闻，总之就是体育圈那点事儿让推特网友集体破防了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Penix",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Penix 这词突然冲上热搜是因为老鹰队新秀四分卫 Michael Penix Jr. 在比赛里打出了炸裂表现，网友直接把他的姓氏刷成了梗。另外这词本身读起来就挺有喜感，外国网友玩谐音梗玩疯了，中文圈跟风翻译成各种版本也跟着起哄。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kelly Clarkson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kelly Clarkson 最近在 X 上引起热议，是因为她在自己脱口秀节目里公开谈论了和前任们的关系，还聊到那首著名的《Since U Been Gone》背后其实藏着她对某任男友的真实情绪，网友觉得这种直白又带点幽默的坦白太有共鸣了。再加上她最近有新的音乐动作或舞台表演片段被疯传，所以话题又冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Gabe Kidd",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Gabe Kidd是英国新日摔角（NJPW）的人气选手，最近因为在比赛中和对手发生真实冲突、赛后飙脏话放狠话，加上他本身就有“嘴炮王”的人设，片段在X上疯传。摔角圈本身就爱讨论剧情和真实边界，这次“疑似假戏真做”直接把话题顶上趋势，大家一边骂他疯批一边疯狂转发。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mark Andrews",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mark Andrews 是巴尔的摩乌鸦队的明星近端锋，因为在NFL赛季揭幕战中关键接球救主、帮球队赢球而冲上X趋势。球迷一边狂刷他的 clutch 表现，一边玩他的糖尿病梗（他是一型糖尿病患者，比赛中常需要替补席补糖），所以热度和话题度都爆棚。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "KYLE HAMILTON",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "说好的“团结”呢？福克斯名嘴塔克·卡尔森刚把凯尔·汉密尔顿称兄道弟夸成“MAGA未来之星”，转头就被扒出汉密尔顿以前私信骂卡尔森是“愚蠢的煽动者”还拉黑过人家。这波大型“塑料兄弟情”翻车现场，让两边吃瓜群众同时高潮——右翼忙着切割“叛徒”，左翼狂刷“打起来打起来”，不冲上趋势才怪。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaGranjaGala",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "LaGranjaGala是西班牙一个叫La Granja的农场/庄园办的年度晚宴活动，最近因为现场视频和照片在X上疯传（比如豪华布置、奇葩嘉宾、翻车现场）突然火了。大家凑热闹主要是因为活动本身够抓马，加上网友玩梗吐槽，一下子就把它顶上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Huntley",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Huntley 是近期 X 上突然火起来的一个名字/关键词，通常跟某个争议事件、人物翻车或热梗绑定，网友顺着线索疯狂玩梗或扒料。之所以上趋势，多半是因为一段视频/截图在圈层内疯传，算法一看互动猛就直接推上榜，然后路人跟着吃瓜把它顶得更高。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brexit",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "英国脱欧（Brexit）就是英国2016年公投决定退出欧盟，折腾了好几年终于在2020年底正式“分手”。最近又上趋势是因为民调显示越来越多英国人觉得脱欧是个错误，加上经济数据拉胯，大家又开始吵要不要重新加入。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Calvin Harris",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Calvin Harris上趋势，多半是因为他发了新歌、新专辑消息，或者又在大型音乐节上压轴演出炸场了。毕竟他是全球最顶的DJ和制作人之一，每次一有动作，电音粉和吃瓜群众就自动把他送上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Art of Play",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Art of Play 是一个专门分享魔术、花切、解谜玩具和各种即兴小把戏的账号/话题，视频短小精悍，30秒就能让你“哇”一声。突然上趋势大概率是因为又发了那种“手残党看完想剁手”的极限操作，或者搞了脑洞大开的联名互动。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Indigenous Peoples",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Indigenous Peoples”（原住民）这话题最近在X上火了，是因为全球多地原住民群体在争取土地权、文化承认和气候正义，从加拿大寄宿学校事件到亚马逊雨林保护，相关新闻和纪念日扎堆出现。加上原住民艺术家、活动家在网上发声，比如用#IndigenousPeoples标签分享传统知识和现状，引发了大量转发和讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "soobin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Soobin是韩国男团TXT的队长，每次他有新造型、新舞台或者跟其他爱豆互动，粉丝就能把他刷上趋势。这次上趋势要么是发了自拍/新歌预告，要么就是跟谁谁谁同框了，粉丝激动得不行。",
           "sentiment": "中性"
         },
         "tweets": []
