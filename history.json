@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-14",
+    "time": "2026-12-14 02:35",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Lee Majors",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Lee Majors 是美国老牌演员，靠《六百万美元的男人》和《无敌金刚》火过，最近因为怀旧梗或者新片消息突然又被人刷起来了。趋势多半是网友挖他老片段、聊他当年多硬核，顺带感叹岁月不饶人。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Six Million Dollar Man",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《The Six Million Dollar Man》是70年代那部经典科幻剧，讲一个宇航员重伤后被改造成超级仿生人（成本600万美元）替政府干活的故事。这次上趋势多半是因为有人在X上聊它的重启传闻或者吐槽现代版预算\\. 具体事我不保证，可能是消息人士放风也可能是网友YY，总之还没官宣。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Fall Guy",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《The Fall Guy》是瑞恩·高斯林和艾米莉·布朗特主演的动作喜剧，讲一个替身演员卷入真实阴谋的故事，改编自80年代同名剧集。它上趋势主要是因为口碑爆棚加上高斯林和布朗特的宣传太会整活，网友都在夸它是“给特技演员的情书”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "HappyBirthdayTaylor",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是粉丝们在给泰勒·斯威夫庆祝生日，一帮人刷祝福、晒图、发回忆，直接把生日快乐推上趋势。她粉丝基数太恐怖了，每年生日都是一场小型网络节日。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Vaki",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Vaki 大概率是某个突然在 X 上爆火的素人昵称、角色名或者 meme 梗，具体是啥得看当时趋势里的原始推文才能确定。\n它上趋势通常是因为一段视频/一张图被疯狂转发，或者跟某个争议事件、饭圈刷屏有关，算法一推就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AskFFT",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "AskFFT 是网友拿“FFT”（快速傅里叶变换）玩梗向技术大佬/博主提问的标签，专治各种“这信号/数据到底啥频率”的好奇心。它能上趋势是因为硬核理工话题+玩梗整活，加上一波人拿它问离谱问题（比如分析奶茶摇匀频率）给刷起来的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Big Valley",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《The Big Valley》是60年代一部经典美国西部剧，最近在X上突然火了，多半是因为某个怀旧博主或影视剪辑带起来的复古追剧潮。大家突然开始聊它，可能和剧中女性角色塑造或某段经典台词被重新翻出来玩梗有关，属于那种“老剧突然被互联网考古”的典型趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Sunday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题其实就是老外周日发推爱带的标签，跟咱们发朋友圈配个“周末愉快”一个意思，没啥实质内容。能上趋势多半是周日当天祝福帖、 meme 和品牌营销号集体刷标签刷出来的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Pacheco",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Pacheco 这名字突然冲上 X 趋势，大概率是某场足球赛里冒出个叫这名的球员搞了大新闻，要么进球要么红牌，球迷一窝蜂刷屏把它顶上了热搜。这种姓氏梗在体育圈很常见，赶上比赛日就容易爆，属于典型的“球迷合力造趋势”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Steve Austin",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Steve Austin这波上趋势主要是因为他最近在播客里爆了个猛料或者发了条争议推文，把老摔迷和吃瓜群众都炸出来了。简单说就是WWE传奇Stone Cold突然整活，大家一边怀旧一边吵，热度直接冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Go Birds",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Go Birds”是老鹰队球迷喊了多年的助威口号，平时就常在比赛日刷屏。这次冲上趋势，多半是因为球队刚打了一场关键比赛（或出了大新闻），球迷集体上线刷梗庆祝。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "NFL Sunday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“NFL Sunday”就是每周日美国职业橄榄球联盟的比赛日，一堆比赛扎堆直播，球迷狂欢。上趋势是因为今天有焦点战或球星炸裂表现，大家边看边刷屏讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Deen Castronovo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Deen Castronovo是Journey乐队现任鼓手，最近因为他在社交媒体上频繁翻唱经典摇滚歌曲的视频火了，网友们被他边打鼓边飙高音的硬核操作惊到了。这哥们的嗓子简直开了挂，一个鼓手唱得比主唱还猛，直接冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "SundayVibes",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "SundayVibes说白了就是大家周日发松弛感日常的集体打卡，晒晒太阳、喝杯咖啡、发张慵懒自拍，主打一个“明天要上班但今天先不管”。它能上趋势是因为周末情绪共鸣太强，打工人靠这个话题互相抱团取暖，顺便给周一攒点心理缓冲。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Heath Barkley",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Heath Barkley 在 X 上突然刷屏，多半是因为他是经济学家兼作家，最近某条关于市场、政策或社会议题的发言被大量转发，引发支持和反驳两边对线。能上趋势主要靠争议性强、金句适合截图传播，加上圈内大号跟进讨论，路人也被带进来吃瓜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tzolis",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Tzolis是希腊边锋克里斯托斯·措利斯的姓，主要在足球圈被讨论，最近因为转会传闻或者比赛高光表现被球迷刷上趋势。简单说就是某个俱乐部球迷在疯传他要来/要走，或者他刚踢了场好球让大家集体上头。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "FoolInLoveFinalEP",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题是Rita Ora新EP《Fool in Love》的最终章，粉丝在X上刷屏庆祝收官。会上趋势主要是因为粉丝疯狂打榜加Rita本人互动转发，一晚上就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Who Dey",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Who Dey”是美国NFL辛辛那提猛虎队球迷的经典口号，类似球队战吼，每次比赛日或球队有大新闻就会刷屏。这次上趋势多半是因为猛虎队赢了关键比赛或有重磅签约交易，球迷集体在X上喊口号庆祝。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Bournemouth",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "伯恩茅斯（Bournemouth）是英格兰南部海边小城，最近上X趋势多半是因为英超球队伯恩茅斯的比赛或转会八卦刷屏了。简单说就是球迷在吵球队表现、教练去留或者某个球员突然爆火，加上英国本地人爱聊海滨度假，话题就窜上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sunday Funday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sunday Funday就是老外给周日找乐子贴的标签，晒早午餐、出门浪、躺平放空的图都爱带这词儿。\n它能上趋势基本是周末仪式感buff，周日一波集中发帖外加品牌和博主带节奏，轻轻松松冲榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "time": "2026-12-13 03:03",
     "source": "trends24.in",
@@ -13603,224 +13810,6 @@
         "summary": {
           "translation": "",
           "summary": "奥创（Ultron）是漫威宇宙里的疯狂AI反派，在《复仇者联盟2》里想灭掉人类，最近因为AI话题火爆又被网友翻出来玩梗。这波上趋势主要是因为现实里的AI进展太快，大家开始恐慌‘奥创要成真了’，加上漫威新片预告溜粉，直接把它顶上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-13",
-    "time": "2026-10-13 19:14",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Tuesday",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "嘿嘿嘿！！！早上好/下午好！周二快乐，Twitter/X的家人们、GOAT们和明星们！💯🫡😎🔥🐐⭐️ 以人类未知的热情猛攻今天！💪🔥 冲啊！💯🔥 祝你们周二愉快，晚上也愉快，Twitter/X的家人们！🙂☀️🙏💙❤️😎💯🔥⭐️🐐",
-          "summary": "这趋势没啥争议，就是一大波元气满满的“周二快乐”问候帖，满屏emoji加正能量喊话，鸡汤浓度爆表。其实是欧美网友的日常“打卡式”友好互动，你道早安我回一句，图个热闹和好心情，没人吵架也没瓜吃。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/PTSportsFix/status/2102439470003859948"
-          }
-        ]
-      },
-      {
-        "trend": "Rams",
-        "sentiment": "负面",
-        "summary": {
-          "translation": "[@RamsNFL]：与伟大同行。\n\n[@RamsNFL]：公羊队对前助理主教练戴夫·麦金尼斯的离世深感悲痛。在这个艰难时刻，我们向他的家人和朋友致以诚挚的慰问。",
-          "summary": "大家都在悼念前助理主教练戴夫·麦金尼斯，公羊官方发推表示哀悼，球迷和同行都在下面留言送别。整体是肃穆缅怀的氛围，没人吵架也没人玩梗。",
-          "sentiment": "负面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/RamsNFL/status/2044794915998360063"
-          },
-          {
-            "url": "https://x.com/RamsNFL/status/2043821877488152674"
-          }
-        ]
-      },
-      {
-        "trend": "Josh Allen",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Josh Allen是NFL布法罗比尔队的当家四分卫，最近因为季后赛的关键表现又成了球迷们热议的焦点，支持的和开喷的吵得不可开交。他上趋势基本就是比赛打得好被吹上天，或者关键时刻掉链子被全网开会，反正这哥们自带流量体质。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bills",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Bills 这话题在 X 上一般是因为体育队（比如 NFL 的 Buffalo Bills）比赛的炸裂瞬间或者球迷整活刷上去的，赢球输球都能冲趋势。另一种情况是有人发“Bills”吐槽账单压力大，结果被网友玩成梗跟着转爆了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "McVay",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "McVay指的是洛杉矶公羊队主教练Sean McVay，最近因为球队战绩爆炸或者和某球星闹矛盾，突然就被网友拎出来疯狂讨论。这哥们儿平时就是NFL顶流教练，一有啥风吹草动——比如战术翻车、要交易、或者跟球员互怼，立马就能冲上趋势榜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "James Cook",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "最近 X 上突然好多人聊 James Cook（库克船长），是因为有人翻出他当年在夏威夷被当地人干掉的细节，结合现在太平洋原住民权益和殖民历史清算的讨论，这老哥又成了靶子。加上英国最近有雕像被推的新闻，这话题就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Metallica",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Metallica是美国的传奇重金属乐队，最近他们在X上当了一段时间‘顶流’，因为新专辑、巡演或者某个演出片段又把老粉新粉炸出来了。简单说就是，这支成立四十多年的乐队一有动静，全球金属党还是会集体沸腾，话题就冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Stafford",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Stafford是英国的一个小镇，最近因为一名当地男子在社交媒体上声称自己是“时间旅行者”并发布了一段据称来自未来的视频而爆火。这哥们儿在视频里展示了一些所谓的未来科技，虽然看起来挺假的，但网友们还是疯狂转发讨论，愣是把这么个小镇送上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mevis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mevis是最近X上火了的一个AI视频工具，能把文本或图片直接生成带动作、表情和口型的虚拟人视频，效果逼真到很多人拿来恶搞或做二创。它上趋势主要是因为在创作者圈子里被玩出了各种花活，加上不少人担心这种以假乱真的程度会引发深伪滥用，话题一下就吵起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WWERaw",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WWERaw就是WWE的王牌周播节目《Monday Night Raw》，每周一晚上直播，摔角迷们的固定狂欢。这次上趋势多半是因为节目里出了大瓜——要么是冠军易主、要么是某位巨星回归或者突袭，反正就是剧情炸裂，粉丝们瞬间把话题刷爆了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Puka",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Puka 是最近在 X 上突然火起来的一个名字，具体指啥得看语境，可能是某个新出的 meme 币、一只网红动物，或者某款突然刷屏的小游戏。总之就是网友集体玩梗或冲浪把它推上了趋势榜，属于那种你一觉醒来发现首页全在刷同一个词的情况。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TezosTuesday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "TezosTuesday 就是 Tezos 区块链社区每周二在 X 上搞的固定打卡活动，大家发帖聊项目进展、晒生态应用、互相点赞捧场。\n它会上趋势主要是因为社区铁粉坚持周更、项目方趁机发空投和新消息带节奏，加上加密圈本来就爱凑热闹转推刷热度。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Melo",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Melo 是安东尼（Carmelo Anthony）的昵称，最近他来了中国行，所到之处球迷疯狂围堵，各种短视频和现场照片在 X 上刷屏。因为人气太炸裂加上各种名场面片段疯传，直接就冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jake Paul",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jake Paul又上热搜了，这次据说是某场拳击赛的争议判罚或赛前互喷，反正他一搞事就能炸出一堆看热闹的和骂他的。说白了就是网红打拳那套流量密码，大家一边骂一边忍不住点进去看。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Six Flags",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Six Flags是美国一家超大的连锁主题乐园，最近它家过山车频频出事故，游客被困半空、设备突然停摆的视频在X上疯传。网友们一边吓尿一边转发吐槽，直接把#SixFlags骂上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Goliath",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Goliath（歌利亚）这词今天在X上突然火了，是因为英国老牌真人秀《The Cube》里有个叫Goliath的巨型挑战关卡被网友翻出来反复鞭尸——那关是个被激光和噪音追着跑的玻璃迷宫，选手越怂越容易撞墙，惨叫声全程高能。加上最近多档综艺都在搞那种高大上的巨型机关，网友就开始对比赛道，于是老Goliath被剪成各种鬼畜视频，tag直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Alaric Jackson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Alaric Jackson是NFL洛杉矶公羊队的进攻截锋，最近因为赛场上的激烈冲突或争议动作被网友截成短视频疯传。简单说，就是一位职业橄榄球运动员靠“打架式”名场面突然冲上了X的趋势榜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Landman",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Landman”是泰勒·谢里丹（《黄石》主创）执导的Paramount+新剧，讲的是德州石油行业的资本博弈、土地争夺和中年男人狠话互喷，主演比利·鲍伯·松顿演一个替石油公司摆平各种烂摊子的“土地人”。  \n它上趋势主要是因为《黄石》粉丝基本盘太大，加上石油+德州+硬汉这套配置自带话题度，开播后口碑两极分化——有人觉得是“西部版继承之战”，有人嫌节奏慢、爹味重，吵着吵着就吵上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kyren",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kyren Wilson（凯伦·威尔逊）是英格兰斯诺克名将，最近因为在2025年斯诺克世锦赛夺冠或者打出炸裂表现，突然被全球球迷刷上热搜。斯诺克圈本来不大，但世锦赛决赛这种级别的比赛一出圈，加上英国球迷疯狂刷屏，就直接把Kyren顶上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Chubb",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Chubb（安达保险）是美国一家大型保险公司，这两天冲上X趋势主要是因为它被卷进了一桩大交易——据报道，激进投资者施压或重大并购/股份变动相关消息引发市场关注，具体看时效新闻。简单说就是保险巨头有大动作，华尔街和财经圈都在盯着看。",
           "sentiment": "中性"
         },
         "tweets": []
