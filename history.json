@@ -1,5 +1,245 @@
 [
   {
+    "date": "2026-12-16",
+    "time": "2026-12-16 07:54",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Alex Pretti",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@SenJonHusted]: Alex Pretti 遭致命枪击令人痛心。我为他家人和所有哀悼者祈祷。任何涉及执法部门使用致命武力的事件都必须进行彻底、客观的调查。ICE 在维护法律和保护国家安全方面发挥着重要作用。执法人员与急救人员常要在危险情况下瞬间做决定，他们身处困难且往往危险的境地。我认为所有公职人员都有责任为移民执法营造降温氛围，任何人都不应阻挠正在进行的执法行动。\n\n[@C_3C_3]: 这就是 Alex Pretti。那个媒体不想让你看到的 Alex Pretti。他们甚至用 AI 把他的照片修得更好看。就像他们不想让你看到 Jacky Liang 凶手的母亲竖双中指一样。Alex Pretti 是本土恐怖分子，媒体也是。特朗普政府完全正确。",
+          "summary": "一边是俄亥俄州参议员呼吁冷静、等调查，强调 ICE 和执法人员不容易；另一边直接给他贴“本土恐怖分子”标签，还扯上媒体用 AI 修图和“双中指”旧梗。说白了，大家吵的是一个被警察打死的人到底该怎么定性——是执法悲剧还是活该如此。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/SenJonHusted/status/2015600238719807941"
+          },
+          {
+            "url": "https://x.com/C_3C_3/status/2132834857726198087"
+          }
+        ]
+      },
+      {
+        "trend": "Jesus Ochoa",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Jesus Ochoa 是墨西哥国宝级老戏骨，演过《El Infierno》等上百部影视剧，在拉美圈人气一直很高。这次上趋势多半是他去世或健康出状况的消息传出，网友集体刷屏怀念他那些经典角色。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "NCAA",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "NCAA 就是美国大学体育协会，最近上趋势一般是因为“疯狂三月”篮球锦标赛开打或者打到关键轮次，冷门、绝杀、爆冷淘汰的戏码天天上演。再加上大学球员现在能靠姓名肖像权赚钱、转学规则也放开了，场上场下话题都多，所以隔三差五就能冲上热门。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Aslan",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Aslan 这词本身是《纳尼亚传奇》里那头狮子的名字，也是土耳其语里“狮子”的意思，最近在 X 上被刷起来，多半是某个热门影视、游戏或政治梗里突然冒出这个词，顺带把老梗和表情包又带火了。至于为啥上趋势，一般是两边人借它吵起来或者玩梗玩嗨了，再加上同名账号/标签互相蹭，热度就滚起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Castellanos",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题大概率跟棒球球星 Nick Castellanos 有关，他效力费城费城人，最近比赛有高光表现（比如关键安打、本垒打或季后赛发挥）就会被球迷刷上趋势。也可能掺着他的兄弟/其他同名人物或转会、季后赛剧情，总之是体育圈实时热议，不是八卦就是比赛名场面。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Narnia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《纳尼亚传奇》是C.S.刘易斯写的奇幻小说系列，七本书讲一帮小孩穿越到会说话的动物和狮子阿斯兰当家的纳尼亚王国，关键词就是衣柜、狮子、白女巫和永恒的童年冒险。它会突然上趋势通常是赶上了原著出版纪念日、Netflix那部改编重启消息、或者影院有重映，一群人集体怀旧加争论“哪本最好看”就把话题顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Border Patrol",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Border Patrol”是美国边境巡逻队的英文名，这话题上趋势基本是因为美墨边境的移民、越境抓人、执法争议又出新闻了——要么有大新闻爆出来，要么政客拿它开撕，总之就是移民话题在美国又点火了。简单说，这就是美国那边围绕边境执法的吵架现场，平时每隔一阵就会冒出来上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Cancelo",
+        "sentiment": "玩梗",
+        "summary": {
+          "translation": "坎塞洛都已经套上2号球衣了，结果因为巴萨没及时把文件准备好，没能在诺坎普亮相 😬 🎥 @asanchezfallada",
+          "summary": "大家一边笑哭一边吐槽：人都穿上2号了，结果卡在文书工作上,连亮相仪式都办不成，巴萨这办事效率属实有点离谱。不少人在问这是不是段子，也有人感叹大俱乐部的官僚操作真是让人开眼。",
+          "sentiment": "玩梗"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/433/status/2090143374686757257"
+          }
+        ]
+      },
+      {
+        "trend": "Supremacy Clause",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "突发：第九巡回法院裁定，加州无权要求联邦移民执法人员和其他联邦官员在执法行动中出示身份证明，认定该法律违反宪法中的最高条款（Supremacy Clause）。",
+          "summary": "加州想让联邦执法人员在抓人时亮明身份，第九巡回法院直接说不行，理由是这管不到联邦头上。两派人吵的就是：一边说这是保护民众知情权、防止蒙面执法，一边说州法没资格管联邦，最高条款一摆谁也拦不住。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/scotus_wire/status/2110425500241846397"
+          }
+        ]
+      },
+      {
+        "trend": "Hennepin County",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Hennepin County 是美国明尼苏达州人口最多的县，明尼阿波利斯就在这儿。它上趋势通常是因为当地出了大新闻——比如司法案件、警方事件、政策争议或选举相关的事被全美讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Renee",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Renee 上了 X 趋势，基本是某个叫 Renee 的人（可能是艺人、网红或体育选手）突然有了新动态，比如发歌、恋情、比赛或争议发言，粉丝和路人一起讨论把它顶上去的。具体是谁得看当天热搜里挂的那条：X 的趋势经常同名多人混在一起。想知道真相，最好点进去看一眼置顶推文再下结论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mary Moriarty",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Mary Moriarty 是美国明尼苏达州亨内平县（明尼阿波利斯所在地）的郡检察官，最近因为她在几起争议案件里的起诉和量刑决定（比如涉及警察执法、青少年犯罪的处理）被大量讨论，支持者觉得她推动了刑事司法改革，反对者认为她太软。之所以冲上趋势，通常是她又在一个高关注度案件上表态或做出决定，引发两派在 X 上激烈对喷，加上本地媒体和全国性账号转发，热度就起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Jamal Murray",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "[@sportscenter]：贾马尔·穆雷在撕裂的十字韧带手术之后发来近况更新 🙏 @BeMore27\n[@BeMore27]：我想念科比",
+          "summary": "穆雷做完前交叉韧带手术报平安，本来是条正能量消息。结果底下 @BeMore27 冷不丁甩一句“我想念科比”，球迷瞬间破防又摸不着头脑，评论区开始纠结这到底是真情流露还是借着伤病玩梗。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/sportscenter/status/1385040597128552448"
+          },
+          {
+            "url": "https://x.com/BeMore27/status/1524265284365955072"
+          }
+        ]
+      },
+      {
+        "trend": "Shatner",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "说的是《星际迷航》里的柯克船长威廉·夏特纳，90多岁还上天坐了趟蓝色起源的火箭，成了最年长的太空旅行者，最近又因为一些采访发言和网络互动被网友翻出来讨论。上趋势基本是他这种“老顽童”人设加上航天话题自带热度，每次露面都能引一波怀旧和吐槽。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kennesaw State",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "说的是美国佐治亚州的肯尼索州立大学（KSU），最近在 X 上被刷屏多半是因为校园突发事件或体育爆冷这类消息带起来的。小体量学校一上热搜，基本都是球队干翻了排名靠前的对手或者学生闹出大新闻，转发的人一多就直接冲榜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AskJT",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "[@thegirljt]：今天录制 #ASKJT……来问我任何处境的建议，我会诚实地回答你，是该继续麻木还是去感受点什么。\n[@TheGirlJTNews]：JT 今天在 Twitter 上搞 #AskJT 问答，这周四会在 Twitch 上回答提问。",
+          "summary": "说唱女歌手 JT 开问答让粉丝来问她各种处境的建议，还特意晒出“该继续麻木还是感受点什么”这种很有她本人味道的二选一。粉丝一边跑去排队提问、一边等着周四 Twitch 直播，热闹点在于大家都想看她用那句“说实话”的态度点评感情和生活难题。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/thegirljt/status/2049529250181452262"
+          },
+          {
+            "url": "https://x.com/TheGirlJTNews/status/2132778253647855762"
+          }
+        ]
+      },
+      {
+        "trend": "Standard Time",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Standard Time 是 X 上最近被聊起来的老话题：全球各地每年都在折腾冬令时/夏令时切换，话题讨论集中在调时间到底有没有用、对健康和安全的影响。\n为什么会上趋势：一般是赶上了某地换时令或有人在吐槽调钟，引发一堆人晒“我这边天亮天黑时间”和经验分享，年年固定时间回锅一遍。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Lubbock",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "今天，我们佩戴黄丝带，继续与我们的西德克萨斯姐妹城市敖德萨市和米德兰市并肩同行。我们与你们同在，西德克萨斯坚强。",
+          "summary": "这条推文不是在吵架，而是卢伯克市官方出来给西德克萨斯那俩姐妹城市打气，语气就是“我们跟你们一块扛”。这类话题下大家主要看的是城市间互相关心和团结的氛围，而不是吃瓜或争议。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/cityoflubbock/status/1169294069933252615"
+          }
+        ]
+      },
+      {
+        "trend": "The Dow",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "The Dow 就是道琼斯工业平均指数，美国股市最老牌的“三十家大公司体温计”，大家一看到它涨跌就条件反射觉得经济好还是不好。它上趋势一般是因为当天暴涨暴跌、创历史新高或新低、或者美联储利率决议/通胀数据出来后波动太大，媒体和股民一窝蜂在讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Derek Chauvin",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是2020年用膝盖压死乔治·弗洛伊德的那个白人警察，被判谋杀罪成立，最近又因为狱中相关的新闻被翻出来。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "time": "2026-12-15 04:09",
     "source": "trends24.in",
@@ -13591,217 +13831,6 @@
         "summary": {
           "translation": "",
           "summary": "David Hamilton 是今天 X 上的热门话题，具体讨论内容待补充。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-15",
-    "time": "2026-10-15 16:38",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Dodgers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "最近洛杉矶道奇队（Dodgers）在MLB季后赛杀疯了，大谷翔平带队各种逆转，X上球迷全在刷屏讨论。加上纽约洋基和道奇的世界大赛恩怨重燃，全美体育圈直接过年，热搜想不上都难。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brewers",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "队长挺身而出，酿酒人队领先了！",
-          "summary": "这条帖子说的是密尔沃基酿酒人队（MLB球队）的比赛瞬间，\"队长\"关键一击帮球队取得领先。球迷圈基本是纯正面情绪，截的是高光操作——喊队名就等于报喜，属于主队赢球的现场狂欢。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/Brewers/status/2109770969803837531"
-          }
-        ]
-      },
-      {
-        "trend": "Snell",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Snell是最近在X上被疯狂玩梗的体育圈乌龙事件——一个叫Snell的运动员（或教练）比赛时搞了个史诗级迷惑操作，比如关键时刻突然短路失误、或者赛后采访说出惊天雷语，直接被网友截成表情包疯传。能上趋势纯粹是因为这种“人类迷惑行为大赏”太好笑，加上各路体育博主和路人疯狂二创，一晚上就冲上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jake Bauers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jake Bauers是MLB的一名球员，最近因为在一场比赛里搞了个超戏剧性的失误+冲突，被网友做成梗图疯狂传播，直接冲上X趋势。简单说就是：球没接住还和对手顶牛，路人看了都忍不住笑，棒球迷更是集体吐槽，流量就这么炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dave Roberts",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dave Roberts是美国职棒大联盟（MLB）洛杉矶道奇队的主教练，最近因为道奇队在季后赛或世界大赛的关键比赛中的调度（比如投手换人、战术选择）引发巨大争议，球迷在X上疯狂吐槽或声援他。他本人过往的执教成绩和是否“该下课”成了大家吵上趋势的导火索。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "breakingmysilence",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题是粉丝在刷泰勒·斯威夫特那首《Breaking My Silence》的老歌新现场，歌词里那句‘我受够了沉默’被剪成短视频到处传。能上趋势主要是因为霉霉最近巡演又唱了这歌，加上粉丝拿它当反网暴和勇敢发声的BGM，越刷越火。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaGranjaAsamblea",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "LaGranjaAsamblea 是西班牙语「农场大会」的意思，指的是马德里郊区一个叫 La Granja 的地方最近举办的一场政治集会或党员大会，通常跟西班牙左翼政党 Podemos 的内部路线之争有关。之所以上趋势，是因为会上可能爆出了党内分裂、领导人互怼或者重大政策转向的猛料，西班牙网友正忙着站队和吃瓜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jailer2",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jailer2 是最近 X 上很火的一个开源工具，专门用来给大模型「越狱」，破解各种安全限制，让 AI 说出本来不该说的话。因为效果猛、代码又简单，一堆人拿它去测试各路 AI，结果截图满天飞，直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "GuerlainSiamParagonxYoko",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是娇兰在曼谷暹罗百丽宫跟泰国艺人Yoko做的一场线下活动/联名推广，粉丝现场图和视频一刷屏就把话题顶上趋势了。泰国顶流明星的带货能力太猛，加上品牌方砸资源推，基本就是粉丝和路人一起凑热闹刷出来的热度。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "YOKO GUERLAIN XMAS PARAGON",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是娇兰今年圣诞限定的一个话题香水，名字带YOKO，据说跟艺术家合作，瓶身和香调都挺特别，欧美那边讨论度很高。上趋势主要是因为限量款抢得凶，加上博主开箱测评一堆人转发，自然就火起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "ToSkott",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "ToSkott 是最近 X 上突然火起来的一个梗，简单说就是网友拿网球名将斯科特（或者叫 Skott 的某个网红）开涮，各种恶搞图、段子和谐音梗满天飞。\n它上趋势主要是因为几个大 V 带头玩梗，加上算法推波助澜，大伙儿觉得又无厘头又好笑就跟着刷，莫名其妙就冲上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Uribe",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Uribe这波上趋势主要是因为哥伦比亚前总统阿尔瓦罗·乌里韦（Álvaro Uribe）又被推上风口浪尖——他因涉嫌贿赂证人和欺诈案在波哥大受审，成了哥伦比亚历史上第一个被刑事审判的前总统，全球媒体和网友都在围观。加上他本人长期是哥伦比亚右翼强人、跟毒枭和准军事组织的黑历史纠缠不清，支持者骂这是政治迫害，反对者喊迟来的正义，两边吵得不可开交，话题自然就冲上热门了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jenni Rivera",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jenni Rivera是墨西哥裔美国著名的 banda 歌手，2012年因空难去世，被粉丝称为“Diva de la Banda”。这次上趋势通常是因为她的生日、忌日或者有纪录片/传记剧上线，粉丝集体刷推怀念。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Joe Davis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Joe Davis 翻车了——他发了一条质疑2020大选结果的帖子，结果被网友扒出他之前还点赞过一堆选举阴谋论，现在评论区炸了。这货本来就是个没啥名气的小网红，这次被群嘲到上了趋势，纯属自己作死。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TSMC",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "台积电又上热搜了，这回是因为先进制程和产能的事儿闹得沸沸扬扬，全球芯片圈都在盯着它。简单说就是：谁拿下台积电的产能，谁就在AI和手机芯片的赛道上快人一步，所以每回它有个风吹草动，大家都得紧张一下。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Time for Putin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题基本就是网友在玩梗或者喊话普京，通常出现在俄乌局势、国际政治有大动静的时候，比如停火谈判、制裁升级或者战场局势突变，大家就刷“Time for Putin”调侃该他出场表态了。\n上趋势往往是因为西方媒体或政客又放狠话、局势到了关键节点，网友自动脑补普京要出面回应或者搞大动作，纯属吃瓜群众看热闹不嫌事大。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Meredith",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Meredith 这波上趋势是因为在网上突然火了一段关于她的视频/帖子，具体内容我不是特别确定，但看起来是某个叫 Meredith 的人（可能是博主、明星或者素人）因为一件事被大量转发讨论。总之就是网友们集体吃瓜或玩梗，把她顶上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "DL Hall",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DL Hall 是美国职棒大联盟（MLB）的一名左投手，因为交易或伤病等动态上了 X 趋势。这类话题登上趋势通常是因为他刚被交易、伤退、复出，或者打出了高光表现，球迷瞬间刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MOAB",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MOAB就是美国那个叫“炸弹之母”的巨型燃料空气炸弹，威力大到能炸出小型地震的效果，最近因为美国往伊朗核设施扔了它所以全网炸锅。这玩意一上趋势纯粹是因为大家突然发现美国真敢用这种大杀器，都在讨论这是不是要打世界大战了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Stolas",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Stolas是《地狱客栈》衍生剧《Helluva Boss》里的猫头鹰贵族恶魔，最近因为一段和主角Blitø的情感线爆火，欧美同人圈嗑疯了。上趋势主要是新集剧情大反转加上配音演员的争议言论，导致粉丝们吵翻了天。",
           "sentiment": "中性"
         },
         "tweets": []
