@@ -1,6 +1,255 @@
 [
   {
     "date": "2026-12-16",
+    "time": "2026-12-16 22:57",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Bucky Irving",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "Bucky Irving 自2024年进入联盟以来，是仅有的4位能做到冲球1800+码、接球700+码且平均每次持球推进至少4.5码的球员之一 🔥 迫不及待想周日看到更多 Bucky 的表现 😤",
+          "summary": "海盗队官方账号发了一条数据帖，猛夸跑卫 Bucky Irving 的生涯累计产量和效率，基本都是球迷在高喊「Bucky 好猛」、盼着周日看他继续发威，没什么骂战，更像是话题预热帖。评论区大概率是在夸数据漂亮顺带调侃「这数据看着像接球后卫」之类。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Buccaneers/status/2103152487301574903"
+          }
+        ]
+      },
+      {
+        "trend": "Good Wednesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是欧美网友周三早上互相打招呼的老梗，很多人配张图发句‘Good Wednesday’，算是周中给自己打打气。今天突然冲上趋势，多半是美国那边周三有啥大事——开奖、发新歌、体育比赛或者某个明星发了这条，引发大家跟风刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Joe Judge",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题一般是在聊美式橄榄球教练 Joe Judge，他当过纽约巨人队主教练，后来去了爱国者当助教，经常因为比赛里一些离谱操作被球迷拉出来吐槽。会上趋势多半是又有比赛或球队新闻把他顶出来了，大家一边念他当年的黑历史一边讨论他现在混得怎么样。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Hump Day",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "周三快乐！今天给大家送上比格犬式的抱抱 :) #happyhumpday",
+          "summary": "这条帖子只有一只史努比式的温柔日常问候，没有任何人吵架或瓜。大家看的无非是“周三熬过一半”的轻松应景和可爱狗狗带来的治愈感。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Snoopy/status/248406830554963969"
+          }
+        ]
+      },
+      {
+        "trend": "Happy Hump",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "周三快乐！今天送给大家一堆比格犬抱抱 :) #快乐周三",
+          "summary": "其实没什么可吵的，就是一条周三问候帖，用比格犬拥抱给打工人续命。大家看的是可爱狗狗和“过了一半周”的轻松劲儿，笑点在于这种毫无攻击性的纯正能量。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/Snoopy/status/248406830554963969"
+          }
+        ]
+      },
+      {
+        "trend": "Jokic",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是掘金队那个塞尔维亚中锋约基奇，球迷天天拿他刷数据、MVP和逆天传球整活儿。这哥们一打出神级三双、MVP 争夺、夺冠或者搞笑新闻就会上趋势，最近可能是季后赛或者国家队话题又炸了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Efraín Álvarez",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这哥们是墨西哥裔足球小将（现在在美职联LA银河踢球），因为一场比赛进球/转会传闻被球迷和媒体刷上了趋势。简单说就是足球圈又在热议这位“墨西哥梅西二世”能不能兑现天赋，顺便吵他该不该被国家队征召。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "DelcyLosLiberó",
+        "sentiment": "负面",
+        "summary": {
+          "translation": "德尔西·罗德里格斯是杀人犯！！！@delcyrodriguezv",
+          "summary": "这条就是在点名骂委内瑞拉副总统德尔西·罗德里格斯，把\"杀人犯\"这顶帽子直接扣她头上，火药味拉满。话题 #DelcyLosLiberó 本身带讽刺意味，大家真正在吵的是她该不该为政治镇压和出狱事件背锅，一边喊她放人一边骂她凶手，典型的政治互撕现场。",
+          "sentiment": "负面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/VenezolanoLiber/status/2131503910791901194"
+          }
+        ]
+      },
+      {
+        "trend": "WednesdayMotivation",
+        "sentiment": "正面",
+        "summary": {
+          "translation": "永远别怀疑自己。#GBBO #周三励志",
+          "summary": "英国烘焙大赛官号发了句『永远别怀疑自己』的励志鸡汤，网友大概在吐槽：真参加烘焙比赛时这句建议反而让人怕。整体就是周三正能量玩梗现场，大家笑着转发顺便调侃自己。",
+          "sentiment": "正面"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/BritishBakeOff/status/1057557791500591104"
+          }
+        ]
+      },
+      {
+        "trend": "Edgar",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Edgar 这名字这两天在 X 上冒头，大多跟足球圈那个曼城/英格兰小将或某位叫 Edgar 的热点人物有关，具体是哪一条得看实时推文。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Los X-Men",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "《死侍3》会不会这个周末在#SDCC上宣布啊？👀",
+          "summary": "粉丝们盯着SDCC的日程不敢眨眼，就怕哪一秒突然炸出《死侍3》的官宣消息。大家一边喊着“快官宣吧求你了”，一边也怕是白蹲一整天啥都没有。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/XMenUpdate/status/1550149809415282688"
+          }
+        ]
+      },
+      {
+        "trend": "Pretti",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@SenJonHusted]：亚历克斯·普雷蒂被枪杀是一场悲剧。我为他的家人和所有哀悼者祈祷。任何涉及执法部门使用致命武力的事件都必须进行彻底、客观的调查。ICE 在维护法律和保护国家安全方面发挥重要作用。执法人员急救人员常在危险处境下被要求做出瞬间决定，他们所面对的环境艰难且常具危险性。我相信所有公职人员都有责任缓和移民执法相关的对立情绪，任何人都不应阻碍正在进行的执法行动。\n\n[@Hali]：亚历克斯·普雷蒂是被谋杀的。",
+          "summary": "一条是参议员痛拍普雷蒂之死“很悲剧”，嘴上都要“彻查”，可话锋一转又接上 ICE 很重要，执法者在危险处境下做瞬间决定；大家既生气更难受的点，是“说人错了、回头又替体制关心”。另一条直接把话说死称“谋杀”；看点在两种说法正面撞车：是“合法致命武力”，还是“国家杀人”。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/SenJonHusted/status/2015600238719807941"
+          },
+          {
+            "url": "https://x.com/Hali/status/2015222772000055480"
+          }
+        ]
+      },
+      {
+        "trend": "Sean Tucker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sean Tucker 是跟加拿大皇家空军有关的一个名字（也有同名摄影师/飞行员相关讨论），最近在 X 上被热议，主要是因为围绕这个名字的争议性事件/身份问题被大量转发讨论。总之就是又一个“先看图再站队”的瓜，等官方或可靠信源出来再下结论也不迟。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Boston Harbor",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "波士顿港最近在X上被刷屏，大概率是又出了什么大新闻——要么是凯尔特人夺冠游行、独立日烟火这种全城凑热闹的活动，要么是港口水质/施工/邮轮季这种本地人爱吐槽的日常话题。能上趋势一般靠本地媒体、体育迷和游客一起发力，这种“家门口的港口”一旦有话题就特别容易引战和刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Boston Tea Party",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "波士顿倾茶事件就是1773年那帮殖民者把英国东印度公司的茶叶全倒进海里，抗议英国收税，直接点燃了美国独立战争的导火索。最近上趋势大概是因为新出的历史剧/纪录片或者美国独立250周年预热，大家又开始讨论这段“倒茶”往事。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tamara",
+        "sentiment": "吃瓜",
+        "summary": {
+          "translation": "Tamara Joseph 就 H3 这出闹剧发布了官方回应。在 @NotChronicSonic 分享的一段视频里，她说自己“受够了别人替我说话”，也受够了私信被泄露。完整声明见下方。",
+          "summary": "简单说就是 Tamara 和 H3 的恩怨又烧起来了，她这次亲自下场录视频回应，核心是烦透了被人代言和私信外泄。吃瓜群众一边等她的完整声明，一边乐呵看这场“谁在替谁说话”的罗生门。",
+          "sentiment": "吃瓜"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/meleemarkets/status/2133019187039646025"
+          }
+        ]
+      },
+      {
+        "trend": "Shatner",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是《星际迷航》里演柯克船长的威廉·夏特纳，八十多岁还上过太空，最近又因为发推、上节目或者聊老搭档的事被网友翻出来讨论。他这种不服老的活化石人设在网上一直很有梗，随便说点啥都容易上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Coercion",
+        "sentiment": "争议",
+        "summary": {
+          "translation": "[@lisamurkowski]：今早和鲍威尔主席谈过之后，很明显，政府这波调查根本就是在施压。如果司法部认为项目成本超支就值得调查鲍威尔主席——而这种超支并不罕见——那国会就该去调查司法部。事关重大，不能装看不见：一旦美联储失去独立性，我们的市场和整个经济的稳定都会受损。我的同事蒂利斯参议员阻止所有美联储提名人，这事上他是对的。\n\n[@jessicasfault]：那种“在推特上说话就等于现实中的胁迫、伤害、虐待”的想法到底从哪来的？你又不是跟那些因为发推就被性胁迫的人处在同一个共同体里。",
+          "summary": "一边是参议员穆尔科斯基把特朗普政府调查美联储主席鲍威尔定性为“施压”——为成本超支查央行行长？——还喊话国会去查司法部，顺便支持同僚卡住美联储提名；另一边是网友对“发推特也能算胁迫/伤害”这种说法直接开怼，觉得把网上嘴炮跟现实中被迫害的人混为一谈太离谱。槽点主要在：成本超支也算罪证、把发推升级成“胁迫”这两件事，各自都让人觉得离谱。",
+          "sentiment": "争议"
+        },
+        "tweets": [
+          {
+            "url": "https://x.com/lisamurkowski/status/2010743755603948017"
+          },
+          {
+            "url": "https://x.com/jessicasfault/status/2100654997557944647"
+          }
+        ]
+      },
+      {
+        "trend": "Tommy Robinson",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Tommy Robinson 是英国极右翼活动人士斯蒂芬·亚克斯利-列侬的常用名，长期靠反移民、反伊斯兰言论和街头冲突刷存在感，多次因诽谤、藐视法庭等惹上官司。这次上趋势多半是他又搞集会、打官司或跟马斯克/X 平台互动引发骂战，支持者喊言论自由、反对者骂煽动仇恨，两边一吵就把它顶上热门了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Ethan",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这词在 X 上突然上趋势，基本是围绕某个叫 Ethan 的人物、账号或事件大家在集中讨论和转评。具体是哪个 Ethan 得看当时的实时帖文，快去看看准没错😄",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
     "time": "2026-12-16 07:54",
     "source": "trends24.in",
     "items": [
@@ -13624,213 +13873,6 @@
         "summary": {
           "translation": "",
           "summary": "这个话题是西班牙语，La Granja Traición 直译就是“农场背叛”，其实是最近西班牙一个综艺节目里的离谱剧情——有人在农场真人秀里把队友卖了，网友炸锅疯狂玩梗。上趋势主要是因为节目片段被剪成各种表情包和短视频疯传，加上西语圈网友集体吐槽“这操作太狗了”，带火了这个标签。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-16",
-    "time": "2026-10-16 16:33",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Dodgers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "洛杉矶道奇队（MLB豪门球队）最近因为签下大谷翔平、赢球太多或者季后赛关键战表现，在推特上被球迷刷屏讨论。一般上趋势无非就是大谷又打出逆天数据、球队赢了关键比赛，或者转会/伤病有大新闻。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bo Nix",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Bo Nix是丹佛野马队的NFL四分卫，最近因为球队赢球、个人表现炸裂（比如关键传球、达阵）冲上X趋势，球迷都在刷他名字。简单说，就是他打得好，大家忍不住疯狂讨论，连平时不看橄榄球的人都来凑热闹。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Sam Darnold",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Sam Darnold是NFL（美国职业橄榄球）的一名四分卫，最近因为可能被交易或签约新球队而成为热议对象。\n\n他在社交媒体上频繁被讨论，主要是因为球迷对这位前纽约喷气机队、卡罗来纳黑豹队和旧金山49人队球员的下一站去向非常关注。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brewers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brewers 是密尔沃基酿酒人队（MLB棒球队），这波上趋势是因为他们在季后赛里打出了神仙表现，比如关键全垒打或逆转取胜。球迷们疯狂刷屏庆祝，加上体育媒体和赌博圈一起带节奏，就冲上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Broncos",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Broncos就是丹佛野马队，NFL的一支橄榄球队。这回上趋势是因为他们刚打了一场超刺激的比赛，加上交易截止日前的球员操作让球迷炸了锅，话题直接冲上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "World Series",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "简单说就是美国职业棒球的总决赛，相当于棒球版的世界杯决赛，每年10月底开打，全美都在看。今年上趋势是因为比赛打到决胜场或者出现了逆转绝杀之类的名场面，球迷直接炸锅刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tesla",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "特斯拉又上热搜了，这次是因为新款Model 3焕新版刚发布就降价，老车主集体破防，新订单却爆了。马斯克这老哥一边在国内卷价格、一边在墨西哥建厂，话题度拉满，不被刷屏才怪。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Seahawks",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "西雅图海鹰队（Seahawks）是NFL球队，今天突然上趋势多半是因为比赛日有大新闻——要么是绝杀赢球，要么是交易/伤病爆出，球迷集体过年或破防。反正每回他们搞出点动静，整个推特就跟海啸似的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Elon",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "马斯克又在 X 上整活了，这次是因为他发了一条争议性推文（或参与了某个热门骂战），具体内容随当天事件变化。作为 X 的老板，他随便说点啥都能引发全网跟评，加上粉丝和黑粉两边对线，分分钟就把他顶上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "OlandriaxWWW20",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是X上突然冒出来的一串神秘代码，大概率是某个小众圈子的暗号或者新梗，大家都在猜是不是新游戏/新片预告的密码。结果因为太多人一脸懵地搜同款，直接把它搜上趋势了，越看不懂越有人跟风刷。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "You Can See Everything",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个热搜说的是有人发现，在X/Twitter上只要用特定方法搜索，就能看到所有被人为隐藏或删除的推文，包括那些被标记为敏感、来自被封锁账号的内容，堪称互联网版的‘掀开地毯看灰尘’。之所以冲上趋势，是因为大家突然意识到自己以为删掉的私密或争议内容可能根本没消失，网上的‘删除’可能只是对你不可见，对平台和某些人却依然透明，引发了一波隐私恐慌和猎奇测试潮。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Drew Lock",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Drew Lock是一位NFL四分卫，最近因为在比赛中表现出色（或者搞出大新闻）被球迷疯狂讨论，直接冲上了X的趋势榜。\n\n简单说就是：这哥们要么打了一场封神之战让人吹爆，要么关键时刻整了个大活让人血压拉满——反正NFL球迷圈现在全在刷他的名字。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "OLANDRIA WHO WHAT WEAR",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“OLANDRIA WHO WHAT WEAR”这个标签最近在X上火了，起因是网友围观一个叫Olandria的普通人（或小网红）的穿搭，结果发现她穿得实在让人摸不着头脑——“who what wear”本来是时尚媒体的名字，被拿来嘲讽她的造型像“谁穿啥都行”的灾难现场。之所以上趋势，主要是因为大家一边笑一边疯狂转发她的街拍截图，配上各种搞笑解读，活生生把一个穿搭翻车现场变成了全网玩梗狂欢。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Sean Payton",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Sean Payton是美国职业橄榄球大联盟（NFL）的知名教练，最近因为执教丹佛野马队的战绩和战术引发全网热议。他上了趋势主要是因为一场关键比赛中的争议决策，加上媒体和球迷疯狂讨论他的执教能力。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ryan Fitzpatrick",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ryan Fitzpatrick 是今天 X 上的热门话题，具体讨论内容待补充。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Porsche",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "保时捷这两天在外网被刷屏，主要是因为小米SU7 Ultra原型车在纽北赛道跑出了比保时捷Taycan Turbo GT还快的圈速，老外一边震惊一边拿保时捷开玩笑，段子图满天飞。再加上保时捷自己最近销量下滑、股价跌、中国市场被国产电车卷得不行，大家就顺势讨论\"传统豪车是不是要凉了\"这个话题。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Flying",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Flying 是 X 上一个新账号，只发自己坐飞机到处跑的日常，照样迅速涨粉冲上趋势。大家爱看这种真实又漂泊的感觉，像是在替自己飞向远方。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "ThisIsMyCrew",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个标签就是大家晒自己小圈子、好兄弟、固定玩伴的，类似朋友圈发合照配文“这是我的人”。火起来是因为海外网友跟风玩梗，各种运动队、乐队、游戏开黑群都在发，氛围感拉满，尤其适合球队赢球后刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WinOurWay",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WinOurWay大概率是一个X上的新热门hashtag，可能是某个比赛、抽奖活动或者挑战赛的口号，大家带着标签打卡、晒成绩、互相拉票，喜欢凑热闹的网友一窝蜂跟进。它能上趋势主要是短、好记、参与感强，再加上平台算法一推，滚雪球式扩散就顶上来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "David Hamilton",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "David Hamilton 是今天 X 上的热门话题，具体讨论内容待补充。",
           "sentiment": "中性"
         },
         "tweets": []
