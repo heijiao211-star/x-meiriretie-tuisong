@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-17",
+    "time": "2026-12-17 18:39",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Luka",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Luka 是最近 X 上刷屏的热门标签，可能是因为某个叫 Luka 的东西——无论是人名、角色还是品牌名——突然被大量网友讨论。热搜背后通常没啥复杂原因，多半是新作品、比赛、爆料或圈内事件引爆了讨论，具体是哪个 Luka 还得看当天热榜上下文。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "iskadiyebiri",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个词其实是土耳其语里对极端保守宗教势力的贬称，最近被拿出来刷是因为土耳其地方选举前后，世俗派和宗教保守派在网上互怼，这个词成了骂战的标签。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Valeria",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Valeria 是个常见的女性名字，西语/意语/俄语里都有，这次上趋势大概率是某个叫 Valeria 的人在 X 上火了——可能是网红、球员的绯闻对象，或者某个大瓜的女主角。名字本身不带话题性，所以要么是有人爆料/翻车，要么是比赛或娱乐圈的小插曲被网友围观点燃了讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Lakers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "湖人队又上热搜了，基本就是交易流言、伤病更新或者比赛复盘这几件事，球迷永远在讨论谁该留谁该走。能上趋势往往是因为刚打完一场焦点战、有交易截止日传闻，或者老詹儿子布朗尼、教练变动这类队内新闻炸出来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "ConvictSaraDuterte",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是菲律宾政坛的大瓜：副总统莎拉·杜特尔特（老杜的女儿）被众议院弹劾，参议院弹劾法庭组装后认定她有罪，话题里刷的“Convict”就是这事。之所以冲上趋势，是因为她爹正被国际刑事法院关着、家族和马科斯阵营早就撕破脸，这判决直接把2028年总统选战的火药桶点着了，两边支持者在网上对喷。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Montague",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "说白了就是大家突然在聊“蒙塔古”这个名字——大概率是指英国演员 Montague 相关的影视/八卦内容，或者游戏《Montague》相关的新鲜消息被推上来了。会上趋势一般是因为有新作品、片场路透、选角/剧情爆料或者网友二创玩梗，然后被 X 的推荐算法推着滚了一圈。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Survivor51",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是美版《幸存者》第51季开播，一群素人在荒岛上结盟背叛淘汰人，最后留下来的人拿100万美金，40天生存战又整回来了。\n\n会上趋势主要是新季首播加上规则大改、阵容里有几个话题人物，老粉边看边在推特实时吐槽复盘，一晚上讨论量堆起来就上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Epstein Files",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是已故美国富豪爱泼斯坦那桩未成年性交易案的相关文件又被放出来一部分，里头牵扯到不少政商名流的名字和飞行记录。每次有新文件解封或者被媒体挖出新料都会炸一波，因为大家想知道到底还有谁被护着、司法有没有放水。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Aaron Gordon",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "阿隆·戈登又上热搜了，大概率是掘金比赛里又打出那种“扣篮大赛欠他一个冠军”的炸裂表现，或者防守端把对面箭头人物锁到怀疑人生。球迷一边刷他的隔扣集锦一边吐槽扣篮大赛黑幕，加上掘金战绩和季后赛话题，热度就起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Massie",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "美国众议员 Thomas Massie 又上趋势了。他最近是在肯塔基州选举/党内初选中受到关注，其众议员席位被川普等势力反对。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mihawk",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "米霍克就是《海贼王》里那个鹰眼、世界第一大剑豪，索隆的师父，尾田最近在漫画里给了他不少戏份和背景揭示。所以X上又炸了，多半是新话一出大家开始刷他的实力排名、身世伏笔和和红发的关系，粉丝考据党集体上线。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Nuggets",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波趋势说的就是丹佛掘金队（Denver Nuggets），大概是比赛打出了话题度或者球星表现炸裂，球迷在 X 上疯狂刷屏讨论。NBA 比赛日一到，球队名冲上趋势榜很正常，尤其是约基奇这种自带流量的 MVP 级球员一有高光表现就更容易爆。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Clippers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波热搜大概率说的是洛杉矶快船队，通常是因为比赛结果、球星交易或季后赛表现炸了，球迷一激动就给顶上趋势了。另一种可能是字面上的「剪辑软件」Clippers，但结合热度看，体育那边可能性更高。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kessler",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这里说的 Kessler 通常指凯斯勒综合征：近地轨道上报废卫星和碎片越积越多，一旦发生碰撞就会连锁产生更多碎片，理论上可能把某些轨道变成没法用的‘碎片雷区’。这次上趋势多半是又出了卫星解体、碎片接近空间站或在轨碰撞预警之类的新闻，大家担心以后发射和星链、空间站都得绕着走。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "umingle",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，umingle 是一个主打匿名社交和小圈子 UGC 的新应用/话题标签，最近在 X 上被一批科技博主和 Z 世代用户自发安利，传播开后会形成“去评论区看看”式的病毒扩散。它上趋势主要是因为产品本身有争议再加短期疯狂刷屏（不少“求邀请码”“真实体验”的帖子扎堆），恰好踩中了大家想逃离算法、追求小范围真实交流的情绪。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Shanks",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个 Shanks 多半是指《海贼王》里红发香克斯，也可能蹭到《英雄联盟》选手 Shanks，反正就是圈里人一激动就刷起来了。上趋势一般是有新情报或赛事名场面：比如红发相关的动画剧情/剧场版消息、官方新爆料，或者选手这边比赛打出高光、转会传闻，粉丝和玩梗的一拥而上就把它刷上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "H.R. 185",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是美国众议院的一项法案（众议院第185号决议），近期因为涉及中美关系和涉台内容被翻出来讨论，在国内社交平台上被大量转发解读。它上趋势主要是因为法案本身触碰了中国核心利益红线，加上议员表态和媒体炒作，大家一边倒地表达不满和关注。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "LakeShow",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "LakeShow 就是湖人队的球迷圈昵称，基本一有湖人比赛、交易流言或者詹姆斯/东契奇相关的大新闻，这词就会被刷上趋势。最近它火起来多半是因为湖人赢球或有大交易传闻，球迷集体在线嚎叫、玩梗、互喷，热度直接拉满。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Wolves",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这里是狼队（英超伍尔弗汉普顿流浪者，Wolves）的球迷和比赛话题，大家一般在聊阵容、引援、主教练和保级/欧战前景。上趋势多半是因为刚踢完一场有争议或爆冷的比赛，或者官宣了转会/换帅消息，球迷在X上吵得热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "T-Mobile",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "T-Mobile是美国三大电信运营商之一，最近在X上被热议主要是因为网络中断、数据泄露之类的负面消息，或者是和竞争对手的价格战、并购传闻。它上趋势通常是因为用户吐槽信号炸了，或者公司宣布了啥大动作引发讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "time": "2026-12-16 22:57",
     "source": "trends24.in",
@@ -13655,224 +13862,6 @@
         "summary": {
           "translation": "",
           "summary": "Utes 是美国犹他大学（University of Utah）的体育队昵称，最近上趋势八成是因为校队比赛有大动静——要么橄榄球爆冷赢了强队，要么篮球打出神仙球，球迷一窝蜂涌上来刷屏。\n反正美国大学体育氛围贼浓，一场关键胜利就能把球队名直接顶上趋势，跟咱这边球队夺冠刷屏一个道理。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-17",
-    "time": "2026-10-17 16:06",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "PERTHSANTA LOST IN LOVE",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "😘 PERTHSANTA 迷失在爱里 #PerthSantaFMinMacau",
-          "summary": "其实就是PerthSanta这对CP在澳门粉丝见面会上发糖，粉丝刷话题图个甜。大家看的不是吵架，是磕糖磕到上头的快乐。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/Golden7PP_/status/2111342568822997279"
-          }
-        ]
-      },
-      {
-        "trend": "PerthSantaFMinMacau",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "[@lordba2026]：出一张PerthSanta（Perth和Santa）在澳门的首场粉丝见面会门票📍🎟️共2张🎟️SVIP座位，连坐的Interfans（粉丝团）票，没问题就私信我📥 #GMMTV #PerthSantaFminMacau\n[@Kimtaenhuw0608]：PerthSanta新增双人行程🎉🖤🤍 PerthSanta首次澳门双人粉丝见面会，重磅来袭！相约澳门，不见不散💖📅演出时间：2026年10月17日 13:30📍演出地点：澳门葡京人H853⛓️售票平台：uutix⏰开售时间：2026年9月5日 19:00 #PerthSantaFminMacau #PerthSanta",
-          "summary": "一边是有人手里的澳门双人见面会连坐票要出手，另一边是粉丝在敲锣打鼓宣传10月行程，整体就是个票务买卖加行程预热现场。大家眼睛都盯着SVIP连坐位和开售时间，抢不抢得到票才是真焦虑点。",
-          "sentiment": "中性"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/lordba2026/status/2109861841799188663"
-          },
-          {
-            "url": "https://x.com/Kimtaenhuw0608/status/2094366609381216472"
-          }
-        ]
-      },
-      {
-        "trend": "Purdue",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "普渡大学最近在X上火了，主要是因为学校整了个大活儿——比如某条争议政策或者学生搞了个出圈的活动，具体啥事得看当天热搜。能上趋势通常是因为校友和网友吵起来了，或者玩梗玩到停不下来。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "You Can See Everything",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题说的是有人发了句 'You can see everything' 配上某张图或视频，结果因为画面信息量爆炸——可能藏着细节彩蛋或细思极恐的东西——被网友疯狂放大解读。上趋势是因为大家玩起了'找细节'接龙，越扒越觉得不对劲，猎奇心一上来就传开了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "PFLChicago",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "PFLChicago 是综合格斗赛事 PFL 在芝加哥办的一场比赛，选手们打得很凶，出了几个爆冷 KO 和争议判定，比赛片段在 X 上被疯狂转发。能上趋势主要是因为有个原本不被看好的选手逆袭干掉大热门，加上裁判打分争议，格斗圈直接吵翻天。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mónica",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mónica 这波上趋势，大概率是西语圈又出了个爆点——要么是某个叫 Mónica 的名人/网红突然官宣大事，要么是个关于她的梗图或视频在拉美和西班牙推特上疯传。反正这类话题能冲趋势，基本就是吃瓜群众一边玩梗一边转发，中文圈看到的大多是二传手截图。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Johnny Carson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Johnny Carson是美国传奇脱口秀主持人，最近因为一段老录像或者某个名人致敬又火了。X上大家要么在怀旧他的幽默风格，要么在聊他对深夜秀的奠基意义，所以冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "SmackDown",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "SmackDown是WWE的王牌摔角节目，每周直播，剧情反转和选手互怼经常炸出热搜梗。这次上趋势多半是因为某场冠军赛爆冷或者某位巨星回归/开喷，摔迷们瞬间把话题刷爆了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Heartbeat",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Heartbeat 这波上趋势，多半是大家用它来隐喻“关系里还有没有心动信号”，或者吐槽某个剧/综艺/爱豆突然来个心跳暴击名场面。说白了就是情绪共鸣型话题：要么甜到心跳漏拍，要么尴尬到心跳加速，反正跟“心还跳不跳”有关的都能往里装。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kimmel",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jimmy Kimmel因为在节目里对Charlie Kirk遇害事件的争议性调侃被骂上热搜，ABC一度停播他的节目，后来又复播，两边吵成一锅粥。话题火是因为言论自由 vs 冒犯边界的舆论战，加上媒体公司被政治压力逼着做决定，成了全网吃瓜焦点。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kessler",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kessler这话题大概率是指NASA科学家Donald Kessler提出的“凯斯勒综合征”——近地轨道太空垃圾越堆越多，撞来撞去最后形成碎片带，可能把卫星轨道给堵死。这波上趋势多半是因为最近有卫星解体或太空垃圾接近空间站的新闻，网友又开始焦虑“人类是不是把自己锁在地球上了”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mamu",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mamu 这词突然冲上 X 趋势，大概率是某个叫 Mamu 的人或梗（比如主播、选手、动漫角色甚至宠物名）被一条爆款帖带火了，大家跟风刷屏。简单说就是网上又冒出个新鲜梗或话题人物，网友集体玩梗把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "ash trevino",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ash Trevino 是个在 X 上突然被刷屏的名字，大概率是某个网红、主播或争议当事人被网友集中围观了。上趋势多半是因为一段视频、一次塌房或一句爆言，吃瓜群众一窝蜂搬小板凳，话题就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jena Bishop",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jena Bishop 是巴西柔术圈的黑带女选手，最近因为在一场大赛里跟对手硬刚到底、赛后发言又直又敢说，被格斗迷疯狂转发。她上趋势主要是比赛争议判罚加上本人下场回应，吃瓜群众和格斗粉都跑去围观了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "YK Osiris",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "YK Osiris 是美国说唱歌手，最近因为欠钱不还/被起诉之类的事在 X 上被疯狂讨论。简单说就是又有rapper翻车了，网友在吃瓜看热闹。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Demond",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Demond 这话题在 X 上突然火了，因为有个叫这个名字的哥们发了一条吐槽“老板让我自愿加班还说这是福报”的帖子，截图被疯狂转发。大家一边狂笑一边共情，直接把它顶上趋势——说白了就是打工人集体借一个名字吐槽职场PUA。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Memphis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Memphis 这次上趋势主要是孟菲斯灰熊队在 NBA 交易截止日前搞出大动作，送走了核心球员，球迷和媒体全在讨论这波操作是重建还是自毁。另一个原因是孟菲斯当地最近治安事件频上新闻，两件事撞一起把这座城市的讨论度推高了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Braga",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Braga 是葡萄牙北部的一座历史名城，最近在 X 上被刷屏主要是因为一场备受争议的欧战比赛裁判判罚让球迷炸了锅。简单说就是布拉加队在比赛里吃了争议红牌/点球，球迷和媒体在推特上吵翻天，加上裁判话题自带流量，直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nathan Fielder",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Nathan Fielder是加拿大喜剧人，靠《Nathan for You》和《The Rehearsal》那种极度尴尬又埋梗的伪纪实风格圈粉无数，最近因为新节目或稀奇古怪的公开动作又被网友翻出来热议。简单说就是这位社恐整活大师又搞事情了，大家一边脚趾抠地一边疯狂转发，话题自然就冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaGranjaTraicion",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题是西班牙语，La Granja Traición 直译就是“农场背叛”，其实是最近西班牙一个综艺节目里的离谱剧情——有人在农场真人秀里把队友卖了，网友炸锅疯狂玩梗。上趋势主要是因为节目片段被剪成各种表情包和短视频疯传，加上西语圈网友集体吐槽“这操作太狗了”，带火了这个标签。",
           "sentiment": "中性"
         },
         "tweets": []
