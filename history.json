@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-18",
+    "time": "2026-12-18 18:08",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "AvengersDoomsday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是漫威新片《复仇者联盟：毁灭日》的英文话题，最近因为官宣档期、演员阵容小道消息和预告物料频繁放出，被全球漫威粉刷上了趋势。说白了就是大家又在为“复联回归+毁灭博士当反派”这件事集体上头，一边激动一边吐槽。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chargers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题眼下基本指洛杉矶闪电队（Los Angeles Chargers），NFL 赛季期间比赛、交易、伤病或教练动向一有风吹草动就能把球队名顶上趋势。赶上季后赛争夺、选秀或大新闻时讨论量会突然爆，球迷、记者和博彩号一起刷，就上热搜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Secret Wars",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "漫威那部经典大事件《秘密战争》又被拉出来讨论了，剧情是几个宇宙对撞后被拼成一个斗界，各路英雄在里头互相干仗。最近上趋势多半是因为漫威电影宇宙要拿它当下一阶段的大招，预告或爆料一出来大家就又开始猜谁会演谁、谁会死。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Ethan",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，Ethan 就是个英文男名，这波上趋势大概率不是某个名人官宣，而是网友在玩梗——可能是 c.ai 里的名为 Ethan 的 AI 角色，也可能是游戏或影视里的同名角色，又或者某人发的 Ethan 相关帖子被带火了。反正你也知道 X 的趋势，一个名字能冲上去，通常就是一波短平快的玩梗狂欢，热闹两天就散了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "49ers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这就是NFL旧金山49人队的讨论，中文圈一般叫‘九人队’，比赛日、交易和伤病消息一出来，老美球迷就会把它顶上去。今天上趋势多半是刚打完球或有大新闻，如果球队输赢或球员签约反转，热度还会更高。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tamara",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Tamara 这名字最近在 X 上被刷屏，大概率是某个叫这名的网红/博主（或者新出圈的梗）突然发了条爆款内容，被转疯了，大家跟着玩梗或吃瓜。\n上趋势多半是因为粉丝和路人一起拿这名字做二次创作+对喷，热度滚雪球一样越滚越大，具体是人是梗得看当天首条高赞帖子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Thor",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Thor 是漫威里那个抡锤子的雷神，也是比特币圈一个叫 THORChain 的跨链项目。今天上趋势，多半是漫威那边有新料（预告、演员采访或新项目），要是没有大新闻，那就是 THORChain 的 RUNE 币或者跨链兑换的玩法又被币圈炒了一波。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Steve Rogers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Steve Rogers就是漫威里的美国队长，最近X上突然火起来，主要是因为《复联5》选角传闻和新漫画剧情让粉丝炸锅。简单说就是老美队又被拉出来讨论，情怀和争议一起刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "umingle",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "umingle 是 X 上最近冒出来的一个新词，具体指什么还在发酵，大家都在转发猜测它的含义。能上趋势主要是因为这是个谜语式话题，网友们好奇心拉满，各种玩梗接龙把它推上了热榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Herbert",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Herbert就是个名字，单看话题本身说明不了啥热门；X 上这词被顶起来一般是有人发了带 Herbert 的内容，比如某个叫 Herbert 的人、梗或用这个名字做的玩笑，网友们顺着转评就把它刷上去了。具体是哪一位或哪条梗得看点进话题后最靠前的那批帖子，光凭名字判定不了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Niners",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是旧金山49人队（San Francisco 49ers）的昵称，NFL老牌劲旅。它上趋势一般是因为比赛日——赢球、输球、交易签约、伤病，或者季后赛争夺时球迷集中讨论，尤其是和宿敌（如 Cowboys、Seahawks）交手或打出关键球时，相关话题和热梗会在 X 上迅速刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Quentin Johnston",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是NFL洛杉矶闪电队的接球手Quentin Johnston，X上突然热起来一般是因为比赛里高光或失误被剪成片段疯传，加上球迷互喷和 fantasy 讨论一起推高热度。简单说就是美式橄榄球圈子在讨论这哥们这场打得怎么样，吐槽和吹的都有。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Loki",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Loki 就是漫威里那个亦正亦邪的恶作剧之神，最近上趋势多半是因为《洛基》第二季剧情讨论或者汤姆·希德勒斯顿的新消息又炸了一波，台词梗也被翻出来刷屏。反正这人自带流量，粉丝一激动就能把他送上热搜，属于是骗完感情还能顺手骗个热度。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dennis Prager",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Dennis Prager 是美国保守派评论员、电台主持人和 PragerU 的联合创始人，平时主打政治和文化评论。他上趋势多半是因为在 X 上发了争议性言论，或者再提一堆右翼相关事件，被网友转发和批评推上了热榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dune 3",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《沙丘3》就是维伦纽瓦继续拍的《沙丘》系列第三部，讲保罗·厄崔迪登基后的故事，大概率改编自原著第二本《沙丘救世主》。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Gambit",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Gambit 既是漫威《X战警》里那个扔扑克牌的 Cajun 帅哥，也是国际象棋里“弃子开局”的术语，这波上趋势大概率是游戏/影视角色的二创或棋类相关讨论被推上来了。反正不管哪层意思，都是老 IP 突然被一波内容带火，属于那种刷到就有人讨论文艺复兴的感觉。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Biboo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Biboo 是 Hololive 的英文系 VTuber 角卷きぼ，最近可能因为新造型、歌回或联动剪辑又火了一把，被搬运到 X 上刷屏。这种“可爱声音秒切攻击性”的反差感觉就是她的招牌，V 圈外面的人看到切片也会忍不住点进去看一眼。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Magneto",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Magneto 就是《X战警》里那个能操控磁场的万磁王，最近上趋势多半是因为漫威新片/剧集消息或者某个相关演员的动态被讨论起来了。简单说就是一帮人在聊这位亦正亦邪的老反派，顺便回忆一下他那些经典名场面。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Purdy",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Purdy 这波热搜基本都指向旧金山 49 人队的四分卫 Brock Purdy——大家不是在聊他的比赛数据和本赛季表现，就是在聊他能不能拿大合同、值不值顶薪。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Reed",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Reed 这波上趋势主要是因为 X 上大量用户在讨论 Reed Jobs（乔布斯之子）相关的新闻，他的生物科技风投公司 Yosemite 最近有融资和投资项目曝光，同时也因为姓氏自带话题度被反复玩梗。简单说就是：名人后代 + 生物科技风口 + 网友调侃，几条线混在一起把热度推上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "time": "2026-12-17 18:39",
     "source": "trends24.in",
@@ -13655,213 +13862,6 @@
         "summary": {
           "translation": "",
           "summary": "Matthew Golden 是德州大学的外接手，今年 NFL 选秀前突然被炒成首轮热门，体测跑出 4.29 秒的 40 码，直接炸了。这哥们本来默默无闻，靠着 Combine 上的炸裂表现和一堆球队试训，现在被预测能进首轮前 20，网友都在吵他是不是被高估了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-18",
-    "time": "2026-10-18 16:22",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Nebraska",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "内布拉斯加（Nebraska）突然上趋势，多半是因为该州议会又搞了个全美关注的幺蛾子——要么是堕胎/跨性别相关法案投票，要么是选举人票改革这种能影响大选格局的操作。\n简单说就是：一个平时没啥存在感的红州，这次整的活儿直接踩到全美政治神经上了，左右两边都在疯狂转发。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rhule",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rhule这波上趋势主要是因为Nebraska大学橄榄球队主帅Matt Rhule最近带队成绩回暖，加上他在采访里说了些挺有梗的话被球迷疯转。大家讨论他主要是觉得这教练有点东西，从黑榜边缘硬是把自己玩成了热点人物。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Notre Dame",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "巴黎圣母院又上热搜了，这次是因为重开一周年加上新游客记录刷屏。大家聊的是修复后到底值不值得去、排队多夸张，顺便怀念一下2019年那场大火。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Raiola",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Raiola冲上趋势，主要是因为那个争议巨大的足坛经纪人米诺·拉伊奥拉又被网友翻出来讨论了——要么是他的旧采访/操作被做成梗图疯传，要么是跟他有关的转会瓜或球员动态又炸了锅。简单说就是：这胖子虽然去世几年了，但只要转会窗一有风吹草动，大家还是会第一时间想起他，毕竟他当年是真能把豪门耍得团团转。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Oregon",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Oregon（俄勒冈州）今天上趋势主要是因为当地一项跟无家可归者/毒品政策相关的新闻或争议被大量转发。简单说就是美国西海岸这个州又因为社会政策问题上热搜了，网友们吵得挺凶。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Miami",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "迈阿密这回上趋势，多半是因为那边又出了大新闻——可能是热火或者海豚的比赛炸了、重要活动比如F1或艺术周开幕，再不然就是治安或奇葩事件被网友疯狂转发。说白了就是“迈阿密又搞事情了”，一句两句就能刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Utah",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "犹他州突然上趋势多半是因为又出了啥离谱新闻，比如奇葩法律、魔门教相关八卦或者NBA爵士队的抓马。总之美国这种保守州一搞事，网友就爱围观吐槽。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dan Lanning",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dan Lanning 是俄勒冈大学橄榄球队的主教练，这两天在 X 上被刷屏主要是因为一场关键比赛里的战术决策（比如第四档强打还是弃踢）引发全网吵翻，球迷、媒体和数据分析党各执一词。说白了就是一场球打完，赢了他封神输了他背锅，争议判罚+戏剧性结果直接把话题顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Huskers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Huskers 是内布拉斯加大学林肯分校橄榄球队的昵称，最近因为新赛季开局或关键比赛在 X 上被大量讨论。球迷刷屏、比赛争议或球员表现炸裂，直接把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AEWWrestleDream",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AEW WrestleDream 是 AEW 摔角联盟办的付费赛事，今年这届因为几场冠军赛爆冷换手加上传奇选手回归，摔角圈直接炸锅了。话题上趋势主要是因为比赛结果出乎所有人意料，粉丝争论剧情走向吵得不可开交。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brock Thomas",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brock Thomas是加拿大冰球运动员，最近因为一段赛场冲突视频在X上疯传，大家讨论他到底该不该被禁赛。\n这事能上趋势主要是球迷和路人分成两派吵起来了，一边觉得他动作太脏，一边觉得是正常对抗，吵着吵着就火了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Isaac Wilson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Isaac Wilson 是杨百翰大学（BYU）橄榄球队的四分卫，最近因为对阵犹他大学的比赛中表现炸裂，带队赢下宿敌战，直接冲上 X 趋势。简单说就是：大学橄榄球版‘菜鸟一球成名’，打爆死对头，全美球迷都在刷他名字。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Florida State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "佛罗里达州立大学（FSU）因为被排除在NCAA大学橄榄球季后赛（CFP）四强之外，明明13胜0负还进了ACC冠军赛拿了冠军，却被1负的队伍挤掉，全美球迷直接炸锅。话题上趋势是因为大家不服气——这不就是美国版‘凭什么我满分你加分’吗，连政客都来蹭热度喊冤。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mateer",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Mateer 这波上趋势主要是因为一条关于某公司/产品叫 Mateer 的帖子被疯转，具体是啥大家还在猜，但关键词突然被刷屏了。反正目前看更像是网友跟风玩梗或者某个小道消息炸了，具体真假还得再等等看。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Colorado",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Colorado（科罗拉多州）突然上X趋势，大概率是因为当地又出了什么大新闻——比如枪击案、山火、或者涉及最高法院的选举资格案裁决。这话题能冲上趋势通常是因为事件本身够炸裂，加上美国网友爱转发现场视频和官方声明，瞬间就刷屏了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "The French",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "法国那边又整活了，推特上老铁们集体刷“The French”这个梗，多半是又出了啥离谱新闻或者社死现场被全世界围观。能上趋势说明法国人这次的操作实在太抽象，网友一边看乐子一边吐槽“这很法国”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Macron",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Macron 冲上 X 趋势，基本是马克龙又整活了——可能是国内改革惹毛老百姓、欧盟事务上放狠话，或者跟特朗普/普京隔空互怼。法国总统本来就是热搜常客，一有硬话或翻车场面，网友立马截图二创、表情包满天飞。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Big 12",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Big 12是美国大学体育界的一个联盟（主要搞橄榄球和篮球），最近因为联盟内部球队大换血、比赛爆冷或者转播合同的事被球迷疯狂讨论。简单说就是美国大学体育圈的地震级八卦，跟咱们看CBA转会热闹差不多。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Stein",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这波“Stein”上趋势大概率不是指哪个叫Stein的名人，而是网友在疯狂玩“斯坦”梗——比如把各种离谱操作、魔性言论套进“XX斯坦”句式调侃，或者某个叫Stein的账号/事件突然翻车被抓包。能冲上趋势一般是因为梗图或神回复被大V一转，加上路人跟风造句，越玩越抽象就滚起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Utes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Utes 是美国犹他大学（University of Utah）的体育队昵称，最近上趋势八成是因为校队比赛有大动静——要么橄榄球爆冷赢了强队，要么篮球打出神仙球，球迷一窝蜂涌上来刷屏。\n反正美国大学体育氛围贼浓，一场关键胜利就能把球队名直接顶上趋势，跟咱这边球队夺冠刷屏一个道理。",
           "sentiment": "中性"
         },
         "tweets": []
