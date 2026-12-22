@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-22",
+    "time": "2026-12-22 18:53",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Mahomes",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "聊的就是NFL堪萨斯城酋长队的四分卫Patrick Mahomes，通常是有比赛、关键球或者伤病新闻时大家扎堆讨论。他基本是现在联盟的门面人物，一有炸裂表现或争议判罚就会被球迷、媒体和黑粉一起送上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chiefs",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "基本就是堪萨斯城酋长队（Kansas City Chiefs），NFL 那支近年老进超级碗的球队，爱国者之后最火的王朝队。上趋势多半是比赛日、季后赛/超级碗相关，或者 Mahomes、Kelce 的新闻和八卦，再加上 Swift 跟 Kelce 谈恋爱，时不时也被带一波热度。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tommy DeVito",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是纽约巨人队的替补四分卫 Tommy DeVito，一个意大利裔新泽西本地小子，因为主力受伤被推上场后带队赢球，加上他那股“妈宝男住家里、老爸老妈来球场”的草根人设直接爆火。最近他又上趋势，多半是球队战绩、首发顺位或者他那些接地气的场外梗又被网友翻出来讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Patriots",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "美国国家橄榄球联盟的新英格兰爱国者队又上热搜了，通常是比赛结果、球员交易或者名场面被冲上话题榜。这类话题在赛季中每隔几天就会爆一次，网友吵球的氛围感拉满。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Pats",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Pats 就是美式橄榄球 NFL 的新英格兰爱国者队，常被简称 Pats，也是麻省那一带的俚语队名。今天上趋势多半是比赛进行中、赢球或转会伤病这类球队新闻刷屏，球迷一激动就把关键词顶上来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Andy Reid",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题说的是堪萨斯城酋长队主教练 Andy Reid，美式橄榄球圈的老牌名帅，拿过多次超级碗。\n\n上趋势一般是因为酋长队有比赛、季后赛或者选秀/转会期有大动作，加上他本人是联盟里最有辨识度的教练之一，球迷讨论度一高就顶上来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Tuesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是每周二大家互相打卡说“周二好”的问候梗，英语圈习惯用 Good Tuesday 当早安营业、互相打气的小仪式。\n它能上趋势多半是周二固定仪式感加品牌/博主集体刷屏带节奏，属于轻松无害、谁都能插一嘴的日常话题，所以容易被推上去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Red Cross",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "红十字会在 X 上被刷屏，多半是因为加沙、乌克兰这类战区的救援画面和物资车队被大量转发，大家在讨论它到底还能不能保持中立、捐款有没有用在刀刃上。说白了就是战火一烧，这个百年招牌就会被拉出来审视一遍，赞同的人和骂它的人都特别激动，于是热度就上来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Opus 5.6",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Opus 5.6 是 Anthropic 家 Claude 模型的新版本代号，最近在 X 上被一堆 AI 圈的人拿来跟 GPT、Gemini 对比跑分和实测，讨论热度一下就起来了。上趋势主要是因为开发者晒出 coding 和 agent 任务的实测结果，加上“版本号跳得有点怪”引发猜测和玩梗，顺带把 AI 模型发布节奏这个话题也带火了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tommy Cutlets",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Tommy Cutlets 是纽约巨人队外接手 Tommy DeVito 的外号，他因为意大利裔身份被球迷喊成“吃炸肉排的汤米”，成了 NFL 赛季末最火的平民励志故事。这哥们从替补打到首发、还带着全家人出镜庆祝，加上他经纪人在场边“握手礼”的视频疯狂传播，一下成了全美玩梗顶流，所以冲上了 X 趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kelce",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kelce 主要指 Travis Kelce，NFL 堪萨斯城酋长队的明星近端锋，这几年因为和泰勒·斯威夫特谈恋爱直接破圈成全球八卦顶流。今天上趋势大概率又是比赛、和霉霉同框或者退役/续约之类的消息，体育粉和娱乐粉一起刷就把它顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "NEvsKC",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是今晚 NFL 美联决赛，新英格兰爱国者（NE）对堪萨斯城酋长（KC），基本等于“谁能进超级碗”的生死局。之所以上趋势，是因为俩队都是顶流+老冤家，赛前各种毒奶和表情包已经刷屏，开打后每个判罚都能吵上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Vrabel",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波热搜是Mike Vrabel——前泰坦主帅、现在在NFL圈子里动作不断，大概率是他签了/被传跟某队执教有关的消息炸出来的。他本来就是球员出身转教练、脾气硬作风狠，粉丝和媒体都爱聊他，稍微有点风吹草动就直接顶到趋势上了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sneed",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这词本来是英语老梗“Sneed's Feed & Seed”的缩写，最近在 X 上被当成无厘头黑话/钓鱼暗号反复刷屏，跟具体的新闻事件没多大关系。它上趋势主要是因为几个大号带节奏玩梗、评论区接力造句，加上算法推波助澜，属于典型的“听不懂但大家都在刷”式虚假热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Pacers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Pacers 就是 NBA 的印第安纳步行者队，今晚打球或者交易截止日前有啥动静就容易被刷上来，一般跟比分、伤病、交易传闻有关。这队人气不算顶流但话题度怪高，可能是刚打完一场关键比赛或者有球星动态，所以被篮球迷顶上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Veach",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Veach其实是NFL堪萨斯城酋长队的总经理Brett Veach，最近酋长打进超级碗、他主导的选秀和交易操作又被球迷翻出来讨论，加上跟老板/教练的互动梗图，在X上刷了一波。简单说就是球队管理层被夸出圈了，球迷一边吹他一边玩梗，所以冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "2 Flash",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题大概率是大家在聊某个代号叫“2 Flash”的东西——可能是新模型、新产品或者某个梗，名字本身就很抓眼球，所以一出来就冲上趋势了。\n\n能上趋势一般是因为发布第一时间就被科技圈和吃瓜群众同时转发，加上“Flash”这词自带速度感，容易让人好奇点进去看是啥。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "LakeShow",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "LakeShow 是湖人队的经典昵称，等于“湖人秀”，平时交易、比赛、球星动态一有风吹草动就会上趋势。这次冲上趋势大概率是湖人又搞了个大新闻——交易流言、比赛关键球或者球星发言，反正湖人的流量从来不缺。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "ivy wolk",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Ivy Wolk 是美国一个艺术/设计圈的小网红（做手作、装置还有点怪诞风格的内容），最近因为几条推文或一个视频在 X 上被大量转发、玩梗，冲上了趋势。说白了就是欧美网友又把这姐们儿当素材开始考古+调侃了，属于那种“先火一段老内容、再被集体二创”的典型热搜路子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Justin Tucker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "NFL巴尔的摩乌鸦队的传奇踢球手Justin Tucker最近因为场外风波被推上热搜——多名女性指控他在按摩期间有不当行为，这些指控在社交媒体上引发巨大争议。作为联盟历史上最准的踢球手之一，他的名人堂前景现在直接被这些指控蒙上阴影，所以话题一路冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "time": "2026-12-21 19:18",
     "source": "trends24.in",
@@ -13634,220 +13841,6 @@
         "summary": {
           "translation": "",
           "summary": "这话题是网友们在晒自家人文遗产、老物件或者地方传统，打着#CreditOurHeritage的标签互相认领文化根脉。它上趋势多半是因为最近有人发起“别光顾着过洋节、也说说自家宝贝”的呼吁，加上不少素人晒出超有故事的老照片和手艺活，一下就戳中了大家的乡愁和认同感。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-22",
-    "time": "2026-10-22 16:59",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Luka",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "[@lukadoncic]：我刚和湖人签了续约合同。很兴奋能继续努力为洛杉矶带来总冠军，让湖人国度的球迷骄傲。感谢湖人、我的队友以及所有从第一天起就给予我如此多爱的球迷。这只是个开始。💜💛\n\n[@espn]：达拉斯永远对卢卡有特殊意义🥹 被交易到洛杉矶将近一年后，卢卡给22位在社交媒体上支持他的球迷送上惊喜：湖人vs独行侠的包厢票、赛前见面会和礼包，里面有卢卡湖人球衣和他的签名鞋。",
-          "summary": "东契奇亲口宣布跟湖人续约，湖人球迷爽翻，独行侠球迷心里五味杂陈，评论区一半祝福一半破防。\n同时他自掏腰包请22个铁粉看球送鞋，大家一边夸他暖心一边调侃：人走了，情分还在达拉斯。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/lukadoncic/status/1951679249490026636"
-          },
-          {
-            "url": "https://x.com/espn/status/2015247539260338568"
-          }
-        ]
-      },
-      {
-        "trend": "Lakers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "湖人队（Lakers）又上X趋势了，基本就是比赛、交易传闻或詹姆斯相关动态引发的大讨论，球迷吵成一锅粥。说白了，只要湖人有点风吹草动，全网就自动分成“湖人总冠军”和“湖人又完了”两派开撕。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yaxel",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Yaxel 其实是球迷把独行侠新秀 Yaxel Lendeborg 的名字玩成了梗，因为他夏季联赛打得又硬又全面，数据一出来大家就开始疯狂刷这个名字。上趋势主要是独行侠粉丝在庆祝捡到宝，加上他名字发音好笑、又好记，慢慢就从篮球圈扩散成了全网玩梗。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Warriors",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "勇士队今天比赛打到最后一秒才分出胜负，球迷全在推特上吵裁判漏判和库里关键球。话题冲上趋势主要是比赛争议判罚+绝杀被吹，两边粉丝直接开撕，顺带把‘Warriors’刷上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "CreditOurHeritage",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题是网友们在晒自家族裔或社区的文化传承，从老手艺、方言到祖传菜谱都有人发，主打一个\"我家传下来的东西也很酷\"。能上趋势主要是因为最近有个大V发起了一波晒自家传统的接力，加上算法推了一把，大家纷纷被这种接地气又长知识的内容圈粉就刷起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "GMMTV ACCOUNTABILITY",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是泰国GMMTV（一家大娱乐公司）被粉丝集体讨伐 accountability（问责）的话题，简单说就是粉丝在质问公司对艺人管理、合同待遇、公关危机处理这些破事到底负不负责。\n上趋势是因为最近又出了让粉丝炸毛的事（比如艺人权益或公司回应摆烂），大家憋久了直接刷话题逼公司给说法，泰国推特上这种粉丝维权运动挺常见的。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kessler",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kessler 指的是‘凯斯勒综合征’——地球轨道上废弃卫星和碎片多到一定程度后互相撞击、碎片连锁增加，最终可能把近地轨道变成没法用的‘垃圾带’。这次上趋势是因为最近有卫星解体或碎片规避事件被热传，大家又开始担心太空堵车会不会真把人类锁在地球上。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LakeShow",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“LakeShow”是湖人队的经典话题标签，跟湖人比赛、交易、球星动态有关的内容都会挂这个 tag。能上趋势基本就是湖人又打出了大新闻，比如赢球名场面或者交易流言炸锅，全世界的湖蜜湖黑一起开麦，热度自然冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ty Jerome",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ty Jerome 是骑士队的替补后卫，前几天打出一场超高效得分表演，X 上球迷和媒体都在吹他“从板凳席爆发的隐藏武器”。上趋势主要是数据/集锦被反复转发，加上关于他该不该获得更多上场时间的争论炒热了话题。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Draymond",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "{\"摘要\":\"追梦格林（Draymond Green）又上热搜了，这次大概率是因为他在比赛里搞了个大动作——要么是跟人冲突吃T，要么是关键时刻的防守/犯规争议，反正他每次搞事都能让球迷吵翻天。上趋势的原因很简单：勇士比赛关注度高，他又是那种一点就着的性格，随便一个动作就能被剪成短视频疯传，挺正常。\"}",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "RespectMyanmarCulture",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题是缅甸网友在X上发起的文化尊重倡议，主要反对把缅甸传统服饰、佛塔等文化符号当猎奇素材或错误挪用。能上趋势是因为最近有国际品牌/网红踩雷翻车，当地人集体刷tag要求别乱玩我们的文化。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Blazers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Blazers 这波上趋势，八成是波特兰开拓者队在比赛里搞了个大新闻——要么绝杀要么被绝杀，要么某个球员爆砍高分。反正 NBA 球队一有抓马操作，球迷就会把 'Blazers' 刷上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Steph",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Steph 这个话题其实是关于金州勇士球星斯蒂芬·库里（Stephen Curry）的讨论，大家用“Steph”这个昵称来聊他的比赛表现、高光时刻或者相关新闻。之所以会上趋势，通常是因为他又打出逆天表现、破了纪录，或者有啥炸裂的动态引发球迷和媒体集体刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cardi",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cardi这波上趋势基本是Cardi B又整活了——要么发了新歌/新专辑预告，要么在X上跟人开撕说了啥炸裂发言，粉丝和黑粉一起把话题顶上去的。反正她每次上热搜不是音乐就是嘴仗，已经是常规操作了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Suns",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题八成是菲尼克斯太阳队（Phoenix Suns）的球迷在刷屏，球队有比赛或交易新闻时就这样。要么是刚打完一场焦点战，要么是杜兰特、布克这些人搞出了什么大动静，球迷一激动就把它顶上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "mcrla",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个热搜一看就是缩写暗号，大概跟某个圈子内部梗或者热点事件有关，没上下文真猜不透。\n能上趋势多半是有人在X上带节奏或者突然爆了个大瓜，吃瓜群众蜂拥去搜，把词条顶上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Acuff",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Acuff这波上趋势，大概率是说那个乡村音乐传奇Roy Acuff或者他相关的纳什维尔纪念活动被人翻出来了，也有可能是某个叫Acuff的梗突然被网友玩起来了。反正要么是音乐圈怀旧，要么是社交平台跟风刷屏，具体得看实时讨论里大家在聊啥。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "John Anderson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "John Anderson这话题火起来，主要是因为X上突然传出他可能表态支持某个争议政策的视频片段，真假还没定，但已经炸出一堆玩梗和站队的。再加上几个大V转发带节奏，大家就开始热烈讨论他到底会站哪边、这话是不是被断章取义了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Giannis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "字母哥Giannis又在X上刷屏了，大概率是他比赛里又打出离谱数据或者赛后说了啥引爆讨论。这家伙每次有点风吹草动都能上趋势，毕竟联盟门面级人物，球迷基数太大了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Survivor51",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Survivor51是美国老牌真人秀《幸存者》第51季，最近在X上被刷屏主要是因为新一季开播后选手抓马不断、 Tribal Council（投票淘汰环节）出现了让老粉直呼'活久见'的逆天操作和暗杀局。这节目都拍到51季了还能整出新花样，加上剪辑火药味十足，网友边追边在网上开麦吐槽、押冠军、嗑CP，热度一下就窜上去了。",
           "sentiment": "中性"
         },
         "tweets": []
