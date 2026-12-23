@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-23",
+    "time": "2026-12-23 19:01",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Clint Eastwood",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "老爷子又上热搜了，多半是因为新片消息或者他在采访里又说了什么硬话，毕竟这哥们九十多岁还在拍电影、怼人照样火爆。\n简单说就是：东木大爷不管干啥都能上趋势，粉丝又多、争议又强，属于好莱坞活化石级别的流量密码。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dirty Harry",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Dirty Harry》（《肮脏的哈里》）是克林特·伊斯特伍德1971年的经典警匪片，他演的哈里警探用“.44马格南”和一句“你有幸吗？”成了硬汉符号。这回上趋势大概是某条致敬、翻拍传闻或票选片段又被热传，加上“你是不是觉得自己很走运”这个梗一直在被反复引用。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Gran Torino",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题指的是克林特·伊斯特伍德2008年自导自演的那部电影《老爷车》，讲一个满嘴脏话的退伍老头跟隔壁苗族少年从互怼到成为忘年交的故事。最近它重新上趋势，多半是老片被影迷翻出来怀念，或者片里那段“老人被时代抛弃、又靠一段意外友情找回尊严”的叙事又戳中了谁，被当作讨论话题带着刷起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "socaltwt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "socaltwt 是南加州地区推特用户的社区标签（“SoCal”＋“Twitter”），大家用它晒本地天气、海滩、堵车、球赛和日常吐槽。它上趋势多半是因为同时冒出几个洛杉矶/圣地亚哥相关的热梗或吐槽刷屏，本地人互相认亲就把流量顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "californiatwt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是加州网友在推特上的一个地域向社群标签，平时聊本地生活、天气、房价、政策啥的，谁发推带上它就等于挂了块“加州人集合”的牌子。这次上趋势多半是加州又出了什么本地大事，比如山火、地震、游行或者跟联邦政府杠上的政策争议，加州的网友集体刷屏讨论就顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Christmas Eve Eve",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是“平安夜的前一天”，也就是12月23号，老外把它当成圣诞倒计时第二天来过，很多人提前开派对、晒假期、发最后冲刺买礼物吐槽，相当于圣诞版“小年夜预热”。它上趋势主要是因为临近节日大家借这个由头晒过节氛围、玩梗和冲向2024年底，是一波“节日气氛启动”的集体刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Good",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“The Good”这话题一般是大家在夸某件很戳心的小事或者某个善良举动，比如好店员、好邻居、治愈瞬间，然后一堆人跟帖晒自己的正面经历。能上趋势就是因为这种正能量内容容易引发共鸣和转发，尤其在大家看多了糟心事之后，突然来一波暖心盘点就很容易刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Unforgiven",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题一般是《Unforgiven》——克林特·伊斯特伍德那部经典西部片，或者Metallica那首同名神曲，每次被想起就能冲一波趋势。这次上也多半是影迷/乐迷在刷纪念日或片段，属于情怀向常规热度，不是啥突发大事。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Pale Rider",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Pale Rider》是克林特·伊斯特伍德1985年自导自演的西部片，讲一个神秘骑手帮被矿老板欺压的小矿工们出头，粉丝常戏称它是“High Plains Drifter的西语续集”。这话题突然上趋势，多半是又在X上掀起了影迷拉片/致敬讨论或圈内玩梗，比如大片营销爱借鉴它的复仇神秘客设定。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Minnesotatwt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Minnesotatwt 就是明尼苏达本地人在推特上的“老乡圈”，聊天气、道路、体育队和本地生活琐事，类似国内的“XX同城”话题。它上趋势通常是因为当地出了大事或全网玩梗，比如暴雪停电、冰球队打比赛或政客整活；也有可能是外人误驻进来凑热闹，被本地梗整懵了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Team Cherry",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《空洞骑士》开发商Team Cherry突然上热搜，多半是因为《丝之歌》又有新动静（发售日、预告或跳票），玩家们集体又惊又喜。这家就三个人做游戏的小作坊，一次官宣就能让全球粉丝刷屏，所以动不动就冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Million Dollar Baby",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "最近 X 上大家聊的 Million Dollar Baby 主要是两拨人：一拨在怀念克林特·伊斯特伍德那部同名奥斯卡最佳影片，聊它到底算不算体育片里的神作；另一拨是歌迷在刷一首同名歌曲的翻红和二创玩梗。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "High Plains Drifter",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "克林特·伊斯特伍德1973年的西部片《High Plains Drifter》，讲一个没名字的枪手走进小镇帮人报仇，结果手段狠得让所有人都不敢咂嘴。这话题突然上趋势，多半是影迷圈在复盘它的暗黑隐喻（男主到底是不是鬼），加上流媒体上新或某个大V发了条怀旧帖，带得大家一起刷。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The Outlaw Josey Wales",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是克林特·伊斯特伍德1976年自导自演的经典西部片，讲一个南方游击队员家人被杀后一路复仇、最后收留一堆边缘人的故事。这波上趋势大概是因为最近某部新片或流媒体重映把它又带火了，加上影迷在讨论它和《不可饶恕》谁才是老牛仔最佳作品。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Carmel",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Carmel 是美国加州蒙特雷半岛上那个很有名的小镇，以童话风建筑、画廊和“17英里路”海景出名，很多游客会专门去打卡拍照。\n它上趋势通常是某个明星/网红在当地被偶遇或发帖晒图、当地出了活动新闻，或者那条著名海景公路相关话题被带火，大家跟着讨论旅行和风景。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Heartbreak Ridge",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Heartbreak Ridge》是克林特·伊斯特伍德1986年的老片，讲一个糙汉军士带新兵打仗的故事，因为最近被网友翻出来讨论“老派硬汉”“军队文化”突然翻红。会上趋势大概是有人拿它在对比现在的战争片或者政坛“硬汉人设”，加上军事话题本身就容易吵起来，讨论量一下就窜上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Rawhide",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Rawhide 一般指的是英文老歌《Rawhide》或者《西部牛仔》那种赶牛鞭子题材的梗，这波上趋势大半是因为某条推文突然把它玩成正能量/自嘲式段子被大量转发，也可能是相关的影视、游戏或挑战内容带起来的。总之就是网友借老掉牙的“Rawhide”玩梗、造段子，顺手把它送上热门。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Play Misty for Me",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是克林特·伊斯特伍德1971年执导的惊悚片《迷雾追魂》（又叫《为我播放迷雾》），讲一个电台DJ被疯狂女粉丝跟踪纠缠的故事；最近它突然上趋势，大概是因为某位名人/影视话题带火了片名梗，或者有人拿它当“XX请为我播放迷雾”式的cultural meme在玩。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "louisianatwt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是 TikTok 上以路易斯安那为主题的视频标签，最近被当地的美食、灾情和猎奇新闻刷屏。大家用它分享路易斯安那的方言段子、沼泽穷游和省会乱象，算法把它推给一堆爱看美国南方奇闻的海外网友，所以硬挤进趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kelly&#39;s Heroes",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《凯利英雄传》是1970年克林特·伊斯特伍德主演的经典战争喜剧片，讲一群美国兵为了抢德军金库自己搞了场“私人战争”，又荒唐又传奇。它每隔一阵就会因为某个片段被剪成梗视频、演员相关纪念或被影迷反复安利而上一次趋势，属于“老片突然翻红”那一卦。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "time": "2026-12-22 18:53",
     "source": "trends24.in",
@@ -13630,217 +13837,6 @@
         "summary": {
           "translation": "",
           "summary": "Gerard 这波上趋势多半是因为 My Chemical Romance 主唱 Gerard Way 又整了什么大活儿——要么新歌新巡演，要么就是老图被翻出来二创玩梗。这种老牌 emo 摇滚圈顶流一有风吹草动，粉丝就集体文艺复兴刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-23",
-    "time": "2026-10-23 16:53",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Ethan Klein",
-        "sentiment": "玩梗",
-        "summary": {
-          "translation": "Ethan Klein重返Twitter，向Oliver Tree致敬。",
-          "summary": "Ethan Klein回归推特，专门发帖致敬Oliver Tree，粉丝们一边感慨他终于回来了，一边围观看这两人之间到底有什么渊源和梗。整个话题更像是一场粉丝向的怀旧和玩梗现场，没什么火药味。",
-          "sentiment": "玩梗"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/Awk20000/status/2066267764751515779"
-          }
-        ]
-      },
-      {
-        "trend": "Hila",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Hila 这波上趋势主要是因为和几位大V互动加上名字容易被玩梗，突然就被刷起来了。简单说就是一个本来不算大众的词/名字，被网友拿来当梗反复刷，属于典型的互联网莫名其妙上分现场。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bears",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个话题八成是在聊芝加哥熊队（NFL）的比赛或交易操作，球迷一激动就给刷上趋势了。简单说就是球队又整活了，赢球输球都能让球迷集体上头。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Caleb",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Caleb 是一个跟科技产品有关的 Caleb 事件，最近因为离谱的交互设计和翻车现场被网友截图疯传，成了吐槽大会。这事上趋势主要是因为产品设计太抽象、公关回应又拉胯，大家边笑边骂把热度顶起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jokic",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "约基奇又打出了离谱数据或者关键表现，球迷在X上疯狂讨论他是不是当代最强。通常是因为他又高效砍下三双或者绝杀，大家忍不住刷屏对比历史地位。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "GMMTV RESPECT OUR CULTURE",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个tag是粉丝在刷GMMTV“尊重我们的文化”，起因是旗下艺人/剧集内容被指踩到文化敏感点，粉丝集体要求公司表态道歉。能上趋势主要是因为泰国BL剧粉圈战斗力强、跨国粉丝联动刷屏，加上公司迟迟不给明确回应，火越烧越大。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ben Johnson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ben Johnson这名字突然上趋势，主要是因为一段他早年接受采访的视频被翻出来重新传疯了，里面他聊当年禁药风波时态度特硬，跟现在舆论环境一碰撞就炸了。加上最近体育圈又在讨论兴奋剂和公关洗白那套，网友顺手把他拉出来当典型对线，话题就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Maye",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Maye是马斯克他爸Errol Musk最近公开谈论的儿子（不是那个大家熟悉的Maye Musk），老爷子在采访里爆了些家庭私事和争议言论，被网友截图疯传。这话题上趋势主要是因为马斯克家族八卦体质太强，加上老爷子说话经常不过脑子，吃瓜群众一边吐槽一边转。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dear JT",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个热搜说的是网友给\"Dear JT\"写信/发帖，JT大概指某位名人或博主（具体得看当天上下文），大家用它当梗来吐槽或表白。上趋势多半是因为当事人回应了或者粉丝集体刷屏，一下子把话题顶起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jaylon Johnson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jaylon Johnson 是芝加哥熊队的 NFL 角卫，这波上趋势多半是因为续约合同、伤病状态或者比赛里的一次关键表现被球迷刷屏讨论。简单说就是橄榄球圈在聊这位防守后卫的最新动态，非球迷路过看个热闹就行。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Shai",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Shai Gilgeous-Alexander（雷霆队球星亚历山大）在X上突然冲上趋势，主要是球迷们又在吵他造犯规罚球太多、是不是靠哨子刷分，外加他最近连续砍高分带队赢球，话题自然就炸了。简单说就是：爱他的人吹他MVP级表现，烦他的人嫌他哨子太多，两边一掐架，Shai就上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Patriots",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Patriots这波上趋势，大概率是因为NFL新英格兰爱国者队比赛或交易大新闻，球迷集体刷屏。也可能是美国政治语境里“爱国者”这个词被某条爆款帖带火了，两边网友直接开吵。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AJ Brown",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "AJ Brown是NFL费城老鹰队的明星外接手，最近上趋势多半是因为比赛里又打出炸裂数据或者跟对手/队友整出啥 Drama 了。简单说就是：球打得好、戏也多，球迷和吃瓜群众都爱聊他。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cairo Santos",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cairo Santos是NFL芝加哥熊队的巴西裔踢球手，今儿上趋势是因为他在比赛最后时刻踢进了一记绝杀任意球，帮球队赢球。大家刷他主要是因为这种关键时刻太刺激了，再加上他励志的逆袭故事（从巴西踢足球到NFL踢球）被媒体翻出来，一下就火了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cavs",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "骑士队（Cavs）又上热搜了，大概率是比赛打得刺激——要么绝杀要么被绝杀，球迷吵翻天。反正NBA球队一有戏剧性赛果就冲趋势，很正常。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "James Dolan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "James Dolan是纽约尼克斯和游骑兵的老板，也是MSG集团的掌门人，最近因为尼克斯时隔多年打进东部决赛却被他一系列迷惑操作抢镜——比如突然解雇主帅锡伯杜、和球迷对喷、坚持用自家争议性政治立场发声，把篮球圈和纽约本地人都给整破防了。说白了就是球队刚有点起色，老板本人比球星还上头冲上热搜，大家一边看球一边吐槽他‘求你别再刷存在感了’。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Pats",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Pats 其实就是新英格兰爱国者队的简称，最近因为 NFL 赛季关键战、交易传闻或者球星动态被球迷刷上趋势。大家讨论要么是球队又搞了什么骚操作，要么是粉丝吵架互喷，总之体育圈流量密码。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nuggets",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Nuggets”上趋势一般是因为两条线：一是NBA丹佛掘金队的比赛/交易/伤病消息，二是 McDonald’s 麦乐鸡相关的梗或新品。国内网友多半是跟着篮球热度或玩梗在刷，看到 Nuggets 别懵，先看配图是约基奇还是鸡块。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Sixers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "76人（Sixers）是费城NBA球队，X上突然上趋势多半是因为交易截止日/买断市场有大动作，或者恩比德、乔治伤情更新炸了锅。\n球迷和记者集体刷屏玩梗，具体导火索得看当天置顶推文。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "CreditOurHeritage",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题是网友们在晒自家人文遗产、老物件或者地方传统，打着#CreditOurHeritage的标签互相认领文化根脉。它上趋势多半是因为最近有人发起“别光顾着过洋节、也说说自家宝贝”的呼吁，加上不少素人晒出超有故事的老照片和手艺活，一下就戳中了大家的乡愁和认同感。",
           "sentiment": "中性"
         },
         "tweets": []
