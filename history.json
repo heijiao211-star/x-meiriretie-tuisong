@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-25",
+    "time": "2026-12-25 19:12",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Christmas",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "圣诞节这话题每年这时候都会冲上趋势，老外晒礼物、晒家庭聚餐，商家疯狂打折促销，整个互联网都是红绿配色。今年之所以火，主要是节前氛围拉满加上品牌扎堆搞营销活动，自然就刷屏了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "HarryPotterHBO",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个话题是在聊HBO要搞《哈利·波特》剧集版的事，据说是要重新选角、一季拍一本书，老粉新粉都在讨论谁能演哈利和斯内普。它上趋势主要是因为华纳官宣了制作进展加上选角传闻，粉丝们一边期待一边怕毁童年，讨论度直接拉满。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "PValley",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "PValley 大概率是指成人内容公司 Vixen Media Group 出品的付费成人影片系列和厂牌，主打精品制作、演员阵容和剧情向内容，在 X 上一直有自己的粉丝盘。它上趋势一般是因为新片上线、演员官宣或发预告，粉丝集中刷话题、搬运片段和剧照就把热度顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Santa",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是圣诞老人，每年12月前后 X 上都会刷一波他的梗图和讨论，今年也没跑掉。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Feliz Navidad",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "每年圣诞前后西班牙语版《Jingle Bells》级别的那首洗脑神曲都会重新刷屏，大家在X上发这首歌的歌词、翻唱、表情包和各种圣诞整活视频互相拜年。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "taissa",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Taissa 是个在 X 上突然被反复刷屏的名字，通常跟演员 Taissa Farmiga（《美国恐怖故事》系列那位）或者《黄蜂》里的 Taissa Turner 角色有关，粉丝们一有新剧照、采访或者剧情爆点就会集体冲塔。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Merry Xmas",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是圣诞节前后 X 上每年都会刷屏的经典话题，大家发圣诞祝福、晒装饰和聚会照片，热闹得不行。今年上趋势主要是节日当天全球用户集中送祝福、商家和明星也凑热闹发帖，加上各种圣诞梗图和回忆杀，氛围感直接拉满。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Happy Birthday Jesus",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是圣诞节当天推特上很多基督徒和普通网友发的祝福梗，字面就是祝耶稣生日快乐，因为按传统12月25日算他生日。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Ertz",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Ertz 是费城老鹰队出身的美式橄榄球近端锋 Zach Ertz，最近因为他在 NFL 赛场上的关键表现（或转会/伤病动态）被球迷刷上热搜。美式橄榄球圈讨论度一高就容易上榜，属于体育迷的日常狂欢。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "T-ARA",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "T-ARA 是韩国二代女团，最近因为成员重聚、综艺或新歌相关消息被粉丝刷上热搜。它经常因为粉丝怀旧、成员互动或旧闻翻新而突然冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Keyshawn",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Keyshawn 这波上趋势，大概率是因为某条关于 Keyshawn 的帖子（可能是球员 Keyshawn Johnson 的旧闻、也不是某位叫 Keyshawn 的网红）突然被大号转发，评论区吵起来了，顺带把名字刷上了榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Gege",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Gege 是粉丝圈对某些艺人的昵称（哥哥的谐音），这次上趋势多半是某位被叫 Gege 的艺人出了新动态，粉丝集体刷话题把它顶上去了。简单说就是粉圈自发打榜式上热搜，路人看不懂很正常。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Hagrid",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《哈利·波特》里的海格（Hagrid），最近因为HBO要拍新剧集的选角消息被翻出来热议，大家都在赌新演员会是谁。加上老版电影重聚、演员Robbie Coltrane去世后粉丝的一堆怀念贴，带动了这个名字重新冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Murda",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "{\"conclusion\":\"Murda 是音乐圈常用的艺名/标签，这次上趋势大概率是某位叫 Murda 的说唱歌手发了新歌或出了 diss 冲突，也可能是土耳其说唱歌手 Murda 的新闻被搬运号带起来。说到底就是音乐圈的事又被 X 上的一群人实时围观出来了，能确认是偏向说唱/音乐的 Murda，而不是别的意思。\"}",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Midnight Mass",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是导演 Mike Flanagan 给 Netflix 拍的那部邪教小岛恐怖剧《午夜弥撒》，最近又因为‘神迹背后是吸血恶魔’的设定被拿出来疯狂二创和解读。它一直没凉，加上万圣节和恐怖剧回暖，相关剪辑、宗教隐喻讨论和水下求生梗又把它刷上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Meek",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "X 上这个趋势多半是围绕“meek”这个词本身火起来的——它既是英文里“温顺、不起眼”的意思，也常指说唱歌手 Meek Mill，或者宗教语境里那句“温柔的人有福了”被玩成梗。之所以能上趋势，一般是 Meek Mill 有新动态（发歌、diss、官司），或者网友拿“meek”这个词做文字游戏、吵架贴标签，短词容易被刷成话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "XmasInSilvernia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题大概率是某个叫 Silvernia 的二次元或游戏圈子在搞圣诞主题活动，粉丝晒图整活刷出来的。能上趋势多半是靠圈内人集中发帖互动加上节日氛围，属于小众圈子自嗨出圈的感觉。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Woddy",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Woddy”在 X 上主要被当作演员/音乐人 Woody Allen 的拼写变体，或者是某个叫 Woddy 的账号梗，和社交圈里对它的热议一起刷上了趋势；能火多半是有人在讨论他的旧作和三观，节奏很容易把两边拉进来对骂。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Christ is Born",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是基督徒在庆祝圣诞节，核心意思是“基督降生了”，是一句经典的圣诞祝福开场白。每年12月25日前后相关帖子都会集中刷屏，加上今年各教派教堂活动、名人发帖和争议话题带流量，顺理成章上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "frank ocean",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，Frank Ocean 是美国 R&B 歌手，近几年一直靠“发专辑预告但迟迟不发”认真打磨热点；一旦有疑似新歌、新专辑线索或罕见露面，社交平台就会瞬间炸锅。这次上趋势多半又是类似情况——要么是粉丝挖到什么新动向，要么是他平地惊雷整个大动作。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "time": "2026-12-24 19:01",
     "source": "trends24.in",
@@ -13619,217 +13826,6 @@
         "summary": {
           "translation": "",
           "summary": "Bill Maher 是美国脱口秀主持人兼政治评论员，经常因为对觉醒文化和DEI的犀利吐槽上热搜。这次上趋势大概率是他又在节目里说了什么得罪某派的话，然后两边网友开撕把他顶上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-25",
-    "time": "2026-10-25 16:46",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Cheesecake Factory",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "#夏日第一天 就该来点真正清凉的——冰镇芒果冰沙。",
-          "summary": "Cheesecake Factory官号蹭着夏至发新品，主打一个清凉解暑的芒果冰沙。评论区基本是吃货们在流口水打卡，暂时没人吵架，纯纯的夏日新品安利现场。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/Cheesecake/status/1009918915022086144"
-          }
-        ]
-      },
-      {
-        "trend": "Utah",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "犹他州突然上趋势，大概率是因为当地又出了什么离谱新闻——要么是摩门教相关的奇葩政策，要么是国家公园里有人作死。\n反正美国这种保守州上热搜，不是立法搞事情就是大自然背锅，网友看个热闹就完事了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ole Miss",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ole Miss 是密西西比大学的昵称，这两天冲上 X 趋势多半是因为校队（尤其是橄榄球或男篮）有大新闻，比如爆冷赢球、绝杀或者球员转会。美国大学体育自带流量，加上校友和球迷疯狂刷屏，话题就火了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Utes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Utes 是犹他大学（University of Utah）的橄榄球队昵称，全称 Utah Utes，最近冲上趋势多半是因为比赛打出了戏剧性结果或者关键胜利，球迷一窝蜂在网上刷屏。\n说白了就是美国大学橄榄球圈的一支劲旅又搞出大新闻，球打得燃、比赛有话题度，本地和全国球迷都忍不住来吃瓜+打卡。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Brewers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Brewers就是密尔沃基酿酒人队（MLB棒球队），这次上趋势多半是比赛打得刺激——要么绝杀要么逆转，球迷和体育号疯狂刷屏把它顶上来了。简单说就是一场球把整个棒球圈炸出来了，跟咱们看中超绝杀上热搜一个道理。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Houston",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Houston 这波上趋势，大概率是因为跟火箭队、航天或者当地某个突发事件有关，反正在 X 上大家吵得挺热闹。简单说就是那边出了个让网友集体刷屏的梗或新闻，具体是啥得看实时热帖，但气氛已经拉满了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Lincoln Riley",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Lincoln Riley是USC特洛伊人橄榄球队的主教练，最近因为球队战绩拉胯、防守稀烂被球迷和媒体狂喷，加上他当年从俄克拉荷马跑路来USC的旧账被翻出来，推特上骂声一片直接送上趋势。简单说就是：高薪名帅带队翻车，网友在线开会批斗。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Shock",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Shock 这词在 X 上炸了，大概率是某条突发新闻或离谱现场视频把大家看傻了——比如体育爆冷、金融闪崩、或者名人突然翻车那种让人“啊？”一下的事。它能上趋势就是因为网友集体震惊脸，转发配文全是 “shock”，情绪一传染就冲榜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MCRLA3",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MCRLA3大概是这两天X上突然冒出来的一个神秘缩写，看着像某种型号、代号或者内部梗，目前全网都没个统一说法，纯靠网友瞎猜和玩梗把它顶上了趋势。它能火纯粹是因为又短又看不懂，大家一边懵一边疯狂转发问'这到底啥意思'，典型的信息差狂欢，越没答案越有人往里冲。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Arch",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Arch 就是那个极简主义的 Linux 发行版，最近因为有人在 X 上晒自己的定制桌面配置、加上滚动更新翻车吐槽和社区互怼又刷了一波存在感。它上趋势主要靠程序员的折腾图、新手劝退讨论，还有 Arch 用户那种‘我用 Arch 我骄傲’的梗被反复玩。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Pelicans",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "鹈鹕队又上热搜了，大概率是因为交易截止日前的操作或者锡安又出啥幺蛾子了。反正这队年年天赋满满但总让人操碎心，球迷吐槽和玩梗直接把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Trevon Brazile",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Trevon Brazile是阿肯色大学男篮的前锋，今年NBA选秀行情看涨，最近在联合试训和球队面试里表现抢眼，名字就冲上趋势了。简单说就是——一个大伤过但天赋爆表的锋线，正在用试训表现把自己从次轮往上抬，球迷和选秀党都在盯他。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Texas",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Texas（得州）又上X趋势了，这回大概率是围绕边境移民执法冲突、州政府和联邦政府硬刚，或者又出了啥极端天气/枪击大新闻，反正得州从来不缺话题。能冲上趋势主要是因为得州本身就是美国政治的风暴眼，加上州长阿博特隔三差五就跟拜登政府对着干，网友吃瓜看戏顺便站队吵翻天。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dampier",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dampier这波上趋势多半是跟澳大利亚那个铁矿小镇Dampier挂钩，可能是西澳矿业新闻、天气灾害或者啥突发消息给顶上来的。也有人可能是聊历史人物William Dampier——那个17世纪英国海盗兼探险家，反正网友们一扒就又热闹起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Toonami",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Toonami是米国那个播日本动画的深夜档，最近老美全在聊它是因为它整了个大活儿，搞了个新企划或者播了啥狠活，把老二次元都炸出来了。说白了就是美国宅圈过年了，咱这边连夜看乐子。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Weigman",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Weigman大概率是X上突然火起来的一个梗或人名，具体得看当天的原始推文——要么是某个球员/主播被玩梗，要么是个拼写梗翻了车。总之就是一群人跟风刷屏把它顶上了趋势，跟之前各种莫名其妙爆火的词一个套路。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Wisconsin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "威斯康星最近在X上被刷屏，主要是围绕该州最高法院选举、选区划分争议还有2024大选后的战场州地位吵翻天。之所以上趋势，是因为这个州的老铁们疯狂发帖battle，两党支持者互怼选举公正和堕胎权议题，外加威州历来是摇摆州风向标，全网都在围观这出政治大戏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "HookEm",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“HookEm”是得克萨斯大学奥斯汀分校（UT Austin）的招牌口号和牛角手势，校友、球迷、运动员发帖常带这个标签，算是长角牛队的精神暗号。这话题上趋势一般是因为校队比赛（尤其是橄榄球）赢了或有大新闻，大家齐刷刷刷 tag 庆祝，热度就顶上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "NDSU",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "NDSU其实就是北达科他州立大学的缩写，这两天突然冲上趋势是因为他们的橄榄球队又赢了一场关键比赛，球迷全在刷屏庆祝。简单说就是一所美国中西部大学的体育高光时刻，被校友和本地粉丝硬生生顶上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Aaron Ashby",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Aaron Ashby是密尔沃基酿酒人的左投手，最近因为投球表现炸裂（比如三振秀或伤愈复出后状态火热）在棒球迷圈刷屏。上趋势主要是球迷和 fantasy baseball 玩家在热议他能不能稳住轮值、数据能不能继续爆。",
           "sentiment": "中性"
         },
         "tweets": []
