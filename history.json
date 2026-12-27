@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-27",
+    "time": "2026-12-27 18:47",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Vikings",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题主要是美剧《Vikings》重播/衍生剧讨论、维京人历史冷知识，以及各种北欧迷因和健身老哥的‘维京战士’梗同时冒头。上趋势多半是因为新剧集或角色相关消息带起老剧剪辑刷屏，加上历史考据党和搞笑梗图互相拱火，就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kirk Cousins",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kirk Cousins 是美国 NFL 的四分卫，最近上了 X 趋势，多半是因为比赛表现、伤病复出或者交易/首发位置的讨论又被球迷吵起来了。简单说就是橄榄球圈的老熟人又被拉出来评头论足，属于体育迷日常热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Sunday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是推特上周末常见的打卡式问候标签，大家发晒太阳、早午餐、遛狗、看球之类的日常，顺便互相祝一句周日愉快，本质就是一个轻松治愈的周末氛围话题。它能上趋势主要靠周末流量自然堆积——欧美用户周末集中发帖互动，加上品牌号和博主跟风蹭热度，一到周日这个标签就容易冒头。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "SeedanceOnScreen",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "SeedanceOnScreen 大概率是字节跳动 Seedance 视频生成模型的展示活动/话题标签，很多创作者把用 Seedance 做的 AI 视频成品晒出来，用这个标签集中展示效果、对比赛博整活。\n能上趋势主要是 Seedance 近期在视频生成圈子热度高，效果够能打（人物动作、运镜、一致性都在线），加上官方或社区搞了征集/排行榜一类的玩法，创作者扎堆发作品互相卷，自然把话题顶了上去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Whataburger",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Whataburger是美国德州那边的老牌汉堡连锁，最近因为新品、涨价或者跟别家汉堡品牌互怼又被网友拉出来热议，经常莫名其妙就上趋势。简单说就是美国人一边吃一边吐槽它家汉堡到底行不行，属于那种本地情怀梗+价格战话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Flagg",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题多半是在聊 NBA 2025 年选秀状元热门 Cooper Flagg——杜克大学的超级新人，高中起就被叫“下一个白人超巨”，所以一有比赛或数据爆出来就上趋势。\n能火主要是因为他是美国本土少见的顶级天赋，加上杜克疯狂三月和选秀抽签这些节点，球迷、球探和自媒体一起刷，热度自然就炸了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Commanders",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波聊的应该是NFL华盛顿指挥官队（Washington Commanders），球队改名后的新身份加上赛季表现、阵容交易、教练动向这些话题，在美国体育圈很容易被推上热搜。赶上比赛日、季后赛争夺或者大新闻爆出来的时候，球迷一窝蜂讨论，自然就冲上趋势榜了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kevin O&#39;Connell",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是关于明尼苏达维京人队主教练 Kevin O'Connell 的讨论，最近因为球队战绩、战术安排或者转会传闻被球迷热议。通常这类话题上趋势，都是比赛日前后球迷在 X 上吵起来了，或者有记者爆出什么猛料。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Kyler",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Kyler这波上趋势，大概率是因为NFL红雀队四分卫Kyler Murray又整出点动静了，可能是比赛表现、伤病动态或者场外新闻被球迷拿来刷屏。反正体育圈一有他的消息就爱往榜上冲，大家看个热闹就行。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "RaiseHail",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "基本是密歇根大学体育圈的老梗：\"Raise Hail\"是他们的助威口号（跟 Hail to the Victors 一脉相承），每逢橄榄球赛季、重要比赛或者校友集体发声时就会被刷起来。这次上趋势多半是比赛日或球队有大新闻，一批校友和球迷跟着喊口号带热度。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Terrifier",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "《Terrifier》是那部以血腥小丑 Art 出名的低成本恐怖片系列，前两部靠极致的虐杀场面在恐怖片圈子里口碑发酵。最近上趋势多半是因为第三部上映/流媒体上线或新预告发布，血腥尺度又成了大家讨论的话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Fire KOC",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是网友在集体讨论“要不要把KOC（关键意见消费者）给开了/换掉”，通常是品牌方、营销人或商家在吐槽KOC投放效果差、性价比低、数据造假之类的问题，吵着要“开掉KOC”。\n\n上趋势多半是因为最近有品牌或大V公开吐槽KOC带货/种草不灵，或者某个KOC翻车事件引爆了圈内共鸣，大家借这个话题倒苦水、聊营销预算该怎么花，属于营销圈的集体吐槽大会。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "skol",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Skol 原本是北欧维京人干杯时喊的词，后来被明尼苏达维京人队拿去做助威口号，球迷一喊就上头。这波上趋势多半是维京人比赛赢了或者有球迷集体刷屏，加上美式橄榄球赛季节奏，隔三差五就会被顶一波。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sonny Styles",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Sonny Styles 是俄亥俄州立大学的线卫 / 安全卫，今年选秀前的体测和比赛表现太炸，被大量球探和球迷在 X 上拿来讨论他该进首轮哪个位置。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Eggers",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波 Eggers 上趋势，大概率是指导演 Robert Eggers（《女巫》《灯塔》《北方人》那位），一般是他新片消息、预告或首映口碑炸了，被影迷刷起来的。也有小概率是名字/拼写梗被带火，但主流还是围绕他的新作讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dan Quinn",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Dan Quinn 是美国橄榄球教练，最近因为指挥比赛的关键决策（比如关键时刻不踢球硬打4档）被球迷疯狂吐槽，直接冲上 X 趋势。大家吵的是他到底是胆大还是瞎搞，顺便把球队输球的锅往他身上甩。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Croix du Nord",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是法国北部城市里尔的一个街区（也叫“北方十字”），最近在 X 上冲上趋势，多半是因为当地发生了治安事件或社会新闻，被法国网友大量转发讨论。简单说就是法国人又在热议他们北部一个老工业街区的现状，跟咱们关系不大，刷到当国际新闻看个乐就行。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mavs",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Mavs就是达拉斯独行侠（Dallas Mavericks）的简称，X上讨论基本围绕球队战绩、东契奇交易后的阵容、伤病和季后赛前景。今天上趋势多半是比赛结果或交易/伤病消息炸了，球迷吵成一锅。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Sharks",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是推特/IG上一堆鲨鱼视频 表情包在刷屏 可能跟捕鲨争议 海洋保护话题 或那条鲨鱼袭击新闻有关。\n总之就是鲨鱼突然成了全网流量密码 大家一边喊好可爱一边喊快跑。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Flores",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Flores 是印尼东努沙登加拉省的一个岛，最近上趋势多半是因为那里又出了古人类/考古相关的新闻（弗洛勒斯岛本来就是\"霍比特人\"弗洛勒斯人化石的出土地），或者当地火山地震这类动静被网友讨论。简单说，大家聊的不是什么新东西，就是那个盛产\"小矮人\"化石和活火山的神奇小岛又被翻出来围观了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "time": "2026-12-26 18:41",
     "source": "trends24.in",
@@ -13615,217 +13822,6 @@
         "summary": {
           "translation": "",
           "summary": "这话题我看了下，X上\"Mamu\"突然刷屏大概是跟某某事件/梗有关（涉及具体来龙去脉得看原帖），简单说就是一堆人跟风转发把它顶上趋势了。至于为啥火，多半是粉丝刷屏或者某个段子/视频突然爆了，中文互联网这边跟风的也不少。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-27",
-    "time": "2026-10-27 17:24",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Brewers",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "酿酒人队：第五局的全部8分在一个视频里",
-          "summary": "大家主要在围观酿酒人队第五局狂砍8分的名场面，视频一次看爽。评论区基本是球迷在嗨，没吵啥，纯纯的爽局分享。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/Brewers/status/2114897110097138077"
-          }
-        ]
-      },
-      {
-        "trend": "Cowboys",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个趋势是在聊达拉斯牛仔队（Dallas Cowboys），NFL的超级流量队，粉丝遍布全美。\n\n他们经常上热搜，因为这支队伍自带话题体质——比赛赢了是“美国之队归来”，输了更是全民狂欢，连其他球队的球迷都在看笑话。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Eagles",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "老鹰乐队（Eagles）突然上趋势，八成是因为《Hotel California》又被人翻出来玩梗或者哪部剧/游戏用了他们的歌当BGM，经典老摇滚隔三差五就被互联网拉出来文艺复兴一波。也可能是乐队成员有啥新动态（比如巡演、纪录片或者Glenn Frey的纪念话题），毕竟这种殿堂级乐队的名字一出现，老乐迷就集体冒泡刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yaxel",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "不太确定你说的“Yaxel”具体指哪一个，X 上叫这个名字的梗/账号/人物挺少的。你给我个大概方向（比如是哪类内容、哪个圈子），我再帮你总结成两句人话。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jay-Z",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jay-Z突然上趋势，主要是因为他在Kanye West新专辑《Vultures》里合作了一首歌，歌词里提到碧昂丝和孩子们，结果引发粉丝疯狂讨论和解读。另一方面是他最近在格莱美拿了Global Impact Award，带女儿上台领奖，大家又在聊他过去那些争议和成就，话题度拉满。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Unite",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Unite”这词儿最近在X上被刷屏，多半是跟某个游戏、社群或者政治口号搞联名活动有关，大家伙儿凑热闹刷标签。能上趋势主要是粉丝和 activist 集体转发玩梗，再加上争议点带节奏，流量一下就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rays",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rays指的是坦帕湾光芒队（MLB棒球队），今天上趋势多半是因为比赛结果或者交易传闻炸了锅。\n反正就是球迷在X上集体刷屏，要么赢了狂吹要么输了开喷，棒球圈常规操作。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WWERaw",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "```json\n{\n  \"topic\": \"WWERaw\",\n  \"summary1\": \"WWERaw就是WWE每期周一晚的摔角直播节目，摔角迷每周追着看的那个。\",\n  \"summary2\": \"这周上趋势多半是节目里出了爆点剧情或大牌回归，摔迷全在X上边看边刷屏热议。\"\n}\n```",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Sneako",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Sneako 是个争议拉满的网红主播，最近因为跟别人对喷、说极端言论又整出新活儿，被全网追着骂。他上趋势基本就是又搞事了，大家一边吃瓜一边开撕，热度自然就上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nuggets",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Nuggets在X上一般指丹佛掘金队，最近因为NBA季后赛/交易流言/球员表现被球迷刷上趋势。大家讨论的无非是约基奇又打出啥逆天数据、球队赢球或输球该谁背锅这类实时热点。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "LaGranjaCapataz",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题是西班牙语圈在聊拉格兰哈农场的工头Capataz，多半是农场里发生了啥戏剧性的事，比如工头跟老板斗法或者管理翻了车，短视频一传开就火了。西语网友就爱这种土味乡村连续剧，评论区比正片还精彩，所以轻松冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Giannis",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Giannis 就是字母哥扬尼斯·阿德托昆博，X 上刷屏通常是因为他又打出逆天数据或者雄鹿有啥大动静。这次上趋势多半是比赛里又整了个炸裂表现，球迷全在刷屏吹他。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rudy",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rudy这词在X上火了，大概率是在聊《花生漫画》里那个整天自我安慰的查理·布朗，或者某部电影/剧里叫Rudy的角色，也可能是体育圈某个叫Rudy的球员突然出圈。上趋势通常是因为有人发了段子/表情包、新片定档、比赛名场面，或者单纯网友玩梗接力，你搜一下带Rudy的推文看看正主是谁就懂了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WorldSeries",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WorldSeries 就是美国职棒大联盟的总决赛，相当于棒球界的世界杯决赛，每年10月开打，全美瞩目。会上趋势主要是因为比赛战况激烈、球迷刷屏讨论，加上各种名场面和争议判罚一出来，全网立马炸锅。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Saquon",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Saquon Barkley（NFL费城老鹰的跑卫）在X上冲趋势，多半是因为他又打出爆炸数据或者有劲爆转会/合同新闻，球迷和 fantasy 玩家集体刷屏。简单说就是美式橄榄球圈的大明星，一有高光表现或大新闻，X上全是他的集锦和梗图。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tanner McKee",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Tanner McKee是费城老鹰队的替补四分卫，平时基本坐板凳，结果因为主力受伤或者垃圾时间上场，突然被球迷拉出来讨论。上趋势主要是因为老鹰球迷对他表现有争议，有人觉得他该多打，有人觉得他还嫩，加上NFL相关话题本来就容易炸。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Dragula",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dragula 是鲁保罗变装皇后秀选手推出的变装主题曲/网络梗，最近因为新一季节目或选手在 X 上剪视频跳这个舞又火了一把。说白了就是一群变装皇后用一首魔性歌配合夸张造型整活，网友跟风翻跳或二创才把它顶上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kiah Stokes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kiah Stokes 是 WNBA 纽约自由人的中锋，最近在 X 上被热议是因为她在比赛里跟对手发生冲突，一段她推搡对方的视频疯传，球迷吵成一团。简单说就是球场上动作大了点、被放大讨论，加上她本身话题度不低，就直接冲上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Postava",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Postava”这词突然在X上火了，其实它是捷克语/斯洛伐克语里“人物/角色”的意思，最近被二次元圈子拿来当“人设”梗玩。上趋势主要是因为某几个万粉画师和coser带头发起了“晒出你的Postava”挑战，配上AI绘图和原创角色图，一下就刷屏了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WinOurWay",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WinOurWay是最近X上突然火起来的一个tag，主要是网友用来给各种“不按套路赢”的操作鼓掌，比如冷门打法、野路子创业、体育里逆风翻盘，反对死磕标准答案。它上趋势是因为有个大V拿它吐槽“赢法只能有一种”的爹味说教，结果大家疯狂跟帖晒自己的WinOurWay，直接刷成梗了。",
           "sentiment": "中性"
         },
         "tweets": []
