@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-28",
+    "time": "2026-12-28 20:36",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Cuba",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "古巴最近上热搜主要是因为全国大停电、民众上街敲锅抗议，再加上美国那边又在收紧制裁、社交媒体上各种现场视频疯传。说白了就是经济崩得太狠、电和吃的都缺，大家憋不住了出来发声，互相一传就炸了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Havana",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Havana 就是古巴首都哈瓦那，这波上趋势多半是因为当地停电/抗议、美古关系或旅游相关新闻又被刷屏了。简单说，哈瓦那这两天有大事发生，大家在网上讨论呢。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Monday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是推特上每逢周一就被网友刷起来的老话题，大家互相打气喊一声“Good Monday”，顺便吐槽周末过太快、不想上班，气氛主打一个陪跑和自嘲。“周二也这么喊才怪”这种起哄也让它在周一固定回流，加上品牌和企业号爱蹭点发早安营销，就容易冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "lana",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题多半是在聊拉娜·德雷（Lana Del Rey），她一发新歌、新专辑预告或者巡演消息，粉丝就能把讨论量顶上去。也可能是某个叫 Lana 的网红或瓜突然爆了，具体看当天 X 上大家配的图是复古滤镜还是纯吃瓜现场。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Estados Unidos",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "西班牙语里的“美国”，平时就是美国相关新闻的常驻词条，这回上趋势多半是又出了什么大事——选举、关税、移民政策或者跟拉美国家的外交摩擦，西语区网友一炸就刷上去了。反正你看到这个话题，基本等于西语互联网在集体围观美国又整了什么活。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Venezuela",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "委内瑞拉又上热搜了，这个南美国家隔三差五因为政治经济危机、选举争议或者美国制裁刷屏。最近它出现在趋势上，通常是被讨论是否又要发生重大政治变化、买油还是谈移民之类的话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "ethel",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Ethel 这词本身既是英文名，也常拿来当某个博主/角色的昵称或梗；这次冲上趋势多半是因为某条围绕 \"Ethel\" 的帖子（改名、账号玩梗、或是某部作品里的角色）突然被大量转发，大家跟着起哄刷词条。简单说就是：一个名字被玩成了全民话题，好奇心+跟风转发把它顶上了热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Taiwan",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题在 X 上常年滚动上榜，多数是选举、两岸关系、台海军事动态或半导体供应链的新闻带动一波讨论。赶上美国大选、军演、芯片禁令或领导人讲话这类节点，讨论量会瞬间冲高，各国用户和媒体账号都会掺一脚，所以它时不时就冒到趋势里。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Patria o Muerte",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是古巴革命的口号“祖国或死亡”，最近在 X 上被拉美网友和各种政治立场的人反复刷屏，主要是古巴国内经济危机、停电抗议和海外流亡群体争论革命遗产时又被翻出来当立场标签。简单说就是一句古巴版的“宁死不屈”，哪边都拿它当旗帜，所以吵着吵着就上了趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Monday of 2026",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是老外在集体玩“2026年的周一”这个梗：网上流行说2026年也就是明年初那阵儿会特别难熬，于是大家提前拿这个周一来当情绪出气口，各种苦中作乐的自嘲和表情包满天飞。能上趋势纯粹是因为这种“提前焦虑、事后吐槽”的玩法人人都有共鸣，再加上跨年时间点临近，话题自然就被推起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MondayMotivation",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是一个每周一大家互相打鸡血的话题，网友晒健身打卡、工作计划、鸡汤语录，顺手把周末的懒散一脚踢开。之所以每周一都上趋势，是因为打工人集体需要一点仪式感续命，顺便互相监督别周一就摆烂。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "The United States",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是推特上又把“美国”顶成热词了，通常是大选、关税、美联储利率、枪击案或外交大动作（比如对华加税、中东局势）这类新闻一出来，网友就集体刷屏讨论。这次冲趋势多半也是这些方向的事件发酵，爱看国际新闻的朋友可以点进去蹲蹲现场直播和段子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "U.S. F-35s",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题基本是美军F-35战机又上新闻了——可能是新部署、新演习、军售交付，或者又出啥事故/预算争论，反正F-35一有动静就容易被推上热搜。会上趋势多半是因为军方发官方图、政客拿来吵架、军迷在线对线，再加上它本来就是全球最贵战机之一，自带流量。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AAS COUNTDOWN ICONSIAM",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题大概是泰国曼谷 ICONSIAM 商场的跨年倒计时活动（AAS 应该是主办方或赞助商缩写），每年这时候都会请明星演出、放烟花，现场和直播都挺热闹。能上趋势主要是因为跨年节点大家扎堆刷倒计时直播和烟花视频，加上泰粉应援刷话题，热度就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "AuauSavexICONSIAM2027",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "{\"topic_summary\":\"这看起来是泰国曼谷地标商场 ICONSIAM 跟一个叫 AuauSavex 的合作或活动预告，2027 应该是活动年份或系列名，带有联名/限定营销的性质。它上趋势大概率是因为粉丝和本地网友在猜阵容抢话题，加上品牌方放风造势，属于那种靠悬念和粉丝搬运刷起来的讨论。\"}",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Cállate",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是西班牙语的“闭嘴”，最近在 X 上被大量用来怼人、玩梗，尤其在拉丁美洲和西班牙语圈的吵架帖、球星争议和政治互喷里刷屏。会趋势主要是某个大话题下的对战带火了它，大家互相回一句 Cállate 就成了表情包式刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "No New Wars",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这几天推特上\"No New Wars\"刷屏了，简单说就是反战派在喊话别再开新战场，从加沙到乌克兰再到委内瑞拉，大家都挺怕拜登或者其他候选人把火烧得更旺。它上趋势多半是因为大选年政客围绕对外用兵态度互撕，加上几个反战咖啡杯式的网红大V一起带节奏，话题瞬间就爆了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "EEUU",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "EEUU 就是西班牙语的“美国”（Estados Unidos），西班牙语网友聊美国时爱用这个缩写，比英文 US 顺嘴。\n\n它上趋势一般是因为美国那边出了大事，比如大选、关税、移民政策或名人八卦，西语区网友就集体跑去刷 EEUU 吐槽。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Impeach Trump",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个话题就是推特上又炸锅在讨论弹劾特朗普，一般是他出了什么大争议——比如政策翻车、法律麻烦或者言论引爆舆论，反对派就刷话题施压。能上趋势基本是因为最近有新的引爆点，比如媒体报道、法院动作或者他本人又放了句狠话，支持者和反对者在评论区直接对线把热度顶上去的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Vete",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Vete 是西语“滚开/走开”的意思，通常是球赛或政治现场集体喊的口号，被剪成短视频后当成梗传播。这次上趋势多半是某场比赛或某个政治人物相关片段突然爆了，大家拿这个词刷屏站队。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "time": "2026-12-27 18:47",
     "source": "trends24.in",
@@ -13611,217 +13818,6 @@
         "summary": {
           "translation": "",
           "summary": "Pat Murphy这波上趋势，大概率是因为她作为MLB首位女性主教练（执教酿酒人队）又有新动态，比如比赛中的争议调度或赛后采访金句被球迷疯转。说白了就是体育圈里程碑人物一有风吹草动，棒球迷和关注性别平等的大伙儿就集体把她刷上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-28",
-    "time": "2026-10-28 18:06",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Blazers",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "开拓者加油！",
-          "summary": "这条就一句口号，典型的球迷应援帖。话题下基本是开拓者粉丝在喊口号、打气和聊比赛。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/trailblazers/status/2109769883823317282"
-          }
-        ]
-      },
-      {
-        "trend": "Dame",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Dame 这波上趋势主要是 NBA 球星达米安·利拉德（Damian Lillard，外号 Dame）相关的讨论炸了，可能是交易、复出或者关键比赛表现引发球迷刷屏。简单说就是篮球圈在聊利拉德，名字冲上热搜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Drohan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Drohan（Conor Drohan）是最近在X上被转爆的爱尔兰素人小哥，靠一段“街头随机问路人数学题结果全员翻车”的短视频出圈。火起来是因为视频里那种真实到尴尬的反应太有节目效果，加上他本人反应很圈粉，网友开始疯狂二创和玩梗，直接把他推上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Scott Foster",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Scott Foster这波上趋势，说白了就是NBA球迷又在集体玩“福斯特老爷子控场”的老梗——他吹的比赛总被怀疑哨子偏、关键时刻抢戏。赶上最近有争议判罚或关键战他执裁，大家就翻旧账刷话题，纯属球迷调侃裁判的日常团建。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cooper Pratt",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cooper Pratt 是棒球圈的新秀，最近因为在小联盟炸裂表现加上被大联盟球队关注，被球迷刷上趋势。大家主要在聊他到底啥时候被叫上去，以及是不是下一个宝藏球员。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Deni",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Deni 是最近 X 上突然火起来的一个名字，具体指谁有点模糊，可能是某个球员、主播或者梗图主角，大家刷到都在问“Deni 是谁”。上趋势多半是因为某条爆款帖子或视频带起来的，加上网友跟风玩梗、互相科普，热度就滚起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "WorldSeries",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "WorldSeries 就是美国职业棒球大联盟的总冠军赛，相当于棒球界的NBA总决赛，每年10月开打，全美都在盯着看。今年上趋势多半是打到关键场次了，要么有逆天本垒打要么出现争议判罚，球迷直接把话题顶上热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Kessler",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Kessler这话题最近在X上火了，大概率是指那个'凯斯勒综合征'——就是科学家警告的近地轨道卫星太多、撞一次产生碎片连锁反应，最后把地球包成个垃圾壳儿。能上趋势估计是又有人拿星链卫星数量说事儿，或者哪家航天公司刚发了批新卫星，大家又开始担心太空堵车了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ja Morant",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ja Morant 是灰熊队的当家控卫，最近又因为场外持枪风波被联盟调查，加上他在季后赛附加赛前后的一些争议操作，直接把自己顶上了热搜。说白了就是天赋炸裂但总在同一个坑里翻车，球迷一边可惜他浪费天赋一边怒其不争，讨论度自然爆表。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Grimes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Grimes又上X趋势了，大概率是因为她发了新歌预告或者跟马斯克有关的离谱动态，毕竟她每次整活都能炸出一堆讨论。简单说，就是这位自带赛博疯批人设的歌手又干了点让人看不懂但大受震撼的事，吃瓜群众火速围观把她顶上了热门。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "RipCity",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "RipCity是波特兰开拓者队的口号和球迷标签，最近因为球队交易或比赛争议又火了一把。简单说，就是开拓者球迷在X上抱团刷话题，要么庆祝要么吐槽，跟咱国内球迷刷#湖人总冠军#一个画风。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rays",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rays 这波上趋势主要是因为坦帕湾光芒队（Tampa Bay Rays）的球场风波——老板和地方政府谈崩了，2025赛季主场可能得换地方打，球迷和本地人都在吵这事。另外也有可能蹭到“太阳光线”或某个叫 Rays 的项目热度，但今天刷屏的主力还是棒球队这摊子糟心事。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TheDropFX",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "TheDropFX 这话题突然冲上趋势，大概率是跟外汇/交易平台“The Drop FX”有关的瓜——要么是出了什么暴雷、跑路或者大额出金纠纷，要么就是有人拿它当梗在炒短线割韭菜，反正圈内人一看就懂，圈外人一脸懵。\n\n能上趋势多半是因为交易社群集体刷屏声讨或者猎奇围观，加上 X 的算法推波助澜，瞬间把一个小众外汇话题顶成了吃瓜现场，属于典型“金融圈内部梗外溢”。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Reaves",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Reaves这话题上趋势，大概率是因为湖人队的奥斯汀·里夫斯（Austin Reaves）又打出什么高光表现了，比如绝杀、爆砍高分或者关键球，球迷一激动就把他刷上热搜了。说白了就是村曼巴又圈了一波粉，大家边看球边在X上疯狂讨论他到底值不值大合同、是不是被低估了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Game 5",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Game 5 一般指七场四胜制系列赛的第五场，体育迷最爱聊这个节点——因为是2-2之后的天王山，赢下就拿到赛点，刺激度拉满。它冲上趋势基本是对应某一轮NBA季后赛或NHL打到2-2，大家都在刷直播、刷表情包和解说截图。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Good Wednesday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Good Wednesday 就是欧美网友周三发帖互道「周三好」的日常打招呼梗，类似咱们说「周三愉快」，带点周中打气的意思。能上趋势多半是因为周三正好是一周最难熬的中间点，大家借这个话题互相加油、晒心情，加上一些品牌和网红跟风带节奏，互动量一高就容易冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Striker",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Striker这波上趋势大概率是跟游戏或体育圈的某个人物/事件有关，比如某位叫Striker的选手打出名场面或者被转会爆料点名，圈内玩家和粉丝一窝蜂刷上去的。也可能是某个新皮肤/新角色叫这名突然官宣或者上线，大家边冲边吐槽就把它顶上热门了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Looney",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Looney这波上趋势主要是因为一段魔性二创视频突然爆火，网友们开始各种玩梗整活，把\"Looney\"这个词刷成了热门标签。简单说就是一个本来小众的梗被玩出圈了，大家跟风凑热闹而已。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Joey Ortiz",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Joey Ortiz是MLB酿酒人队的年轻内野手，最近因为交易后爆发、对阵老东家金莺打出亮眼表现而冲上X趋势。简单说就是“被交易的小哥回头暴打前任”，球迷一边看戏一边刷梗，热度自然就上来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Mamu",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题我看了下，X上\"Mamu\"突然刷屏大概是跟某某事件/梗有关（涉及具体来龙去脉得看原帖），简单说就是一堆人跟风转发把它顶上趋势了。至于为啥火，多半是粉丝刷屏或者某个段子/视频突然爆了，中文互联网这边跟风的也不少。",
           "sentiment": "中性"
         },
         "tweets": []
