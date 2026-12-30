@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-30",
+    "time": "2026-12-30 19:24",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Cuba",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "古巴最近上趋势，多半是因为经济危机、停电和民众抗议这类新闻在海外社交平台刷屏，加上美国对古巴政策又有新动静，Amlo 和流亡社群在 X 上吵得厉害。简单说就是“岛国日子难过+大国博弈”，一有风吹草动话题量就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Draymond",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "德雷蒙德·格林（追梦格林）又被推上热搜了，这哥们每次上趋势基本都跟场上冲突、裁判争议或播客放炮有关——勇士比赛里那些尺度拉满的防守动作和吃T名场面，全网都能吵成一锅粥。这次趋势大概率是又出了新的技术犯规/禁赛或和谁顶起来了，球迷在吵“他该被禁赛”还是“联盟针对他”，再加上他自己播客还要再添一把火，热度就炸了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Trump",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是特朗普又上热搜了，这次大概率跟他最近的竞选集会、官司进展或者又在 X 上发了什么炸裂言论有关，反正这人一开口媒体就集体跟进。之所以能冲上趋势，说白了就是美国大选热度还在烧，加上他每条动态都能炒成全球话题，吃瓜群众和媒体都爱盯着他。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Schumer",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "说的是美国参议院民主党大佬查克·舒默，最近因为联邦政府关门拉锯战、拨款谈判这些事，在 X 上被两边网友同时拿来对线，成了党争话题的中心梗。他隔三差五出来喊话、施压、背锅背得飞起，自然就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Clemson",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "克莱姆森大学（Clemson University）又上热搜了，基本都跟橄榄球队有关——要么是球队比赛打得炸裂、要么是招生或者球员转会的消息刷屏。在美国大学体育圈，Clemson Tigers 是传统强队，比赛日和球迷狂欢经常直接冲上趋势，本质上就是“大学版顶级联赛”的热度。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Castro",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Castro 在英文推特上通常是个人名，最近最常见的关联是美国对古巴的封锁/制裁讨论（Castro 政权这个语境），有时也会撞上同名的播客 App，或者真有叫 Castro 的账号在刷屏。\n会上趋势多半是因为古巴经济危机、抗议或者美古关系出了新新闻，大家一窝蜂讨论古巴政府和历史遗留问题，顺手把 Castro 这个名字顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Fetterman",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "约翰·费特曼是美国宾夕法尼亚州的民主党参议员，前阵子因为他公开力挺以色列、批评党内左翼、还硬刚特朗普那套“政治表演”被反复拉出来讨论，两边都不完全站他，所以话题性一直很高。上趋势多是因为他一句话又被媒体剪出来放大，加上他本人的形象（大个子、连帽衫、传统穿衣风格、说话直白、有过抑郁住院史），每次开口都能同时收获掌声和吐槽。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Warriors",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "现在刷到的 Warriors 多半是金州勇士队，NBA 比赛日、交易流言或者库里打出神仙球时，相关标签就容易被讨论刷上趋势。\n这几天上榜大概率是比赛结果、伤病或交易传闻引发了球迷集中热议，具体等热度稳定后在标签页看置顶内容确认。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Havana",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Havana 登上趋势多半是因为古巴首都最近有啥大新闻，比如大规模停电、抗议或者美古关系又整出新活儿，大家一边看现场视频一边讨论局势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Russia",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "最近俄罗斯又上热搜，多半跟俄乌战事僵持、西方新一轮制裁或者俄国内突发大新闻挂钩，反正一有动静全球网友就爱刷标签。这类话题能冲趋势，就是因为牵涉能源价格、谈判风向和大国博弈，大家都想知道接下来会不会影响自己的钱包。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Communist",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这不是某个具体人物或事件，而是推特上一类泛政治标签：常见于国际政治互呛、反共/亲共立场对峙、美国国内骂人“ communist ”的吵架场景，最近可能因为某个政客/名人被贴这个标签或某条争议推文被疯狂转发又被带上趋势。说到底就是英语世界政治吵架的万能词之一，流量上来就自动冲趋势，别太当真。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "PopTartsBowl",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是一年一度那个‘Pop-Tarts碗’大学橄榄球表演赛，两队球员打完比赛还要把Pop-Tarts点心当奖励，整活和花式整蛊画面特别好传播。今年因为几个球员输球后狂吃点心、互相往脸上抹奶油的片段被疯转，加上官方玩梗剪了不少迷惑行为合集，硬是把一个趣味赛整成了社交平台热门。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Wizards",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波 #Wizards 上趋势主要是华盛顿奇才队（Washington Wizards）NBA 相关的比赛、交易流言和球员表现把球迷讨论顶上来的，顺便也有《魔兽世界》里法师职业和老游戏《Wizard101》的玩家在蹭话题。说白了就是篮球迷和游戏党同时在一个词条下各聊各的，热度被两边一起推高了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Wednesday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个标签基本就是老外周三早上互相打招呼、打气的“周三愉快”梗，类似我们说“周三加油”。它上趋势多半是因为某个大V或品牌发了带这个标签的搞笑图/表情包被疯转，加上每周三固定有人刷，顺势就冲上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Venezuela",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "委内瑞拉这波上趋势，基本是围绕选举争议、马杜罗政府合法性、国际制裁和美国政策这几件事又起火了，相关视频和表态一多就被算法推成热搜。简单说，就是“委内瑞拉到底谁说了算、外面的人怎么应对”这个话题又被拿出来热闹讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Steph",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Steph 大概率指的是斯蒂芬·库里（Stephen Curry），也可能是勇士相关的讨论或关于 Steph 的篮球动态。/ 这个话题能上趋势，通常是因为库里又有比赛表现、球队动态或者相关的争议性传球，引发球迷集中讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Happy New Year",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Happy New Year 是今天 X 上的热门话题，具体讨论内容待补充。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Florida",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "佛罗里达又上热搜了，这回大概率是州长德桑蒂斯签了什么争议法案，或者又爆出什么“佛州男子”式离谱新闻，反正这地方在美国就是个话题永动机。大家爱聊它是因为佛州既是保守派大本营又老出魔幻操作，一边立法一边上头条，中英文网友都能找到乐子。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Anthony Davis",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "安东尼·戴维斯（浓眉）又上X趋势了，大概率是因为又整了个大新闻——不是打出爆炸数据就是交易/伤病/关键战拉胯这类事儿，毕竟他每次一有动静球迷都能吵翻天。这哥们儿属于那种“天赋拉满但出勤率和关键场次永远被拿来审判”的球员，所以不管湖人赢球他还是被骂，还是有关他未来的各种传言，都能轻松冲上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Giants",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波 Giants 上趋势一般分两种：要么是纽约巨人队的比赛或交易新闻，橄榄球赛季一开球迷就集体刷屏；要么是旧金山巨人队的棒球消息，交易截止日前后最容易炸。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "time": "2026-12-29 19:48",
     "source": "trends24.in",
@@ -13589,220 +13796,6 @@
         "summary": {
           "translation": "",
           "summary": "Grimes是加拿大音乐人，也是马斯克的前女友，最近因为发了条调侃自己“被AI取代”的推文或者新歌/艺术项目又被网友热议。上趋势主要是她总跟AI、赛博朋克风格绑定，每次发言都像在科幻片里，大家一边吃瓜一边玩梗。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "time": "2026-10-30 18:30",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "ORM BA LEAPMOTOR B03X",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "[@ormsmamihome]：为 LEAPMOTOR B03X 大使 Orm Kornnaphat 热烈鼓掌，在这场充满热情的欢乐发布会上。🌟 ORM BA LEAPMOTOR B03X #OrmSMILEwithB03X #OrmKornnaphat #ออมกรณ์นภัส @ormmormm\n\n[@isabongos]：Mai 在《街头霸王6》中的一课",
-          "summary": "其实就是 Orm 粉丝在开心庆祝她当上零跑 B03X 大使，满屏都是鼓掌和表情包。另一条帖子突然蹦出个《街霸6》的 Mai 教学，跟前面话题完全不搭，看着像串台了，大家主要是看个乐。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/ormsmamihome/status/2116078946177651109"
-          },
-          {
-            "url": "https://x.com/isabongos/status/1800196230766547338"
-          }
-        ]
-      },
-      {
-        "trend": "OrmSMILEwithB03X",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这话题大概率是粉丝给某个叫Orm的明星或角色刷的微笑应援tag，B03X看着像活动或作品代号。能上趋势说明粉丝在集中打卡刷屏，属于小圈子的狂欢但人多力量大。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "RED Friday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "RED Friday 是粉丝搞的应援活动，大家穿红色衣服、发红色内容给偶像打call，本质是把 Black Friday 玩成红色主题应援日。它能上趋势主要是因为粉丝团组织力强、K-pop 圈子和品牌联动带节奏，刷话题刷得猛。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Binance",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Binance（币安）就是全球最大的加密货币交易所，最近上趋势多半是因为被监管罚款、某个新币上线暴涨、或者创始人 CZ 又整了什么新活儿。\n一句话，它一有风吹草动，炒币的和吃瓜的都来围观，流量自然就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AvatarSevensHavens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“AvatarSevensHavens”这话题大概是网友在聊《降世神通》里七位气和僧侣的避风港设定或者相关二创，具体出处有点小众但粉丝考据热情很高。它会上趋势多半是因为最近有博主挖出设定细节或者同人作品出圈，引来一波怀旧加讨论潮。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Orm Kornnaphat",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Orm Kornnaphat 是泰国新生代女演员，最近因为主演的 GL 剧《我们的秘密》爆火，加上和搭档 Ling 的真人互动太甜，在 X 上被粉丝刷屏。她上趋势主要是因为剧集名场面、CP 营业和粉丝二创连环炸，泰趋和中趋都经常被她霸榜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Happy Halloween Eve",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "万圣节前夜（10月30日）大家提前开始嗨，晒南瓜灯、cosplay预告和派对照片，X上刷屏造势。因为万圣节正式到来前夜氛围最浓，加上品牌和网红集体蹭热度发帖，话题自然冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "sevenhavens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Sevenhavens 是最近 X 上被疯转的一个神秘账号/项目名，点进去基本是一堆故弄玄虚的图文和谜题，看着像 ARG 或者某个新项目预热。之所以上趋势，主要是几个大号带节奏转发、网友接力解谜，加上“是不是又一场割韭菜”的争论，热度就滚起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "ออมกรณ์นภัส",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "ออมกรณ์นภัส 是泰国 GMMTV 旗下的年轻演员 Ice Aom Kornnaphat，最近因为新剧和情侣档话题在泰趋刷屏。她上趋势主要是因为粉丝嗑她和搭档的互动、剧集预告放出，加上粉丝刷话题打榜，属于泰娱圈典型的流量小爆发。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Panthers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Panthers”冲上趋势多半是因为NFL卡罗莱纳黑豹队比赛或交易有大动静，或者冰球佛罗里达豹队赢球引发讨论。也有可能是球迷在话题下吵球星表现或玩梗，反正是体育圈日常刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Christian Watson",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Christian Watson是NFL绿湾包装工队的年轻外接手，最近因为一场比赛里表现爆棚（比如关键接球达阵或绝杀表现）被球迷刷上了X趋势。大家讨论他主要是惊叹这小子终于兑现天赋了，或者 fantasy 玩家在狂欢／哀嚎。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "AHS13",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“AHS13”指的是美剧《美国恐怖故事》第13季（American Horror Story Season 13），最近因为FX官宣续订、主创瑞恩·墨菲透露新季主题和卡司动向，加上老演员回归传闻，在X上被剧迷刷上趋势。\n\n简单说就是这部长寿恐怖 anthology 剧确认还有下一季，粉丝一边猜题材（可能回归经典恐怖元素）一边吵谁能回来演，话题度自然就起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Red Baron",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Red Baron（红男爵）是德国一战王牌飞行员曼弗雷德·冯·里希特霍芬的绰号，他击落80架敌机，是那场战争最出名的空中杀手。这话题突然上趋势，多半是有新片新剧、纪录片上线，或者游戏联动、纪念日之类把老IP又拉回大众视野——反正每次提到他，军迷和飞行迷都能聊嗨。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Grizzlies",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Grizzlies这波上趋势主要是因为球队季后赛表现和交易传闻炸了锅，球迷们都在疯狂讨论。简单说就是灰熊队又成了篮球圈的热搜体质，赢球输球都能吵翻天。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bryce",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Bryce”这话题一般是某个叫 Bryce 的人或相关梗突然在 X 上被大量讨论，可能是体育比赛、娱乐八卦或网友玩梗带火的。上趋势通常是因为有突发事件或名人转发，大家跟风刷话题就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "DevOps",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DevOps最近在X上火了，简单说就是把开发和运维捆一起干活，用自动化工具让软件上线又快又稳。之所以上趋势，是因为AI写代码越来越猛，大家开始吵“以后是不是AI连运维也包了”，加上大厂都在推平台工程，话题自然炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "TRM Labs",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "TRM Labs 是一家专门给加密行业做合规和反洗钱追踪的区块链分析公司，最近在 X 上被热议是因为它频繁被监管机构、交易所和执法部门点名合作，成了链上“抓坏人”的关键角色。上趋势主要是大家讨论它家工具怎么追踪黑客赃款、协助执法，以及它和 Chainalysis 这类竞品的对比。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Cam Boozer",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Cam Boozer是杜克大学大一前锋卡梅隆·布泽尔，前NBA球员卡洛斯·布泽尔的儿子，最近在NCAA疯狂三月和选秀预测里频繁刷屏。之所以上趋势，是因为他带队打进Final Four、拿下ACC区MVP，同时锁定2026年NBA状元大热，美国篮球圈全在讨论他能不能延续布泽尔家族的牌面。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "SAFU",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "SAFU 是币安在 2018 年黑客事件后搞的\"用户安全资产基金\"，全称 Secure Asset Fund for Users，专门用来给平台出事时兜底赔付用户。这次上趋势多半是因为币安又动了这笔钱——要么提取了一部分、要么公布余额变动，市场一看到\"安全基金被挪用\"就炸锅了，毕竟这玩意儿相当于交易所的救命钱，动它等于告诉用户出事了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Jordan Love",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Jordan Love是绿湾包装工队的年轻四分卫，最近因为续约大合同或者比赛里的炸裂表现被球迷刷上趋势。大家讨论的无非就是他到底值不值顶薪、能不能扛起球队大旗，支持的和看衰的吵得挺热闹。",
           "sentiment": "中性"
         },
         "tweets": []
