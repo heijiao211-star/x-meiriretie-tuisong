@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-31",
+    "time": "2026-12-31 19:42",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Happy New Year&#39;s Eve",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是全球网友在跨年夜互相发祝福、晒倒计时和烟花照片，从纽约时代广场到东京塔、悉尼海港，各国时区陆续进入新年，话题热度一路接力上冲。能上趋势除了每年固定的仪式感，还因为今年不少人晒出新年愿望清单和“2024快点翻篇”的感慨，情绪共鸣特别强。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "샤라웃투MC카리나",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个话题是韩娱圈在给 aespa 的 Karina（柳智敏）夸夸，샤라웃是 shout out 的韩语音译，意思就是\"必须给 MC Karina 点个赞\"。起因是她以特别 MC 身份主持了音乐节目，营业状态和控场被粉丝狂夸，加上她本来就是团里最显眼的那位，随手一个 MC 舞台就足够让粉丝团刷上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "KARINAxMBCGayo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是 aespa 的 KARINA 和韩国 MBC 电台节目《Gayo》相关的讨论，大概率是她在节目里的舞台、翻唱或互动片段被粉丝剪出来疯传。上趋势主要是因为 KARINA 人气高、粉丝战斗力强，加上节目有实时讨论氛围，热搜就被刷起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Minghao",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Minghao 就是 SEVENTEEN 的中国成员徐明浩，这条趋势基本是粉丝在刷他的舞台、杂志和日常营业。上趋势多半是因为他发了新动态，或者回归期氛围被粉丝疯狂搬运。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Good Thursday",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是老外周四早上发的一句\"周四愉快\"，纯纯的打招呼，没啥大事。它上趋势多半是因为欧美网友爱在周四发这种问候帖互相取暖，加上一些品牌和博主凑热闹，就莫名其妙冲上榜单了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Utah",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Utah 是美国犹他州，最近在 X 上火起来多半是因为枪击案嫌犯泰勒·罗宾逊在犹他州被捕这波新闻刷屏。大家一边追案件进展一边吵犹他的拘捕规则和当地治安，顺手把州名给顶上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "BeWithZZZ",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这话题一般是指某位账号/博主 ZZZ 相关的“站一起/陪着你”式应援或联动讨论，也可能是粉丝给某个 ZZZ 打的 tag。能上趋势多半是因为当事人发了新动态、直播或者某条内容突然爆了，粉丝集中刷 tag 冲上去的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "RIZIN",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "RIZIN是日本那个搞综合格斗的赛事品牌，类似日本的UFC，主打MMA比赛还经常整一些跨界大战和明星选手登场。它上趋势一般是因为有大牌选手官宣比赛、爆冷KO名场面，或者跟朝仓未来这类自带流量的选手有关的消息。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Happy NYE",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是大家在 X 上互道“新年快乐”的跨年祝福刷屏，NYE 是 New Year's Eve（跨年夜）的缩写，从 12 月 31 日傍晚开始一直到零点后满屏都是新年倒计时、烟花照片和年度总结。 yearly 到这时候全球网友都在许愿、玩梗、发年度回顾，加上各地烟花直播和各种倒计时活动，自然就冲上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Pro Bowl",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Pro Bowl 就是 NFL 每年办的全明星表演赛，把美联和国联的球星凑一起打一场，节奏比常规赛松得多。它上趋势一般是因为名单公布、有人退赛替补、或者比赛规则和举办地又整了新花样，球迷边吐槽边围观。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Miami",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "迈阿密又上热搜了，这回多半是跟NBA热火队的比赛、球队交易流言或者佛罗里达那边的天气/政策新闻搅在一起，具体得看当天是哪个事件在刷屏。总之这词上趋势一般就俩原因：球赛太刺激，或者迈阿密这地方又整出啥大新闻了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mensah",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Mensah 是在 X 上突然被大量讨论的名字，通常和体育圈某个球员（包括足球新星/教练人选等）或突发事件有关，大家一边刷视频片段一边玩梗，所以热度窜得很快。上榜多半是因为有比赛表现/转会传闻/争议言论被媒体和球迷放大，再加上关键词短好搜，评论区互怼把话题推上去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Grok 5",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Grok 5 是马斯克旗下 xAI 的新一代大模型，在 X 上被官方和一堆科技博主放料、对比 GPT 和 Gemini，动不动就是“推理暴涨”“吊打对手”的预告式宣传。\n它上趋势主要是马斯克自带流量，加上 xAI 每次都蹭着 X 平台实时直播式发布、社区吵架带节奏，模型还没完全确定参数就先火了一轮，属于典型的“发布会还没开，热搜先伺候”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Happy 2027",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "就是一帮人在 X 上提前跟 2027 打招呼，各种吐槽时间过得飞快、玩梗说「都 2027 了人类还没搬去火星」，还有不少人拿来许新年愿望和晒跨年计划。它会上趋势主要是因为年底年初的仪式感加上时间穿越式的幽默容易传染，几头发帖互相接梗就把它顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Booker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Booker 这词在 X 上趋势，基本是两拨人把它刷上去的：一拨在聊美国政治，参议员 Cory Booker 近期动静大、发言和投票常被剪成短视频传播；另一拨是 NBA 球迷在讨论德文·布克（Devin Booker）的球赛和交易绯闻，俩人都姓 Booker 所以话题叠在一起了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dampier",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Dampier 一般指西澳大利亚的小镇 Dampier（也在提力下的丹皮尔），这波上趋势多半是因为当地港口/资源项目或者极端天气、工人罢工等突发事件被大量转发讨论。反正就是澳洲西北角那个矿业小城又出了点动静，跟咱们日常生活关系不大，纯属看热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Heisman",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是美国大学橄榄球的最高个人奖（Heisman Trophy），每年12月颁给全美最牛的大学球员，相当于大学橄榄球界的MVP。现在上趋势基本是因为颁奖季到了——候选人拉票、球迷互喷谁更该拿、加上各种数据对比和历史回顾，每年这时候都会刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Dawson",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Dawson 本来是《恋恋笔记本》导演尼克·卡索维茨纪录片选角节目里的一个老头\n剧中角色，节目在选秀过程中一位70多岁说自己从二战的六岁就有名气，后面微博被疯狂转发吐槽，短时间内成为笑话和话题引爆点。\n这波就是节目里一个看着硬充大人物的老者被网友扒出来一堆笑料恶搞，X 上靠表情包和二创冲的榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Wayshawn Parker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说，Wayshawn Parker 是美国萨克拉门托一名因两岁男童被枪杀案被定罪的男子，最近因为量刑或案件新进展再次被推上热搜。能上趋势主要是案子本身太恶劣、当地媒体和网友持续追踪，加上围绕死刑、司法效率的争议又吵起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Toney",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Toney 一般指英格兰前锋伊万·托尼（Ivan Toney），他转会沙特吉达国民后仍靠进球和争议言论被反复讨论，最近又因国家队征召与俱乐部表现的取舍成了话题人物。简单说就是“转会后还这么能进球、还老上头条”，所以每次他有比赛动静，这名字就容易冲上趋势。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "time": "2026-12-30 19:24",
     "source": "trends24.in",
@@ -13578,224 +13785,6 @@
         "summary": {
           "translation": "",
           "summary": "Fahey 这两天在 X 上突然火了，大概率是某个叫这名字的人（或梗）被大量转发讨论，具体是谁得看当天时间线才能确定。\n\n能上趋势一般是两种原因：要么是有人发了条爆款内容带火了这个名字，要么是跟某个争议事件或圈内梗有关，网友们跟风刷起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "time": "2026-10-31 17:59",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Happy Halloween",
-        "sentiment": "正面",
-        "summary": {
-          "translation": "祝大家万圣节快乐！",
-          "summary": "布兰妮发了一条简单的万圣节祝福，没啥争议点。这就是明星日常营业，粉丝跟着过节凑热闹。",
-          "sentiment": "正面"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/britneyspears/status/396057010661502976"
-          }
-        ]
-      },
-      {
-        "trend": "Luka",
-        "sentiment": "争议",
-        "summary": {
-          "translation": "【@lukadoncic】：我刚和湖人签了续约合同。很兴奋能继续努力为洛杉矶带来总冠军，让湖人国度骄傲。感谢湖人、我的队友以及所有从第一天起就给予我这么多爱的球迷。这只是开始。💜💛\n\n【@lukadoncic】：感谢NBPA为我争取权益，也感谢NBA做出公平的决定。去年12月能亲眼见证女儿出生对我太重要了，我感激马克、珍妮、罗勃、JJ以及整个湖人组织完全支持我，让我能飞去那里。这个赛季对我如此特别，因为我和队友们所取得的成就，我很荣幸有机会被考虑获得联盟的赛季末奖项。",
-          "summary": "大家一边恭喜东契奇签下湖人续约、憧憬夺冠，一边热议NBA因为他陪产缺阵而网开一面让他保住赛季奖项评选资格到底公不公平。",
-          "sentiment": "争议"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/lukadoncic/status/1951679249490026636"
-          },
-          {
-            "url": "https://x.com/lukadoncic/status/2044810923391459502"
-          }
-        ]
-      },
-      {
-        "trend": "Lakers",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Lakers就是洛杉矶湖人队，NBA的顶流球队，一有风吹草动就能上X趋势。这次上趋势多半是比赛结果炸了、球星有大事（交易/伤病/高光表现），或者跟老冤家凯尔特人相关的梗又被翻出来炒。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Steph",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Steph 这波上趋势大概率是因为库里又在比赛里搞了个大新闻，要么超远三分绝杀要么破了啥纪录，球迷直接刷屏把他顶上去。反正每次这哥们儿一爆，X 上就是一群人在那喊‘this is Steph’s world’ 外加各种高光剪辑疯传。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Poland",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "波兰这两天在X上刷屏，主要是因为边境无人机事件和北约防空动作闹得挺大，网友都在讨论会不会擦枪走火。另一个爆点是波兰国内司法改革跟欧盟又掐起来了，大家边吃瓜边看这国家怎么在东西方之间反复横跳。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "NUNEW 2ND CON DAY1",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "NUNEW 2ND CON DAY1 是泰星 NuNew 第二场个人演唱会第一天的粉丝刷屏现场，大家晒图、发视频、聊造型，热闹得跟过年一样。能上趋势主要是因为粉丝集中打卡加现场话题度爆棚，加上他最近人气正旺，一条推文带个话题就能迅速滚起来。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "YouManiacSeriesFinalEP",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个标签说的是YouTube网红YouTuber“YouManiac”系列节目的最后一集，粉丝们扎堆发帖告别、刷回忆杀，把话题顶上了趋势。能上趋势主要是因为系列追了很久的老粉集体情绪爆发，加上博主本人预告和互动，热度一下就起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MANIAC FINAL MOMENT",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“MANIAC FINAL MOMENT”说的是一个叫 Maniac 的主播/选手在关键局最后时刻打出高光操作或翻盘，被粉丝剪成短视频在 X 上疯传。能上趋势主要是场面太炸裂、戏剧性拉满，大家一边刷 clip 一边刷梗，直接把它推上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Warriors",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这波趋势是网友在聊金州勇士队，大概率跟比赛结果、交易传闻或者库里又搞了什么神操作有关。反正只要勇士有动静，X上立刻就能炸出一堆讨论。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Reaves",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Reaves这波上趋势大概率是因为有比赛日或者关键续约/交易传闻，正好赶上粉丝在X上集体刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tusk",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Tusk 这波上趋势主要是因为波兰总理图斯克最近在欧盟和国内政治上都挺活跃，比如跟法律与公正党的拉扯、对乌克兰的支持表态，还有关于法治和司法改革的新闻，引发了不少讨论。简单说就是一个欧洲关键政治人物突然被大量提及，大家在围观他的最新动作和两边互撕。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "gerard",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Gerard 这波上趋势大概率是因为 Gerard Way（My Chemical Romance 主唱）或者某个叫 Gerard 的球员/网红突然整了个大活，粉丝和吃瓜群众一拥而上把它顶上了热搜。说白了就是老粉情怀+新瓜发酵双buff叠满，才让这个关键词在 X 上刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MCRLA4",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MCRLA4这串神秘代号突然上趋势，大概率是某个圈子的内部梗或者新项目代号被吃瓜群众玩坏了。要么是粉丝用暗号追星打榜，要么就是币圈/游戏圈又搞出什么新黑话让路人一脸懵。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Podz",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Podz是最近X上被讨论爆的一个新播客/音频社交玩法，主打把长播客切成几分钟小片段，让你刷着时间线就能听干货，还能顺手评论互动。它上趋势主要是科技圈和创作者在疯传内测邀请码，加上不少人吐槽“播客终于能刷着看了”，话题就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Yaxel",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Yaxel 这波上趋势，大概率是因为某个博主或官方号突然发了条带这词的爆款内容，然后网友们跟风玩梗或围观，直接把它顶上去了。说白了就是大家凑热闹，具体是人是物还是事件得看实时热帖，但能冲上趋势肯定有瓜或者有乐子。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Polish",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Polish”突然冲上趋势，主要是在吵两件事：一是英文里polish（擦亮/润色）和Polish（波兰的）拼写一样但意思完全不同，网友疯狂玩梗；二是波兰最近在欧盟、边境或司法改革上有动静，被带上了热榜。总之就是语言双关+国际新闻混在一起炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Haley Stevens",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Haley Stevens 是密歇根州的民主党众议员，最近在 X 上被热议是因为她公开呼吁拜登退出2024总统竞选，还表态支持副总统哈里斯接棒。这事赶上拜登退选风波，她的发声被大量转发讨论，所以冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "DubNation",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DubNation就是勇士球迷的自称，最近因为勇士比赛的争议判罚或交易流言又炸锅了，球迷集体刷话题表达情绪。这种事上趋势基本就是比赛日或者有大新闻，大家一边骂一边玩梗，热闹得像过年。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Fairfield",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Fairfield这波上趋势，主要是美国康涅狄格州那个叫Fairfield的小镇突然被网友翻出来热议，连带当地一所大学和几桩本地新闻一起被带火。说白了就是地名撞上热点事件，加上大家爱凑热闹玩梗，算法一推就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Grimes",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Grimes是加拿大音乐人，也是马斯克的前女友，最近因为发了条调侃自己“被AI取代”的推文或者新歌/艺术项目又被网友热议。上趋势主要是她总跟AI、赛博朋克风格绑定，每次发言都像在科幻片里，大家一边吃瓜一边玩梗。",
           "sentiment": "中性"
         },
         "tweets": []
