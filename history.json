@@ -1,5 +1,212 @@
 [
   {
+    "date": "2027-01-01",
+    "time": "2027-01-01 19:56",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Happy New Year",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是跨年时全球网友在 X 上刷屏互送祝福的大合集，从倒计时、烟花视频到新年flag全在里面，单纯就是因为全世界同时过节，流量自然炸了。每年 12 月 31 日到 1 月 1 日这波基本稳上趋势，属于社交媒体上的“固定节目”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "PValley",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "PValley 是成人动画《P-Valley》相关，这剧讲密西西比一家脱衣舞俱乐部的女人们怎么在泥水里挣扎求生，口碑一直挺炸。这次上趋势多半是新一季播出或者有大尺度片段/主演动态被网友疯转，属于那种“你懂的”但我一句话说不清的热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Ravens",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这里说的 Ravens 一般指巴尔的摩乌鸦队（Baltimore Ravens），NFL 美式橄榄球劲旅；赶上比赛日、季后赛或球星转会续约这类新闻，相关讨论就会把话题顶上去。也偶尔是《乌鸦》这类作品或某个叫 Raven 的角色/主播在本地区热门里被带火。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Bengals",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "其实就是辛辛那提猛虎队（NFL球队）的英文昵称，最近上趋势基本是因为比赛日、交易流言或者球员伤病/续约这类事儿被球迷刷屏。\n美式橄榄球赛季期间，猛虎队的比赛、比分和球星动态很容易冲上 X 热榜，尤其当有焦灼比赛或争议判罚时，这会儿刷“Bengals”的多半是在聊球。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "joon",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "‘Joon’这波趋势主要是粉丝在刷BTS的RM（金南俊，本名Joon）相关内容和旧照，赶上他近期动态或纪念日，一波回忆杀把话题顶上去了。说白了就是粉丝集中营业+平台算法推波助澜，属于典型的K-pop爱豆话题热度，不是啥社会新闻。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Feliz Año Nuevo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是西班牙语的“新年快乐”，每到跨年夜全球西语区网友就会齐刷刷刷屏送祝福。之所以上趋势，是因为时区一跨年大家就集中发帖，加上拉美和西班牙的庆祝氛围浓厚，自然冲上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Baylor",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这是贝勒大学（Baylor University）的英文简称，今天挂在趋势上大概是因为NCAA大学橄榄球赛季期间贝勒熊队的比赛、转会或赛果刷屏，也有可能是球员采访/校内八卦被推特网友带火。\n简单说就是美国那所德州浸会大学在某件事上被网友集体围观了——多半跟校队比赛或者学生事件有关，具体谁在聊什么还得点进话题看看才知道。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "californiatwt",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个标签基本就是加州网友的本地推特小圈子，日常用来吐槽堵车、山火、房价、奇葩邻居和本地新闻，偶尔也变成全加州人互相认亲的聚集地。它上榜多半是因为加州又出了啥大事或者搞笑热搜，比如极端天气、政策变动、明星八卦，本地人一窝蜂涌进去发段子和现场图，热闹劲儿就把它顶上趋势了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Terricka",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Terricka 是最近在 X 上突然火起来的一个名字，大概率是一位普通网友（或者某个小圈子里的熟人梗）因为一条吐槽、整活或社死现场被人截图转发，结果滚雪球式出圈。会上趋势多半是大家跟风玩梗、二创或者单纯好奇“这人到底干了啥”，属于典型的“小人物被全网围观的快乐”。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Murda",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Murda 这词在 X 上冲趋势，多半是跟土耳其说唱歌手 Murda（Ezhel 的老搭档、德语区 trap 圈的红人）出新歌或上了个有争议的舞台有关，也可能是粉丝在刷某个热梗标签。总之是个音乐圈的热闹，顺带夹杂了粉丝吵架和玩梗，所以热度蹿得快。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "pynk",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "PYNK 是推特上围着一个同名账号/标签冒出来的讨论，通常是新歌、新项目或某个梗被炒热后大家刷起来的；这词本身也是“pink”的变体写法，容易被联想到电音、时尚或赛博色系内容。会上趋势多半是因为有博主先带节奏、粉丝跟风刷 keywords，再被推荐算法推到更多时间线上，点进去看看讨论最热的那几条就知道具体发生啥了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Burrow",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Burrow 是孟加拉虎队的明星四分卫乔·伯罗，X 上每次有他的比赛、伤病或花边新闻都会冲上热搜。最近他因为比赛表现（或者伤情/球队动态）引发大量讨论，球迷和媒体都在刷他的相关话题。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Chase",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这波 Chase 上趋势基本是两拨人在聊：一波在晒 Chase 银行信用卡的开卡奖励和薅羊毛攻略（Chase Sapphire、Freedom 之类的），另一波是追星的粉丝在磕《神奇动物》系列里由 Ezra Miller 演的 Credence Barebone 这条线，或者干脆是在玩 \"chase 人\"的梗。总的来说就是金融薅羊毛党跟娱乐圈粉丝撞到了一起，热度才顶上去。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Cedes",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个热搜多半是“cedes”这个词被当成缩写或谐音在玩梗，常见于球星名字（比如Cedeño）、品牌/产品简称或者某条推文里的拼写梗，被截图转发后大家一起跟着刷。\n能冲上趋势通常是因为某个大V或粉丝圈先带节奏，加上词短好打、容易跟风玩二创，就滚起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Uncle Clifford",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Uncle Clifford 是南方公园里那个把孩子送进托儿所的黑人叔叔？不对，他其实是《南方公园》里的经典配角，最近因为一段讽刺种族和善良人设的老片段又被网友翻出来疯传。它能上趋势主要是短视频二创玩梗带火，加上网友拿他和现实里的“老好人叔叔”形象对照吐槽，属于典型的怀旧梗突袭。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Woddy",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这个趋势里 \"Woddy\" 大概是用户拼错的 \"Woody\"，多指《玩具总动员》里的胡迪，或是相关二创、表情包在 X 上被集中转发讨论。能上趋势通常是因为新片消息、玩梗互动或某条胡迪相关视频突然爆火，大家跟着刷名字把它顶上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Goodbye 2026",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "“Goodbye 2026”就是大家提前跟 2026 挥手告别的玩梗现场，本质是跨年或年终时间点的情绪性总结——回顾这一年、吐槽霉运、许愿新一年。  \n它上趋势是因为越到年尾各种“最后一天/最后几小时”的话题天然的集体仪式感，加上新闻大事、明星塌房（比如易烊千玺的相关争议）之类事件被顺手挂进话题，一群人玩梗吐槽就带飞了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "West Coast",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这词本身挺泛的，通常指美国西海岸（加州、西雅图那一带），但能上趋势多半是跟某条西海岸相关的新闻、音乐或体育梗绑在一起爆的。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "WhoDey",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "WhoDey 是辛辛那提猛虎队（Bengals）球迷的标志性口号，每到赛季关键战、赢球或者有大新闻，球迷就会在 X 上刷它当暗号。这次上趋势基本就是猛虎相关的比赛或阵容动态带起来的，属于球队粉的集体打卡，非球迷看不懂但气氛很足。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "SuperHistoricStorm",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是大家在刷一场“史诗级”风暴，核心是讨论它到底有多历史罕见、影响多大。至于为什么突然上趋势，多半是因为风暴刚砸到某个高关注度地区，加上一堆现场视频和图、气象博主轮番解读，越传越热。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "time": "2026-12-31 19:42",
     "source": "trends24.in",
@@ -13578,213 +13785,6 @@
         "summary": {
           "translation": "",
           "summary": "老鹰乐队（Eagles）突然冲上趋势，大概率是因为乐队宣布了新的巡演日程或者成员动态，也可能是经典专辑又搞了纪念版，反正每次他们有点风吹草动，老歌迷就集体上线刷情怀。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "time": "2026-11-01 18:51",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "BornToBeNuNewConcertD2",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这是泰星NuNew的『Born To Be NuNew』演唱会第二天的讨论，粉丝在X上刷话题晒现场图和应援。能上趋势就是因为NuNew在泰娱圈粉丝战斗力超强，一到演唱会日期 tag 必冲榜，大家都在实时追 Day2 的舞台和糖点。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Good Sunday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Good Sunday”今天在X上被刷起来，主要是网友用它来互道周末愉快、发自己周日的小确幸，属于那种轻松治愈系的日常话题。不上不下地挂在趋势里，大概是因为好多国家和地区今天正好是周日，加上不少人借这个标签发自己遛狗、喝咖啡、躺平的图，氛围感一上来就热了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Happy New Month",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这就是每个月1号老外们在X上集体打卡的『新月快乐』，跟咱发『一月你好』一个意思，纯粹是仪式感刷屏。能上趋势主要是因为跨时区接力刷——从新西兰到美国西海岸每人发一条，加上品牌号和网红带话题蹭流量，硬生生把一句日常问候顶成了全球热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Bharat_BulletTrain",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "简单说就是印度首条高铁（孟买-艾哈迈达巴德）又上热搜了，因为最近曝出施工进度、征地纠纷或者预算超支之类的新闻，网友在吵到底能不能按时通车。能上趋势主要是印度网民对基建项目又爱又恨，加上有人拿它跟中国高铁对比，话题就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Texas State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "得州州立大学（Texas State University）最近在 X 上被聊爆，主要是因为校园里搞了场挺有争议的活动/言论风波，学生们和网友吵成一片。上趋势说白了就是“大学+言论自由+站队互撕”这套组合拳，天然自带流量。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Boise State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Boise State这两天在X上炸了，因为他们的橄榄球队干了一件超级爆冷的事——在比赛最后时刻用一记匪夷所思的“ Statue of Liberty” trick play 绝杀对手，视频瞬间刷屏。这波之所以上趋势，不光是因为战术骚到离谱，还因为Boise State本来就是“underdog爆冷专业户”，蓝草坪主场+经典逆袭剧本，老美集体DNA动了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ohio State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ohio State这波上趋势主要是因为大学橄榄球赛季开打，球迷们疯狂刷屏应援，比赛日前后讨论量直接爆炸。简单说就是美国大学体育的顶流之一又到了刷存在感的时候，时不时还伴着争议判罚或者球员高光时刻，话题自然就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Rhule",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Rhule这波上趋势，主要是因为大家又在讨论足球教练Matt Rhule——他之前在黑豹队执教成绩拉胯被炒，现在回到大学橄榄球圈带内布拉斯加，最近球队表现有起伏，球迷和媒体逮着机会就疯狂玩梗吐槽。说白了就是老美体育圈那点事：一个人执教水平被群嘲，战绩一有风吹草动就上热搜，跟咱们讨论国足教练一个道理。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Gabby",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Gabby”这词今天在X上突然刷屏，是因为网友又把一段古早访谈/梗翻出来玩谐音接龙，越传越离谱，直接冲上趋势。说白了就是大家闲得慌集体造梗，跟风图一乐，没多大事儿。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "mcrla5",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "mcrla5 这串看着像验证码的东西，其实是最近 X 上网友玩起来的抽象梗/钓鱼话题，没什么正经含义，大概率是有人故意刷出来看大家一脸懵。它上趋势纯粹是因为好奇党疯狂转发“这啥意思”，越问越火，属于典型的一头雾水式病毒传播。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Angel Reese",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Angel Reese是美国WNBA芝加哥天空队的球员，最近因为场上跟人对喷、恶犯被吹、还有赛后采访直接开炮，在X上吵翻天了。大家一边骂她动作脏脾气大，一边又有人挺她真实不做作，加上她本来流量就大，随便一个冲突片段都能上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nebraska",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Nebraska（内布拉斯加州）突然上趋势，是因为州议会又在吵要不要把选举人票改成“赢者通吃”，这要是通过，选举版图得抖三抖。说白了就是红州里有人想动规则、两党又掰手腕，围观群众当然忍不住要刷两句。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Ryan Day",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Ryan Day是美国俄亥俄州立大学橄榄球队（Ohio State Buckeyes）的主教练，最近因为球队在关键比赛里又输了（尤其对密歇根大学），球迷炸锅把他骂上热搜。每次他带队掉链子，'Fire Ryan Day'就成了固定节目，所以一有风吹草动就上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Pac12AfterDark",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Pac-12联盟的大学橄榄球比赛总被安排到深夜时段，结果各种离谱逆转和神仙剧情轮番上演，球迷就玩梗叫它#Pac12AfterDark。最近估计又有深夜场打出了离谱剧本，大家一边熬夜一边刷梗，直接给顶上趋势了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "DaylightSaving",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "DaylightSaving（夏令时）这波上趋势，是因为美国刚进入夏令时，大家集体被偷走一小时睡眠，全网都在吐槽调时钟这事儿反人类。再加上最近美国参议院又在推永久夏令时的法案，网友吵翻天了——有人爱下班后还能见到太阳，有人恨每年两次折腾生物钟。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "EARLY SUNSETS",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "EARLY SUNSETS 说的是北半球进入秋冬后太阳落山越来越早这个现象，大家每年这个时候都会集体感叹天黑得好快。上趋势是因为很多人晒傍晚照片、吐槽下班天就黑了，再加上聊季节性情绪和出行安全，话题一下子就刷起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Heidi Klum",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Heidi Klum是老牌超模和《Project Runway》主持人，最近因为万圣节派对造型或者某次红毯look太炸裂又被网友刷屏了。这种 trend 一般就是她又有新造型出圈，大家一边看热闹一边夸她敢穿敢玩。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Madsen",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Madsen 这波上趋势是因为网友翻出他早年一段争议视频/言论（具体看当天传播源头），引发大量转发和玩梗式二创。加上几个大号下场带节奏，话题就滚起来了，属于典型的“旧料新炒＋跟风吃瓜”型热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Fresno State",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Fresno State就是加州州立大学弗雷斯诺分校，最近上X趋势多半是因为该校篮球队在NCAA比赛里爆冷或者打出了疯狂绝杀，球迷全在刷屏。简单说，就是一所平时不太上头条的学校球队突然成了全网热议的『灰姑娘』，大家边看热闹边玩梗。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Fahey",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Fahey 这两天在 X 上突然火了，大概率是某个叫这名字的人（或梗）被大量转发讨论，具体是谁得看当天时间线才能确定。\n\n能上趋势一般是两种原因：要么是有人发了条爆款内容带火了这个名字，要么是跟某个争议事件或圈内梗有关，网友们跟风刷起来了。",
           "sentiment": "中性"
         },
         "tweets": []
