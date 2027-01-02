@@ -1,5 +1,212 @@
 [
   {
+    "date": "2027-01-02",
+    "time": "2027-01-02 18:56",
+    "source": "trends24.in",
+    "items": [
+      {
+        "trend": "Iran",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "伊朗这阵子又冲上趋势，多半是中东局势紧张、核问题谈判或者跟美以的摩擦升级闹的，大家一刷新闻就看到。简单说就是伊朗相关的国际新闻又炸了，围观群众一边看局势一边猜会不会影响油价。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Israel",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "{\"topic_summary\":\"这个话题基本就是围绕以色列的新闻在刷屏，通常是加沙冲突新进展、黎巴嫩/伊朗局势、人质谈判或美国那边的表态引发的讨论。\",\"trend_reason\":\"之所以上趋势，多半是刚出了突发事件或大国外交有新动作，媒体和网友一边转消息一边吵立场，热度一下就冲上去了。\"}",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "MOAB",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "MOAB 是美军那款号称“炸弹之母”的巨型空爆弹，最近因为中东局势又被翻出来讨论，很多人猜会不会真用上。它能冲上趋势，主要是军事博主和吃瓜群众都在聊它威力多大、实战到底敢不敢扔，属于典型的“武器话题+地缘紧张”带起来的流量。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "wonwoo",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Wonwoo是韩国男团SEVENTEEN的成员全圆佑，最近上趋势多半是因为新歌/新专辑预告、个人活动、综艺或直播里的名场面，被粉丝刷上了热搜。\n他本身在中韩粉丝量就大，一点小动静——比如翻唱、自拍、舞台直拍、恋情或兵役相关传闻——都容易冲上X趋势榜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "OTF Jam",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "简单说就是芝加哥说唱团体Only The Family搞的一场厂牌演出/音乐节，粉丝们晒现场视频、阵容和名场面把它顶上热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Durk",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "说的是芝加哥说唱歌手 Lil Durk，这两年因为卷入一起买凶杀人案被联邦起诉、面临终身监禁的风险，案子一有进展他就会冲上热搜。这次上趋势大概率是案件有了新的庭审或判决动态，加上他本身在说唱圈流量很大，粉丝和吃瓜群众一起把话题顶起来了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Fentanyl",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "芬太尼是一种强效合成阿片类止痛药，药效比吗啡强几十倍，本来用于手术和癌痛，但被非法滥制成毒品后极易过量致死。这事在X上反复上热搜，多半是因为美国芬太尼过量死亡人数又刷纪录、政客互甩锅谈关税和边境管制，或者又有人因为携带芬太尼被抓的新闻引爆讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Karbala",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Karbala（卡尔巴拉）是伊拉克的一座圣城，什叶派穆斯林每年在这里举行阿舒拉节纪念活动，悼念伊玛目侯赛因殉难，场面有百万级人潮和独特的仪式，经常在海外社交媒体上刷屏。上趋势通常是因为纪念日一到，现场视频、照片加上各种解读和争议就会被大量转发讨论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tel Aviv",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "特拉维夫又上趋势了，基本是中东局势起火时常带的节奏——导弹袭击、停火谈判、人质消息这类新闻一出来，这城市名就会被刷屏。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Mother of All Bombs",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "这词本来是美军GBU-43/B“炸弹之母”，大威力非核炸弹；现在常在X上被用来玩梗、互相嘲讽，或者拿来形容某件事“炸裂、威力巨大”。会上趋势大概是又被新闻、游戏/影视梗或政客嘴仗带火了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Riyadh",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "利雅得是沙特阿拉伯的首都，最近上趋势大概率是因为那边又有大动作了——可能是沙特主权基金又投了哪个大项目、王储萨勒曼搞什么峰会或者体育赛事，也可能是中东局势相关的新闻。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tehran",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "德黑兰是伊朗首都，这两天在 X 上被刷屏主要跟伊朗国内局势、对外关系或者地区冲突相关的大新闻有关，大家一边看现场消息一边吵翻天。简单说就是中东这个火药桶又冒烟了，德黑兰一有动静全球都盯着。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Tucker",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "Tucker 这波上趋势基本是卡尔森（Tucker Carlson）又在 X 上放炮，或者跟特朗普阵营/主流媒体掐起来了，总之每次他一开口就能搅动舆论。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Baghdad",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "巴格达又上趋势了，基本是因为伊拉克首都又出了新闻——多半是爆炸袭击、政治僵局或者美伊在伊拉克的摩擦这类安全局势消息，这类词条一有事就冲上热搜。简单说，就是伊拉克那边又不太平了，具体看当天头条是哪件事。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Farsi Island",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "法尔西岛是波斯湾里伊朗的一个小岛，革命卫队在那儿设了海军基地。这次上趋势是因为伊朗和美国又在这片海域隔空较劲，相关消息一出大家都跑去看卫星图和船只动态。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Paul George",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "保罗·乔治又上热搜了，大概率是他比赛打得好或者转会/伤病的最新消息被球迷刷屏了。这种 NBA 球星的趋势一般就是球迷在吵他值不值顶薪、状态行不行，带节奏比打球还热闹。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Cyprus",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "塞浦路斯这个话题又上趋势了，多半跟它作为欧盟成员国在地缘政治上的敏感位置有关——北边土耳其族、南边希腊族的老分治问题，加上东地中海天然气和难民议题，一有风吹草动就容易刷屏。简单说就是：一个小岛，夹在欧洲、中东和土耳其之间，谁碰它都牵扯一堆大国神经，所以隔三差五就热一回。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "CENTCOM",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "CENTCOM 就是美军中央司令部，管中东、中亚那一摊子事的，最近上趋势基本是因为它又在 X 上发战报——打谁了、拦了啥、哪儿又炸了。\n这种账号一刷屏，大家就知道中东那边又出事了，属于“它一发帖，世界就紧张”的那种热搜。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Bahrain",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "巴林这个中东小国又上趋势了，大概率是因为F1巴林大奖赛开跑，或者当地又出了什么国际新闻被网友热议。简单说，就是大家在聊巴林这个国家的赛车、政治或者旅游那些事儿，具体看当天热搜爆点啥。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      },
+      {
+        "trend": "Oman",
+        "sentiment": "中性",
+        "summary": {
+          "translation": "",
+          "summary": "阿曼这波上X趋势，主要是大家把中东乱局往外扩的时候总顺手问一句“阿曼还稳不稳”，然后拿它当对照组夸：不惹事、不乱打、闷声做阿曼式中立。再加上最近能源通道和地区斡旋的消息里阿曼时不时露个脸，伊朗相关话题也被拉进来，讨论量就拱上去了。",
+          "sentiment": "中性"
+        },
+        "tweets": []
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "time": "2027-01-01 19:56",
     "source": "trends24.in",
@@ -13574,217 +13781,6 @@
         "summary": {
           "translation": "",
           "summary": "【微博体】DWTS就是美国那档《与星共舞》，明星配专业舞者跳交谊舞比赛的老牌真人秀。这回上趋势八成是因为新一季开播，某位选手爆冷淘汰或者评委打分太离谱，网友吵翻天了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      }
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "time": "2026-11-02 19:45",
-    "source": "trends24.in",
-    "items": [
-      {
-        "trend": "Good Monday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Good Monday”就是网友们周一一早互相打气用的固定开场白，类似中文的“周一愉快”，搭配阳光咖啡励志图刷屏，纯纯的仪式感。它能上趋势是因为每到周一全球打工人集体发泄+自我安慰，加上品牌和博主跟风发帖互动，话题自然就被顶起来了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tucker",
-        "sentiment": "争议",
-        "summary": {
-          "translation": "[@tuckercarlson]：到底是谁毁了更多美国人的生活：伊朗和俄罗斯，还是我们国内的信用卡公司？Dave Ramsey谈我们面临的真正威胁——债务奴役。（0:42）银行如何用债务剥削你（9:11）现金如何改变你的心理（19:58）为什么我们的领导人压迫穷人（24:49）债务不为人知的副作用（28:10）“建立信用”的谎言（32:14）Dave屡试不爽的还债成功计划（53:01）学生贷款减免骗局（1:06:03）Dave的婚姻成功秘诀（1:14:29）积累财富的关键（1:27:01）你可能在浪费钱的三件事（1:41:41）国家债务问题（1:48:49）卡玛拉·哈里斯的经济计划（1:53:40）唐纳德·特朗普的经济计划（1:55:50）雇主对员工的道义责任 含付费合作。",
-          "summary": "Tucker Carlson发了个播客片段，把伊朗俄罗斯和信用卡公司放一块比谁更坑美国人，核心就是骂债务奴役这档子事。评论区大概率在吵“到底外敌还是资本更坑”以及Dave Ramsey那套还债理财经到底靠不靠谱。",
-          "sentiment": "争议"
-        },
-        "tweets": [
-          {
-            "url": "https://x.com/tuckercarlson/status/1848445863363821884"
-          }
-        ]
-      },
-      {
-        "trend": "Grambling",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Grambling 其实是美国路易斯安那州的一所传统黑人大学（Grambling State University），这两天在 X 上被刷屏多半是因为校队比赛、球赛冲突或者校园大新闻被网友疯转。总之就是美国网友在聊这所学校-related 的瓜，跟咱没啥直接关系，但热度冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Peace Coin",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Peace Coin 是一个打着“和平”旗号的加密货币项目，靠着 X 上的社区空投、KOL 喊单和话题标签刷屏，迅速聚了一波炒币和撸空投的流量。它上趋势主要是加密圈“造概念+拉人接盘”那套玩法——先讲个大词故事，再让大家转推领币，热度一上来就冲上热门榜了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "isaiah miranda",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Isaiah Miranda是个2米13的美国篮球小将，最近因为被拍到在野球场各种暴扣+封盖的视频在X上疯传。大家疯狂转发主要是因为这人明明是个大个子却跑起来像后卫一样灵活，很多人开始扒他到底什么来头、能不能进NBA。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "MondayMotivation",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "MondayMotivation就是周一打鸡血专用标签，老外也逃不过周一综合征，大家拿它发鸡汤、健身照、目标清单互相取暖。能上趋势是因为周一全球打工人集体需要心理按摩，加上品牌号和博主蹭热点带节奏，话题量自然就爆了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Merrimack",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Merrimack最近在X上火了，主要是因为一所叫Merrimack College的学校搞了个大新闻——他们的男篮队史上第一次杀进了NCAA锦标赛，还爆冷赢了强队，整个美国体育圈都炸了。简单说就是小透明学校逆袭剧本，老美最爱看这种，所以直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Victory Monday",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "“Victory Monday”就是美国那边赢了球之后，球迷周一上班摸鱼狂欢、庆祝胜利的固定梗。它会刷上趋势一般是因为前一晚有焦点大战，比如NFL或大学橄榄球赛刚打完，大量球迷在线整活刷屏。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Anderson Cooper",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Anderson Cooper是美国CNN的当家主播，经常因为采访风格或对新闻事件的犀利点评登上X趋势。这次大概率又是因为他在节目里怼了特朗普或聊了什么争议话题被网友疯狂转发。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Northern Illinois",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Northern Illinois 就是美国中西部伊利诺伊州北部那片地方，指的主要是芝加哥往西到罗克福德一带。它之所以上 X 趋势，大概率是当地又出事了——不是校园枪击就是极端天气，或者是大学体育队爆了冷门，反正美国人一刷就到，顺手就把它顶上了热搜。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Learjet",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Learjet是庞巴迪旗下著名的公务机品牌，最近推特上热议是因为庞巴迪宣布将逐步停产Learjet系列，结束了这款经典公务机近60年的生产历史。很多航空迷和曾经坐过这飞机的人都在发照片回忆，加上它经常出现在电影和名人新闻里，一下子就冲上了趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Halligan",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Halligan这个词突然冲上X趋势，大概率是因为某个叫Halligan的人或梗（比如消防员用的Halligan tool破门斧）在推特上被大量转发讨论，具体是人物爆料还是工具梗得看原帖。总之就是网友集体玩梗或吃瓜，把一个原本小众的名词刷成了热门话题。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "2chainz",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "2 Chainz是美国说唱歌手，最近上X趋势多半是因为新歌、新专或者又在网上整了什么活（他本来就爱搞事）。反正要么是音乐圈炸了新作品，要么是他本人又贡献了梗图或者金句，大家讨论得停不下来。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "High Point",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "High Point 是北卡罗来纳州的一座小城，这波上趋势主要是因为当地最近发生了引发关注的新闻事件，网友们正在热烈讨论。具体事件建议看下实时推文确认，反正就是小城大事上了热搜那种感觉。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Keith Lee",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Keith Lee是美国很有名的美食博主兼前MMA选手，靠拍小餐馆试吃视频走红，经常帮小店带流量。他上趋势一般是因为又发了啥新视频、跟某家店闹出争议，或者评论了餐饮圈的事，网友们炸锅了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "RaiseHail",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "RaiseHail 是基督徒在 X 上常用的喊话，大致相当于“愿冰雹/灾难降临”的狠话式诅咒用语，不过很多人也拿它当梗玩。它能上趋势通常是因为有争议人物或事件被围攻，或者网友集体刷梗、互相调侃，闹得声势挺大就冲上去了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Carville",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Carville这波上趋势主要是因为老牌民主党 strategist James Carville 又在节目里开喷民主党高层，说他们脱离群众、竞选策略拉胯，顺带点名批评拜登团队，片段被疯转。简单说就是党内老炮公开拆台，赶上大选年大家都爱看内讧，所以直接冲上趋势。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Tanner McKee",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "Tanner McKee是费城老鹰队的年轻四分卫，最近因为球队伤病和交易传闻被推上风口浪尖。大家讨论他主要是猜他会不会被交易或者上位首发，加上球迷玩梗和媒体炒作，话题就炸了。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Nick Sirianni",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "这个 Nick Sirianni 是费城老鹰队的主教练，这两天在 X 上被聊爆了，基本都是在吵他临场指挥和战术选择到底行不行。会上趋势主要是老鹰队比赛刚打完，球迷对输球或者关键决策不满，直接把教练推上了风口浪尖。",
-          "sentiment": "中性"
-        },
-        "tweets": []
-      },
-      {
-        "trend": "Eagles",
-        "sentiment": "中性",
-        "summary": {
-          "translation": "",
-          "summary": "老鹰乐队（Eagles）突然冲上趋势，大概率是因为乐队宣布了新的巡演日程或者成员动态，也可能是经典专辑又搞了纪念版，反正每次他们有点风吹草动，老歌迷就集体上线刷情怀。",
           "sentiment": "中性"
         },
         "tweets": []
